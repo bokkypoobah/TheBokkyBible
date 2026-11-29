@@ -34,7 +34,9 @@ X post <TODO>
 | Radio/Video | System Of A Down | [video](https://www.youtube.com/watch?v=DmmYAX8Phig) | [lyrics](https://genius.com/System-of-a-down-radio-video-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/system-of-a-down/radio-video-chords-1163659) |
 | Sexy and I Know It | LMFAO | [video](https://www.youtube.com/watch?v=wyx6JDQCslE) | [lyrics](https://genius.com/Lmfao-sexy-and-i-know-it-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lmfao/sexy-and-i-know-it-chords-1190022) |
 | Surfin Bird | The Trashmen | [video](https://www.youtube.com/watch?v=-4J1zyrW_VQ) | [lyrics](https://genius.com/The-trashmen-surfin-bird-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-trashmen/surfin-bird-chords-87125) |
+| Sweet Caroline | Neil Diamond | [video](https://www.youtube.com/watch?v=4F_RCWVoL4s) | [lyrics](https://genius.com/Neil-diamond-sweet-caroline-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/neil-diamond/sweet-caroline-chords-1053578) |
 | The Lion Sleeps Tonight | The Tokens | [video](https://www.youtube.com/watch?v=JZwHodpLtwc) | [lyrics](https://genius.com/The-tokens-the-lion-sleeps-tonight-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-tokens/the-lion-sleeps-tonight-chords-880034) |
+| The Windmills Of Your Mind | Dusty Springfield | [video](https://www.youtube.com/watch?v=fRmoHp_fyjo) | [lyrics](https://genius.com/Dusty-springfield-the-windmills-of-your-mind-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dusty-springfield/windmills-of-your-mind-chords-102543) |
 
 <br />
 
