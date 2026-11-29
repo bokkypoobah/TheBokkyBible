@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Sun 29 Nov 2026
-> Prev: [Sat 28 Nov 2026](20261128_AVOIRLESCHUNGOSENTREDEUXCHAISES.md) Next: []()
+> Prev: [Sat 28 Nov 2026](20261128_AVOIRLESCHUNGOSENTREDEUXCHAISES.md) Next: [Mon 30 Nov 2026](20261130_CYNTYCYFERFYDDDAUCHUNGOSNADAUFYNYDD.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
