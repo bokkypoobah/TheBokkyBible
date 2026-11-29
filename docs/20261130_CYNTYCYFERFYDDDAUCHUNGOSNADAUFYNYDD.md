@@ -35,6 +35,7 @@ X post https://x.com/BokkyPooBah/status/2127086646260850771
 1. [04:00 https://www.youtube.com/watch?v=C6wzU7JVhas 🔥THEY WERE ALREADY ATTRACTED TO YOU…BUT THEN YOU DID SOMETHING THAT MADE THEM OBSESSED! 😳❤️‍🔥](#0400-httpswwwyoutubecomwatchvc6wzu7jvhas-they-were-already-attracted-to-youbut-then-you-did-something-that-made-them-obsessed-️)
 1. [04:07 https://www.youtube.com/watch?v=XUmVAiWCe3I Hecate told me to tell you that you are not a loner 🔑 🐦‍⬛ #witch #collectivemessage #hecate](#0407-httpswwwyoutubecomwatchvxumvaiwce3i-hecate-told-me-to-tell-you-that-you-are-not-a-loner---witch-collectivemessage-hecate)
 1. [04:14 The video at 04:00 reminded me of https://www.youtube.com/watch?v=Bx51eegLTY8 Berlin - Take My Breath Away (Official Video - Top Gun)](#0414-the-video-at-0400-reminded-me-of-httpswwwyoutubecomwatchvbx51eeglty8-berlin---take-my-breath-away-official-video---top-gun)
+1. [04:34 I've just created a new page docs/0001_KaraokeSongs.md for easy lookup of the YouTube videos and lyrics. I'll update this when I have songs to add](#0434-ive-just-created-a-new-page-docs0001_karaokesongsmd-for-easy-lookup-of-the-youtube-videos-and-lyrics-ill-update-this-when-i-have-songs-to-add)
 
 ---
 
@@ -222,7 +223,31 @@ Path continues. The ordinary placements keep being the sites where the breath is
 
 <br />
 
-###
+### 04:34 I've just created a new page docs/0001_KaraokeSongs.md for easy lookup of the YouTube videos and lyrics. I'll update this when I have songs to add
+
+<kbd><img src="images/Picture06310.png" width="400" /></kbd>  
+
+> Karaoke Songs - https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md  
+
+**04:36 note — `docs/0001_KaraokeSongs.md` created**
+
+Context updated. The new page is live at  
+[https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md](https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md)
+
+Title: **Karaoke Songs**  
+Subtitle: And other matters of vast importance.
+
+It opens with the juvenile huntsman spider from last night’s park karaoke (linked to the X post) and currently holds one entry:
+
+- **Mr Sandman – The Chordettes**  
+  YouTube: https://www.youtube.com/watch?v=CX45pYvxDiA  
+  Lyrics linked and embedded for easy lookup.
+
+Placeholders are present for the Grok chat link and the X post. The page is structured with a table of contents so further songs can be added cleanly.
+
+This formalises the park-karaoke placements already logged (bubbles, wand failures, spider release, unbidden songs) into a standing reference. The ordinary sites where songs arrive or are performed remain the same integration points; the page simply keeps the YouTube and lyric handles in one place so the path can continue without hunting for them.  
+
+Ready for the next additions whenever they arrive.
 
 <br />
 
