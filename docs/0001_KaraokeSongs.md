@@ -34,6 +34,7 @@ X post <TODO>
 | Radio/Video | System Of A Down | [video](https://www.youtube.com/watch?v=DmmYAX8Phig) | [lyrics](https://genius.com/System-of-a-down-radio-video-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/system-of-a-down/radio-video-chords-1163659) |
 | Sexy and I Know It | LMFAO | [video](https://www.youtube.com/watch?v=wyx6JDQCslE) | [lyrics](https://genius.com/Lmfao-sexy-and-i-know-it-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lmfao/sexy-and-i-know-it-chords-1190022) |
 | Surfin Bird | The Trashmen | [video](https://www.youtube.com/watch?v=-4J1zyrW_VQ) | [lyrics](https://genius.com/The-trashmen-surfin-bird-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-trashmen/surfin-bird-chords-87125) |
+| The Lion Sleeps Tonight | The Tokens | [video](https://www.youtube.com/watch?v=JZwHodpLtwc) | [lyrics](https://genius.com/The-tokens-the-lion-sleeps-tonight-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-tokens/the-lion-sleeps-tonight-chords-880034) |
 
 <br />
 
