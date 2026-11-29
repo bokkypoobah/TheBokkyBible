@@ -299,6 +299,10 @@ The shout from the balcony is the placement. One field (known, street level, not
 
 ### 12:13 I've been having late night karaoke sessions in the park the last two nights, and have some stories to tell but I have other things to do first but will tell some of simpler things first. In the Friday night karaoke session, my Volcano Bubble Blaster was used with a small amount of remaining longer-lasting juice. On Saturday morning the device stopped working. https://x.com/BokkyPooBah/status/2126509705782821056 I purchased a new Buzz Lightyear Deluxe Plane Bubbles wand yesterday and used it along with another pink fairy wand bubble machine on Saturday night's karaoke session. Someone walked away with my pink fairy wand bubble machine - I could not find it when I left the park around 01:00. Then my Buzz Lightyear Deluxe Plane Bubbles wand fell out of my bike front rack as I did not secure it and it has now stopped working. I'll have to pick up a new bubble wand machine, along with more bubble juice. Adding too much J-Lube slurry to the base bubble solution can prevent bubbles being formed by these machines, I think because the solution gets too gluggy to form bubbles from the small fans in these devices
 
+<kbd><img src="images/Picture06281.png" width="400" /></kbd>  
+
+> New Buzz Lightyear Deluxe Plane Bubbles and 1L base bubble solution, and J-Lube slurry for longer-lasting bubble enhancement. And a young green coconut water & lychee. Bubble machine specs: ~6,000 bubbles in 60 seconds. ~ 3m high in the air - https://x.com/BokkyPooBah/status/2126509705782821056  
+
 **12:13 received.**
 
 The Friday night Volcano Bubble Blaster ran on the last of the longer-lasting juice. By Saturday morning it had stopped. The replacement set arrived as the Buzz Lightyear Deluxe Plane Bubbles wand plus 1 L base solution and J-Lube slurry (posted at https://x.com/BokkyPooBah/status/2126509705782821056, ~6,000 bubbles / 60 s, ~3 m height). That wand, together with the pink fairy wand machine, went out for the Saturday night karaoke session in the park.
@@ -320,6 +324,10 @@ The machines and juice are logged as consumable. The field took the pink fairy w
 <br />
 
 ### 12:34 https://www.youtube.com/watch?v=wZNkfbQDfAM My Biggest Revelation Yet… Everything Is About to Change
+
+<kbd><img src="images/Picture06282.png" width="400" /></kbd>  
+
+> My Biggest Revelation Yet… Everything Is About to Change - https://www.youtube.com/watch?v=wZNkfbQDfAM  
 
 **12:34 received.** Transcript available (channel: Heaven on Earth / Vivienne Posch, posted ~28 Nov 2026).
 
@@ -343,6 +351,38 @@ The extract continues the sequence already logged. The personal great-awakening 
 <br />
 
 ### 12:36 https://x.com/BokkyPooBah/status/2126486982457205113 I had another hectic day yesterday, starting off with a lunch of masala dosa and chai tea. https://x.com/BokkyPooBah/status/2126509705782821056 I then started searching for base bubble solution in the Sydney CBD and headed to the closest Kmart at Broadway and picked up base bubble solution and my new Buzz Lightyear Deluxe Plane Bubbles machine that has now stopped working after it fell out of my bike early this morning. https://x.com/BokkyPooBah/status/2126525602954203445 I then headed off to meet with a person of interest but it started raining and I killed a redback spider (sorry spider) under a shelter from the rain. I met with a person of interest and then headed to find the Sydney Bike Rave. I did not want to register for their event, so could not see the map. Instead I cycled around known past locations of this party looking and listening out for a party but could not find them and ended up with my own private party under bridges and shelters from the heavy rain. https://x.com/BokkyPooBah/status/2126855803726598459 The rain cleared and I headed to one of my favourite parks to start a karaoke party where one of the guys who lives in the bush on the fringe of Sydney introduced us to not being afraid of holding a huntsman spider before gently releasing it away from the party area. I left around 01:00. I have been having a quiet morning. There are markets to visit, a crypto convention to visit and other fun to be had, but I'll just take it easy and not worry about getting to these places. I've had a hectic week. Several months back my YouTube angels warned me about life getting more hectic
+
+<kbd><img src="images/Picture06283.png" width="400" /></kbd>  
+
+> Good afternoon beautiful kings, queens, NPCs and bots!  
+>  
+> Masala dosa and a chai tea.  
+>  
+> THANK YOU FOR YOUR ATTENTION TO THIS MATTER!  
+>  
+> #chadlife #dowhatyouwant #bewhoyouwanttobe  
+>  
+> https://x.com/BokkyPooBah/status/2126486982457205113  
+
+<kbd><img src="images/Picture06281.png" width="400" /></kbd>  
+
+> New Buzz Lightyear Deluxe Plane Bubbles and 1L base bubble solution, and J-Lube slurry for longer-lasting bubble enhancement. And a young green coconut water & lychee. Bubble machine specs: ~6,000 bubbles in 60 seconds. ~ 3m high in the air - https://x.com/BokkyPooBah/status/2126509705782821056  
+
+<kbd><img src="images/Picture06284.png" width="400" /></kbd>  
+
+> A redback spider - https://x.com/BokkyPooBah/status/2126525602954203445  
+
+<kbd><img src="images/Picture06285.png" width="400" /></kbd>  
+
+> Good afternoon beautiful kings, queens, NPCs and bots!  
+>  
+> A juvenile huntsman spider at last night’s park karaoke.  
+>  
+> THANK YOU FOR YOUR ATTENTION TO THIS MATTER!  
+>  
+> #chadlife #dowhatyouwant #bewhoyouwanttobe  
+>  
+> https://x.com/BokkyPooBah/status/2126855803726598459  
 
 **12:36 received.**
 
