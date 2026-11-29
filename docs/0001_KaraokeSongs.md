@@ -24,6 +24,7 @@ X post <TODO>
 | Basket Case | Green Day | [video](https://www.youtube.com/watch?v=NUTGr5t3MoY) | [lyrics](https://genius.com/Green-day-basket-case-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/green-day/basket-case-chords-104038) |
 | Bohemian Like You | The Dandy Warhols  | [video](https://www.youtube.com/watch?v=CU3mc0yvRNk) | [lyrics](https://genius.com/The-dandy-warhols-bohemian-like-you-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-dandy-warhols/bohemian-like-you-chords-39590) |
 | Da Ya Think I'm Sexy? | Rod Stewart  | [video](https://www.youtube.com/watch?v=Hphwfq1wLJs) | [lyrics](https://genius.com/Rod-stewart-da-ya-think-im-sexy-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/rod-stewart/da-ya-think-im-sexy-chords-1191809) |
+| Dark Horse ft. Juicy J | Katy Perry  | [video](https://www.youtube.com/watch?v=0KSOMA3QBU0) | [lyrics](https://genius.com/Katy-perry-dark-horse-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/katy-perry/dark-horse-chords-1419861) |
 | Hey Ya! | Outkast | [video](https://www.youtube.com/watch?v=PWgvGjAhvIw) | [lyrics](https://genius.com/Outkast-hey-ya-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/outkast/hey-ya-chords-857088) |
 | Michael | Franz Ferdinand | [video](https://www.youtube.com/watch?v=ktwlN_ocL-o) | [lyrics](https://genius.com/Franz-ferdinand-michael-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/franz-ferdinand/michael-chords-2270939) |
 | Mr Sandman | The Chordettes | [video](https://www.youtube.com/watch?v=CX45pYvxDiA) | [lyrics](https://genius.com/The-chordettes-mr-sandman-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-chordettes/mr-sandman-chords-847467) |
@@ -37,6 +38,7 @@ X post <TODO>
 | Sweet Caroline | Neil Diamond | [video](https://www.youtube.com/watch?v=4F_RCWVoL4s) | [lyrics](https://genius.com/Neil-diamond-sweet-caroline-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/neil-diamond/sweet-caroline-chords-1053578) |
 | The Lion Sleeps Tonight | The Tokens | [video](https://www.youtube.com/watch?v=JZwHodpLtwc) | [lyrics](https://genius.com/The-tokens-the-lion-sleeps-tonight-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-tokens/the-lion-sleeps-tonight-chords-880034) |
 | The Windmills Of Your Mind | Dusty Springfield | [video](https://www.youtube.com/watch?v=fRmoHp_fyjo) | [lyrics](https://genius.com/Dusty-springfield-the-windmills-of-your-mind-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dusty-springfield/windmills-of-your-mind-chords-102543) |
+| These Boots Are Made For Walkin' | Nancy Sinatra | [video](https://www.youtube.com/watch?v=GM1kzbAgo_E) | [lyrics](https://genius.com/Nancy-sinatra-these-boots-are-made-for-walkin-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/nancy-sinatra/these-boots-are-made-for-walkin-chords-113347) |
 
 <br />
 
