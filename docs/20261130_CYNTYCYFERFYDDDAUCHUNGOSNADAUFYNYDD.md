@@ -19,7 +19,7 @@ Mon 30 Nov 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_2ae7f877-7c47-4af0-9903-5d23df9fa857  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_07be2d7f-2e0f-4bc8-b52b-798edddb3201  
 
 X post https://x.com/BokkyPooBah/status/2127086646260850771  
 
@@ -414,14 +414,41 @@ The “absolute unknown” and the path at a placement where nothing next is kno
 
 > Karaoke Songs - https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md  
 
-**10:39 note — `docs/0001_KaraokeSongs.md` updated**
+**10:39 update — `docs/0001_KaraokeSongs.md`**
 
-Context refreshed. The page remains at  
-[https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md](https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md)
+Context refreshed. The page is now a clean, sortable lookup table:
 
-It now lists songs by name, artist, video link, lyrics link and chords link (pinned-browser friendly, links open in new tabs). Currently the visible commit still shows the original Mr Sandman entry with embedded lyrics and the huntsman-spider note from the park karaoke; further entries will appear as you add them.
+| Name | Artist | Video | Lyrics | Chords |
 
-This keeps the ordinary placements of unbidden songs and park karaoke as a standing, easily referenced list. The path continues; the page simply holds the handles. Ready for the next old songs whenever they arrive.
+Current entries (as of the latest commit):
+
+- Baby Come Back — Player  
+- Basket Case — Green Day  
+- Bohemian Like You — The Dandy Warhols  
+- Da Ya Think I'm Sexy? — Rod Stewart  
+- Dark Horse ft. Juicy J — Katy Perry  
+- Hey Ya! — Outkast  
+- Hot N Cold — Katy Perry  
+- It's A Long Way To The Top — AC/DC  
+- Michael — Franz Ferdinand  
+- Mr Sandman — The Chordettes  
+- Not If You Were The Last Junkie On Earth — The Dandy Warhols  
+- Peaches — The Presidents of the United States of America  
+- Pony — Ginuwine  
+- Praise You — Fatboy Slim  
+- Psycho Killer — Talking Heads  
+- Radio/Video — System Of A Down  
+- Sexy and I Know It — LMFAO  
+- Surfin Bird — The Trashmen  
+- Sweet Caroline — Neil Diamond  
+- The Lion Sleeps Tonight — The Tokens  
+- Titanium ft. Sia — David Guetta  
+- The Windmills Of Your Mind — Dusty Springfield  
+- These Boots Are Made For Walkin' — Nancy Sinatra  
+
+Pinned-browser workflow noted: open the page, click any video / lyrics / chords link into a new tab. The huntsman-spider note from the park karaoke remains at the top.
+
+This keeps the ordinary placements (unbidden songs, park karaoke, whimsy) in one easy-reference site. No extra management. The path continues; further songs can be added as they arrive.
 
 <br />
 
