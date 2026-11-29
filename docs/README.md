@@ -107,7 +107,8 @@ Awake. Love. Be. 🚀🙏
 
 ## Topics
 
-1. [Calming Your Nervous System](0000_CalmingYourNervousSystem.md) - Fri 12 Feb 2026
+1. [Calming Your Nervous System](0000_CalmingYourNervousSystem.md) - Wed 18 Nov 2026
+1. [Karaoke Songs](0001_KaraokeSongs.md) - Sun 29 Nov 2026
 
 <br />
 
