@@ -20,6 +20,7 @@ X post <TODO>
 
 | Name | Artist | Video | Lyrics | Chords |
 | ---- | ------ | ----- | ------ | ------ |
+| Africa | Toto | [video](https://www.youtube.com/watch?v=FTQbiNvZqaY) | [lyrics](https://genius.com/Toto-africa-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/toto/africa-chords-87063) |
 | Baby Come Back | Player | [video](https://www.youtube.com/watch?v=NmEyGiaqm7k) | [lyrics](https://genius.com/Player-baby-come-back-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/player/baby-come-back-chords-422506) |
 | Basket Case | Green Day | [video](https://www.youtube.com/watch?v=NUTGr5t3MoY) | [lyrics](https://genius.com/Green-day-basket-case-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/green-day/basket-case-chords-104038) |
 | Bohemian Like You | The Dandy Warhols  | [video](https://www.youtube.com/watch?v=CU3mc0yvRNk) | [lyrics](https://genius.com/The-dandy-warhols-bohemian-like-you-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-dandy-warhols/bohemian-like-you-chords-39590) |
@@ -32,6 +33,7 @@ X post <TODO>
 | Get Lucky | Daft Punk | [video](https://www.youtube.com/watch?v=CCHdMIEGaaM) | [lyrics](https://genius.com/Daft-punk-get-lucky-radio-edit-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/daft-punk/get-lucky-chords-1239950) |
 | Hey Ya! | Outkast | [video](https://www.youtube.com/watch?v=PWgvGjAhvIw) | [lyrics](https://genius.com/Outkast-hey-ya-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/outkast/hey-ya-chords-857088) |
 | Hot N Cold | Katy Perry | [video](https://www.youtube.com/watch?v=kTHNpusq654) | [lyrics](https://genius.com/Katy-perry-hot-n-cold-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/katy-perry/hot-n-cold-chords-733932) |
+| House of the Rising Sun | The Animals | [video](https://www.youtube.com/watch?v=bjCZupzLNkY) | [lyrics](https://genius.com/The-animals-the-house-of-the-rising-sun-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-animals/house-of-the-rising-sun-chords-18688) |
 | I Want To Break Free | Queen | [video](https://www.youtube.com/watch?v=v09cHetnJmI) | [lyrics](https://genius.com/Queen-i-want-to-break-free-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/queen/i-want-to-break-free-chords-100919) |
 | I Was Made For Lovin' You | Kiss | [video](https://www.youtube.com/watch?v=ZhIsAZO5gl0) | [lyrics](https://genius.com/Kiss-i-was-made-for-lovin-you-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/kiss/i-was-made-for-lovin-you-chords-629417) |
 | I Will Survive | CAKE | [video](https://www.youtube.com/watch?v=f9rCUQjmkxU) | [lyrics](https://genius.com/Cake-i-will-survive-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/cake/i-will-survive-chords-689767) |
@@ -71,6 +73,7 @@ X post <TODO>
 | Touch Me In The Morning | Diana Ross | [video](https://www.youtube.com/watch?v=A3WxdlEPg50) | [lyrics](https://genius.com/Diana-ross-touch-me-in-the-morning-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/diana-ross/touch-me-in-the-morning-chords-687921) |
 | White Flag | Dido | [video](https://www.youtube.com/watch?v=j-fWDrZSiZs) | [lyrics](https://genius.com/Dido-white-flag-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dido/white-flag-chords-98623) |
 | Wild Thoughts (Official Video) ft. Rihanna, Bryson Tiller | DJ Khaled | [video](https://www.youtube.com/watch?v=fyaI4-5849w) | [lyrics](https://genius.com/Dj-khaled-wild-thoughts-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dj-khaled/wild-thoughts-chords-2053119) |
+| You Sexy Thing | Hot Chocolate | [video](https://www.youtube.com/watch?v=bKv3K6DfS6w) | [lyrics](https://genius.com/Hot-chocolate-you-sexy-thing-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/hot-chocolate/you-sexy-thing-chords-331329) |
 | You & Me (Flume Remix) | Disclosure | [video](https://www.youtube.com/watch?v=8x-M7AkTvrQ) | [lyrics](https://genius.com/Disclosure-you-and-me-flume-remix-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/flume/you-and-me-chords-2400871) |
 | Zombie | The Cranberries | [video](https://www.youtube.com/watch?v=6Ejga4kJUts) | [lyrics](https://genius.com/The-cranberries-zombie-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-cranberries/zombie-chords-844902) |
 
