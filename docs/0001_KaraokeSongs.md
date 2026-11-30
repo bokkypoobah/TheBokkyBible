@@ -90,6 +90,7 @@ X post <TODO>
 | A Ring Ding Ding Ding | Crazy Frog | [video](https://www.youtube.com/watch?v=RWOHKOCr00U) | n/a | n/a |
 | Chicken Song | J.Geco | [video](https://www.youtube.com/watch?v=msSc7Mv0QHY) | n/a | n/a |
 | Cool ( That Or That) (Best Part Looped + Viral Version) | Cats Dancing | [video](https://www.youtube.com/watch?v=LtYMoNk1vr0) | n/a | n/a |
+| Je t'aime... moi non plus | Serge Gainsbourg & Jane Birkin | [video](https://www.youtube.com/watch?v=GlpDf6XX_j0) | [lyrics](https://genius.com/Jane-birkin-and-serge-gainsbourg-je-taime-moi-non-plus-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/serge-gainsbourg/je-taime-moi-non-plus-chords-916280) |
 | "KING OF SPORTS" Music Video | Gummibär | [video](https://www.youtube.com/watch?v=gs8xkRSfYn4) | n/a | n/a |
 | Music BANANA! | Minions | [video](https://www.youtube.com/watch?v=tE-9qiT4_BY) | n/a | n/a |
 | The Gummy Bear Song | Gummibär | [video](https://www.youtube.com/watch?v=astISOttCQ0) | n/a | n/a |
