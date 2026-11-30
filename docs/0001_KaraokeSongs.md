@@ -78,9 +78,9 @@ X post <TODO>
 | A Ring Ding Ding Ding | Crazy Frog | [video](https://www.youtube.com/watch?v=RWOHKOCr00U) | n/a | n/a |
 | Chicken Song | J.Geco | [video](https://www.youtube.com/watch?v=msSc7Mv0QHY) | n/a | n/a |
 | Cool ( That Or That) (Best Part Looped + Viral Version) | Cats Dancing | [video](https://www.youtube.com/watch?v=LtYMoNk1vr0) | n/a | n/a |
-| "KING OF SPORTS" Music Video - Gummy Bear | Gummibär | [video](https://www.youtube.com/watch?v=gs8xkRSfYn4) | n/a | n/a |
+| "KING OF SPORTS" Music Video | Gummibär | [video](https://www.youtube.com/watch?v=gs8xkRSfYn4) | n/a | n/a |
 | Music BANANA! | Minions | [video](https://www.youtube.com/watch?v=tE-9qiT4_BY) | n/a | n/a |
-| The Gummy Bear Song - Long English Version | Gummibär | [video](https://www.youtube.com/watch?v=astISOttCQ0) | n/a | n/a |
+| The Gummy Bear Song | Gummibär | [video](https://www.youtube.com/watch?v=astISOttCQ0) | n/a | n/a |
 | Worst Elevator Music Ever | uwtitanfan | [video](https://www.youtube.com/watch?v=jAWynFPJJVo&t=83s) | n/a | n/a |
 
 <br />
