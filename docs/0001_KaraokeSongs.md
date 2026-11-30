@@ -26,6 +26,7 @@ X post <TODO>
 | Da Ya Think I'm Sexy? | Rod Stewart  | [video](https://www.youtube.com/watch?v=Hphwfq1wLJs) | [lyrics](https://genius.com/Rod-stewart-da-ya-think-im-sexy-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/rod-stewart/da-ya-think-im-sexy-chords-1191809) |
 | Dancing Queen | ABBA  | [video](https://www.youtube.com/watch?v=xFrGuyw1V8s) | [lyrics](https://genius.com/Abba-dancing-queen-lyrics) | n/a |
 | Dark Horse ft. Juicy J | Katy Perry  | [video](https://www.youtube.com/watch?v=0KSOMA3QBU0) | [lyrics](https://genius.com/Katy-perry-dark-horse-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/katy-perry/dark-horse-chords-1419861) |
+| Get Lucky | Daft Punk | [video](https://www.youtube.com/watch?v=CCHdMIEGaaM) | [lyrics](https://genius.com/Daft-punk-get-lucky-radio-edit-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/daft-punk/get-lucky-chords-1239950) |
 | Hey Ya! | Outkast | [video](https://www.youtube.com/watch?v=PWgvGjAhvIw) | [lyrics](https://genius.com/Outkast-hey-ya-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/outkast/hey-ya-chords-857088) |
 | Hot N Cold | Katy Perry | [video](https://www.youtube.com/watch?v=kTHNpusq654) | [lyrics](https://genius.com/Katy-perry-hot-n-cold-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/katy-perry/hot-n-cold-chords-733932) |
 | I Will Survive | CAKE | [video](https://www.youtube.com/watch?v=f9rCUQjmkxU) | [lyrics](https://genius.com/Cake-i-will-survive-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/cake/i-will-survive-chords-689767) |
