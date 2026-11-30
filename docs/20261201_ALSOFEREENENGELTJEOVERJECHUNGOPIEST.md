@@ -21,7 +21,7 @@ Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible
 
 Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_54d21b64-bf16-45cb-90c0-503725d6d6eb  
 
-X post <TODO>  
+X post https://x.com/BokkyPooBah/status/2127510574384984306  
 
 <br />
 
