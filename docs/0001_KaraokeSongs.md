@@ -39,6 +39,7 @@ X post <TODO>
 | Mr Sandman | The Chordettes | [video](https://www.youtube.com/watch?v=CX45pYvxDiA) | [lyrics](https://genius.com/The-chordettes-mr-sandman-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-chordettes/mr-sandman-chords-847467) |
 | Not Fair | Lily Allen | [video](https://www.youtube.com/watch?v=fUYaosyR4bE) | [lyrics](https://genius.com/Lily-allen-not-fair-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lily-allen/not-fair-chords-793789) |
 | Not If You Were The Last Junkie On Earth | The Dandy Warhols | [video](https://www.youtube.com/watch?v=APrpB-i4d_E) | [lyrics](https://genius.com/The-dandy-warhols-not-if-you-were-the-last-junkie-on-earth-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-dandy-warhols/not-if-you-were-the-last-junkie-on-earth-chords-57298) |
+| Paper Planes | M.I.A. | [video](https://www.youtube.com/watch?v=ewRjZoRtu0Y) | [lyrics](https://genius.com/Mia-paper-planes-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/m-i-a-/paper-planes-chords-764370) |
 | Peaches | The Presidents of the United States of America | [video](https://www.youtube.com/watch?v=3GCrzjVdmSg) | [lyrics](https://genius.com/The-presidents-of-the-united-states-of-america-peaches-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-presidents-of-the-united-states-of-america/peaches-chords-917291) |
 | Pony | Ginuwine | [video](https://www.youtube.com/watch?v=lbnoG2dsUk0) | [lyrics](https://genius.com/Ginuwine-pony-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/ginuwine/pony-chords-1467946) |
 | Powerful (feat. Tarrus Riley) | Major Lazer & Ellie Goulding | [video](https://www.youtube.com/watch?v=o6b9JpBFjd4) | [lyrics](https://genius.com/Major-lazer-powerful-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/major-lazer/powerful-chords-1741472) |
@@ -59,6 +60,7 @@ X post <TODO>
 | These Boots Are Made For Walkin' | Nancy Sinatra | [video](https://www.youtube.com/watch?v=GM1kzbAgo_E) | [lyrics](https://genius.com/Nancy-sinatra-these-boots-are-made-for-walkin-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/nancy-sinatra/these-boots-are-made-for-walkin-chords-113347) |
 | Titanium ft. Sia | David Guetta | [video](https://www.youtube.com/watch?v=JRfuAukYTKg) | [lyrics](https://genius.com/David-guetta-titanium-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/david-guetta/titanium-chords-1098920) |
 | White Flag | Dido | [video](https://www.youtube.com/watch?v=j-fWDrZSiZs) | [lyrics](https://genius.com/Dido-white-flag-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dido/white-flag-chords-98623) |
+| Wild Thoughts (Official Video) ft. Rihanna, Bryson Tiller | DJ Khaled | [video](https://www.youtube.com/watch?v=fyaI4-5849w) | [lyrics](https://genius.com/Dj-khaled-wild-thoughts-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dj-khaled/wild-thoughts-chords-2053119) |
 | Zombie | The Cranberries | [video](https://www.youtube.com/watch?v=6Ejga4kJUts) | [lyrics](https://genius.com/The-cranberries-zombie-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-cranberries/zombie-chords-844902) |
 
 <br />
