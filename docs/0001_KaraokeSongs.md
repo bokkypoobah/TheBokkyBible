@@ -61,6 +61,7 @@ X post <TODO>
 | Titanium ft. Sia | David Guetta | [video](https://www.youtube.com/watch?v=JRfuAukYTKg) | [lyrics](https://genius.com/David-guetta-titanium-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/david-guetta/titanium-chords-1098920) |
 | White Flag | Dido | [video](https://www.youtube.com/watch?v=j-fWDrZSiZs) | [lyrics](https://genius.com/Dido-white-flag-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dido/white-flag-chords-98623) |
 | Wild Thoughts (Official Video) ft. Rihanna, Bryson Tiller | DJ Khaled | [video](https://www.youtube.com/watch?v=fyaI4-5849w) | [lyrics](https://genius.com/Dj-khaled-wild-thoughts-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dj-khaled/wild-thoughts-chords-2053119) |
+| You & Me (Flume Remix) | Disclosure | [video](https://www.youtube.com/watch?v=8x-M7AkTvrQ) | [lyrics](https://genius.com/Disclosure-you-and-me-flume-remix-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/flume/you-and-me-chords-2400871) |
 | Zombie | The Cranberries | [video](https://www.youtube.com/watch?v=6Ejga4kJUts) | [lyrics](https://genius.com/The-cranberries-zombie-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-cranberries/zombie-chords-844902) |
 
 <br />
