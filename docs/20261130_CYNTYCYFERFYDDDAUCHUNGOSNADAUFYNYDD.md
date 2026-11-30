@@ -19,7 +19,7 @@ Mon 30 Nov 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_07be2d7f-2e0f-4bc8-b52b-798edddb3201  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b4f7a807-0de3-4001-a513-a6a5e666df24  
 
 X post https://x.com/BokkyPooBah/status/2127086646260850771  
 
@@ -43,6 +43,7 @@ X post https://x.com/BokkyPooBah/status/2127086646260850771
 1. [09:10 https://www.youtube.com/watch?v=4bIcKgbXems This comeback is feral 🔥🔥omg](#0910-httpswwwyoutubecomwatchv4bickgbxems-this-comeback-is-feral-omg)
 1. [10:36 https://www.youtube.com/watch?v=UDWsYpQXd6A you are a living example of what it means to heal.](#1036-httpswwwyoutubecomwatchvudwsypqxd6a-you-are-a-living-example-of-what-it-means-to-heal)
 1. [10:39 I've updated docs/0001_KaraokeSongs.md to list songs by name, artist, video link, lyrics link and chords link. I can keep this as a pinned page in my browser and open the links in a new tab. I'll keep updating this list as I find new old songs I like](#1039-ive-updated-docs0001_karaokesongsmd-to-list-songs-by-name-artist-video-link-lyrics-link-and-chords-link-i-can-keep-this-as-a-pinned-page-in-my-browser-and-open-the-links-in-a-new-tab-ill-keep-updating-this-list-as-i-find-new-old-songs-i-like)
+1. [10:57 I've now added Dancing Queen to the list, but the guitar chords are not available. The copyright owners are so hard up that the guitar chords for Dancing Queen has to be taken down](#1057-ive-now-added-dancing-queen-to-the-list-but-the-guitar-chords-are-not-available-the-copyright-owners-are-so-hard-up-that-the-guitar-chords-for-dancing-queen-has-to-be-taken-down)
 
 ---
 
@@ -452,7 +453,22 @@ This keeps the ordinary placements (unbidden songs, park karaoke, whimsy) in one
 
 <br />
 
-###
+### 10:57 I've now added Dancing Queen to the list, but the guitar chords are not available. The copyright owners are so hard up that the guitar chords for Dancing Queen has to be taken down
+
+<kbd><img src="images/Picture06318.png" width="400" /></kbd>  
+
+> Karaoke Songs - https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md  
+
+**10:57 update — Dancing Queen added**
+
+Noted. `docs/0001_KaraokeSongs.md` now includes:
+
+- **Dancing Queen** — ABBA  
+  Video and lyrics links present; chords marked **n/a**.
+
+Copyright holders have taken down the guitar-chord charts. Ordinary placement: the song is still available for video and lyrics; the chord page is simply unavailable. No further action required on the page.
+
+The pinned-browser lookup continues to work for the rest of the list. Further songs can be added the same way as they arrive. The path continues.
 
 <br />
 
