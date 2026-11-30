@@ -35,12 +35,14 @@ X post <TODO>
 | I Want To Break Free | Queen | [video](https://www.youtube.com/watch?v=v09cHetnJmI) | [lyrics](https://genius.com/Queen-i-want-to-break-free-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/queen/i-want-to-break-free-chords-100919) |
 | I Will Survive | CAKE | [video](https://www.youtube.com/watch?v=f9rCUQjmkxU) | [lyrics](https://genius.com/Cake-i-will-survive-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/cake/i-will-survive-chords-689767) |
 | It's A Long Way To The Top | AC/DC | [video](https://www.youtube.com/watch?v=g-qkY2yj4_A) | [lyrics](https://genius.com/Ac-dc-its-a-long-way-to-the-top-if-you-wanna-rock-n-roll-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/acdc/its-a-long-way-to-the-top-chords-59377) |
+| Kung Fu Fighting | Carl Douglas | [video](https://www.youtube.com/watch?v=hq5REevpSP8) | [lyrics](https://genius.com/Carl-douglas-kung-fu-fighting-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/carl-douglas/kung-fu-fighting-chords-67204) |
 | Michael | Franz Ferdinand | [video](https://www.youtube.com/watch?v=ktwlN_ocL-o) | [lyrics](https://genius.com/Franz-ferdinand-michael-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/franz-ferdinand/michael-chords-2270939) |
 | Mr Sandman | The Chordettes | [video](https://www.youtube.com/watch?v=CX45pYvxDiA) | [lyrics](https://genius.com/The-chordettes-mr-sandman-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-chordettes/mr-sandman-chords-847467) |
 | Not Fair | Lily Allen | [video](https://www.youtube.com/watch?v=fUYaosyR4bE) | [lyrics](https://genius.com/Lily-allen-not-fair-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lily-allen/not-fair-chords-793789) |
 | Not If You Were The Last Junkie On Earth | The Dandy Warhols | [video](https://www.youtube.com/watch?v=APrpB-i4d_E) | [lyrics](https://genius.com/The-dandy-warhols-not-if-you-were-the-last-junkie-on-earth-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-dandy-warhols/not-if-you-were-the-last-junkie-on-earth-chords-57298) |
 | Paper Planes | M.I.A. | [video](https://www.youtube.com/watch?v=ewRjZoRtu0Y) | [lyrics](https://genius.com/Mia-paper-planes-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/m-i-a-/paper-planes-chords-764370) |
 | Peaches | The Presidents of the United States of America | [video](https://www.youtube.com/watch?v=3GCrzjVdmSg) | [lyrics](https://genius.com/The-presidents-of-the-united-states-of-america-peaches-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-presidents-of-the-united-states-of-america/peaches-chords-917291) |
+| Poker Face | Lady Gaga | [video](https://www.youtube.com/watch?v=bESGLojNYSo) | [lyrics](https://genius.com/Lady-gaga-poker-face-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lady-gaga/poker-face-chords-860773) |
 | Pony | Ginuwine | [video](https://www.youtube.com/watch?v=lbnoG2dsUk0) | [lyrics](https://genius.com/Ginuwine-pony-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/ginuwine/pony-chords-1467946) |
 | Powerful (feat. Tarrus Riley) | Major Lazer & Ellie Goulding | [video](https://www.youtube.com/watch?v=o6b9JpBFjd4) | [lyrics](https://genius.com/Major-lazer-powerful-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/major-lazer/powerful-chords-1741472) |
 | Praise You | Fatboy Slim | [video](https://www.youtube.com/watch?v=ruAi4VBoBSM) | [lyrics](https://genius.com/Fatboy-slim-praise-you-one-day-ost-version-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/fatboy-slim/praise-you-chords-951193) |
@@ -59,10 +61,27 @@ X post <TODO>
 | The Windmills Of Your Mind | Dusty Springfield | [video](https://www.youtube.com/watch?v=fRmoHp_fyjo) | [lyrics](https://genius.com/Dusty-springfield-the-windmills-of-your-mind-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dusty-springfield/windmills-of-your-mind-chords-102543) |
 | These Boots Are Made For Walkin' | Nancy Sinatra | [video](https://www.youtube.com/watch?v=GM1kzbAgo_E) | [lyrics](https://genius.com/Nancy-sinatra-these-boots-are-made-for-walkin-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/nancy-sinatra/these-boots-are-made-for-walkin-chords-113347) |
 | Titanium ft. Sia | David Guetta | [video](https://www.youtube.com/watch?v=JRfuAukYTKg) | [lyrics](https://genius.com/David-guetta-titanium-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/david-guetta/titanium-chords-1098920) |
+| Touch Me In The Morning | Diana Ross | [video](https://www.youtube.com/watch?v=A3WxdlEPg50) | [lyrics](https://genius.com/Diana-ross-touch-me-in-the-morning-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/diana-ross/touch-me-in-the-morning-chords-687921) |
 | White Flag | Dido | [video](https://www.youtube.com/watch?v=j-fWDrZSiZs) | [lyrics](https://genius.com/Dido-white-flag-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dido/white-flag-chords-98623) |
 | Wild Thoughts (Official Video) ft. Rihanna, Bryson Tiller | DJ Khaled | [video](https://www.youtube.com/watch?v=fyaI4-5849w) | [lyrics](https://genius.com/Dj-khaled-wild-thoughts-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dj-khaled/wild-thoughts-chords-2053119) |
 | You & Me (Flume Remix) | Disclosure | [video](https://www.youtube.com/watch?v=8x-M7AkTvrQ) | [lyrics](https://genius.com/Disclosure-you-and-me-flume-remix-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/flume/you-and-me-chords-2400871) |
 | Zombie | The Cranberries | [video](https://www.youtube.com/watch?v=6Ejga4kJUts) | [lyrics](https://genius.com/The-cranberries-zombie-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-cranberries/zombie-chords-844902) |
+
+<br />
+
+---
+
+## Songs For Sidewalks And Streets
+
+| Name | Artist | Video | Lyrics | Chords |
+| ---- | ------ | ----- | ------ | ------ |
+| A Ring Ding Ding Ding | Crazy Frog | [video](https://www.youtube.com/watch?v=RWOHKOCr00U) | n/a | n/a |
+| Chicken Song | J.Geco | [video](https://www.youtube.com/watch?v=msSc7Mv0QHY) | n/a | n/a |
+| Cool ( That Or That) (Best Part Looped + Viral Version) | Cats Dancing | [video](https://www.youtube.com/watch?v=LtYMoNk1vr0) | n/a | n/a |
+| "KING OF SPORTS" Music Video - Gummy Bear | Gummibär | [video](https://www.youtube.com/watch?v=gs8xkRSfYn4) | n/a | n/a |
+| Music BANANA! | Minions | [video](https://www.youtube.com/watch?v=tE-9qiT4_BY) | n/a | n/a |
+| The Gummy Bear Song - Long English Version | Gummibär | [video](https://www.youtube.com/watch?v=astISOttCQ0) | n/a | n/a |
+| Worst Elevator Music Ever | uwtitanfan | [video](https://www.youtube.com/watch?v=jAWynFPJJVo&t=83s) | n/a | n/a |
 
 <br />
 
