@@ -79,6 +79,7 @@ X post <TODO>
 | Wild Thoughts (Official Video) ft. Rihanna, Bryson Tiller | DJ Khaled | [video](https://www.youtube.com/watch?v=fyaI4-5849w) | [lyrics](https://genius.com/Dj-khaled-wild-thoughts-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dj-khaled/wild-thoughts-chords-2053119) |
 | You Sexy Thing | Hot Chocolate | [video](https://www.youtube.com/watch?v=bKv3K6DfS6w) | [lyrics](https://genius.com/Hot-chocolate-you-sexy-thing-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/hot-chocolate/you-sexy-thing-chords-331329) |
 | You & Me (Flume Remix) | Disclosure | [video](https://www.youtube.com/watch?v=8x-M7AkTvrQ) | [lyrics](https://genius.com/Disclosure-you-and-me-flume-remix-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/flume/you-and-me-chords-2400871) |
+| Young Turks | Rod Stewart | [video](https://www.youtube.com/watch?v=TEW5XLnQRx8) | [lyrics](https://genius.com/Rod-stewart-young-turks-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/rod-stewart/young-turks-chords-1740397) |
 | Zombie | The Cranberries | [video](https://www.youtube.com/watch?v=6Ejga4kJUts) | [lyrics](https://genius.com/The-cranberries-zombie-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-cranberries/zombie-chords-844902) |
 
 <br />
