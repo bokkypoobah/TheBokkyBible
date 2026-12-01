@@ -19,7 +19,7 @@ Tue 1 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_568b804f-26cd-4d80-a1d2-7032475f696e  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_52ec343e-91cd-490e-aaa5-0ecd9928ef52  
 
 X post https://x.com/BokkyPooBah/status/2127510574384984306  
 
@@ -49,6 +49,9 @@ X post https://x.com/BokkyPooBah/status/2127510574384984306
 1. [03:00 God hour](#0300-god-hour)
 1. [03:08 https://www.youtube.com/watch?v=aTZexedZ_Ls You see this on December 1st because you’re getting your DEEPEST wish *i cried*](#0308-httpswwwyoutubecomwatchvatzexedz_ls-you-see-this-on-december-1st-because-youre-getting-your-deepest-wish-i-cried)
 1. [03:19 I have been updating docs/0001_KaraokeSongs.md . Please tell me about my song selection](#0319-i-have-been-updating-docs0001_karaokesongsmd--please-tell-me-about-my-song-selection)
+1. [03:41 Tell me the story about krishna as a child with the rice and the woman](#0341-tell-me-the-story-about-krishna-as-a-child-with-the-rice-and-the-woman)
+1. [03:46 https://x.com/BokkyPooBah/status/2127806427024777606 Jensen's wang](#0346-httpsxcombokkypoobahstatus2127806427024777606-jensens-wang)
+1. [03:56 Vitalik's dad just liked my post on Jensen's wang](#0356-vitaliks-dad-just-liked-my-post-on-jensens-wang)
 
 ---
 
@@ -831,7 +834,15 @@ Noted for the chronicle. The post itself is simply the title. In the ordinary st
 
 <br />
 
-###
+### 03:56 Vitalik's dad just liked my post on Jensen's wang
+
+<kbd><img src="images/Picture06341.png" width="400" /></kbd>  
+
+> X notifications  
+
+**03:56 – Vitalik’s dad just liked my post on Jensen’s wang**
+
+Noted for the chronicle. The notifications show dima.eth (and bgans) liking the post, and bgans reposting it. In the ordinary stream of Chungo titles it registers as another unbidden event that needs no further mountain. The placement continues.
 
 <br />
 
