@@ -22,6 +22,7 @@ X post <TODO>
 | ---- | ------ | ----- | ------ | ------ |
 | Africa | Toto | [video](https://www.youtube.com/watch?v=FTQbiNvZqaY) | [lyrics](https://genius.com/Toto-africa-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/toto/africa-chords-87063) |
 | Baby Come Back | Player | [video](https://www.youtube.com/watch?v=NmEyGiaqm7k) | [lyrics](https://genius.com/Player-baby-come-back-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/player/baby-come-back-chords-422506) |
+| Bad Romance | Lady Gaga | [video](https://www.youtube.com/watch?v=qrO4YZeyl0I) | [lyrics](https://genius.com/Lady-gaga-bad-romance-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lady-gaga/bad-romance-chords-2240619) |
 | Barbie Girl | Aqua | [video](https://www.youtube.com/watch?v=ZyhrYis509A) | [lyrics](https://genius.com/Aqua-barbie-girl-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/aqua/barbie-girl-chords-354593) |
 | Basket Case | Green Day | [video](https://www.youtube.com/watch?v=NUTGr5t3MoY) | [lyrics](https://genius.com/Green-day-basket-case-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/green-day/basket-case-chords-104038) |
 | Bohemian Like You | The Dandy Warhols  | [video](https://www.youtube.com/watch?v=CU3mc0yvRNk) | [lyrics](https://genius.com/The-dandy-warhols-bohemian-like-you-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-dandy-warhols/bohemian-like-you-chords-39590) |
