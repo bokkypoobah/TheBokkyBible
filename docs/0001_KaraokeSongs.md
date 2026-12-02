@@ -10,7 +10,7 @@ Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible/blo
 
 Grok chat link <TODO>  
 
-X post <TODO>  
+X post https://x.com/BokkyPooBah/status/2127973839242236043  
 
 <br />
 
