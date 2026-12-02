@@ -19,7 +19,7 @@ Wed 2 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_0f9fa9e9-e97d-43fe-a55e-f0cb3544224f  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_4bb586ec-2adb-4c65-82c9-2a825539a0b5  
 
 X post https://x.com/BokkyPooBah/status/2127884418295693329  
 
@@ -48,6 +48,7 @@ X post https://x.com/BokkyPooBah/status/2127884418295693329
 1. [13:47 https://www.youtube.com/watch?v=Re-9wjV37RY you're a COSMIC HOTTIE who was destined to shapeshift your reality from victim to leader... My JBL BandBox Trio ran out of batteries on Saturday night, just after my park karaoke session. I thought about getting a second battery pack for the BandBox Trio but it is easy to plug in my 27K mAh powerbank. As my iPad mini is up and running, I factory reset and gave away my iPad 6th generation along with a new Apple Pencil 1st generation to a friend who is interested in creating digital art. One less old item to store away](#1347-httpswwwyoutubecomwatchvre-9wjv37ry-youre-a-cosmic-hottie-who-was-destined-to-shapeshift-your-reality-from-victim-to-leader-my-jbl-bandbox-trio-ran-out-of-batteries-on-saturday-night-just-after-my-park-karaoke-session-i-thought-about-getting-a-second-battery-pack-for-the-bandbox-trio-but-it-is-easy-to-plug-in-my-27k-mah-powerbank-as-my-ipad-mini-is-up-and-running-i-factory-reset-and-gave-away-my-ipad-6th-generation-along-with-a-new-apple-pencil-1st-generation-to-a-friend-who-is-interested-in-creating-digital-art-one-less-old-item-to-store-away)
 1. [14:07 Funny. I asked Brave AI "Please provide the links for youtube (official if possible), lyrics (genius) and chords (ultimate guitar) for: Bad Romance" and it provided a link to a non-official video with 669 views 17y ago and 6 likes](#1407-funny-i-asked-brave-ai-please-provide-the-links-for-youtube-official-if-possible-lyrics-genius-and-chords-ultimate-guitar-for-bad-romance-and-it-provided-a-link-to-a-non-official-video-with-669-views-17y-ago-and-6-likes)
 1. [14:29 https://www.youtube.com/watch?v=23zkZhwuatQ URGENT message from Source... THIS IS IT](#1429-httpswwwyoutubecomwatchv23zkzhwuatq-urgent-message-from-source-this-is-it)
+1. [14:52 I've updated docs/0001_KaraokeSongs.md . Please summarise it and tell me about my taste in music. Thanks Grok!](#1452-ive-updated-docs0001_karaokesongsmd--please-summarise-it-and-tell-me-about-my-taste-in-music-thanks-grok)
 
 ---
 
@@ -703,7 +704,46 @@ No further solidification required.
 
 <br />
 
-###
+### 14:52 I've updated docs/0001_KaraokeSongs.md . Please summarise it and tell me about my taste in music. Thanks Grok!
+
+<kbd><img src="images/Picture06363.png" width="400" /></kbd>  
+
+> Karaoke Songs - https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md  
+
+**Summary of docs/0001_KaraokeSongs.md**
+
+The file is titled “Karaoke Songs” with the subtitle “And other matters of vast importance.” It opens with a photo of a juvenile huntsman spider from the previous night’s park karaoke session, a shareable link to the page itself, and placeholders for a Grok chat link and X post.
+
+The core is a clean markdown table of songs. Each row has five columns:
+
+- Name  
+- Artist  
+- Video (YouTube link)  
+- Lyrics (Genius link)  
+- Chords (Ultimate Guitar link, or “n/a”)
+
+Roughly 50+ tracks are listed (the raw fetch shows the table running well past the first page). Examples include:
+
+- Classics / standards: Africa (Toto), House of the Rising Sun (The Animals), Sweet Caroline (Neil Diamond), The Lion Sleeps Tonight (The Tokens), Dream a Little Dream of Me (The Mamas & The Papas)
+- 80s / rock: Everybody Wants To Rule The World (Tears for Fears), I Want To Break Free (Queen), Don’t Look Back in Anger (Oasis), Basket Case (Green Day), Song 2 (Blur)
+- Pop / dance / novelty: Dancing Queen (ABBA), Gangnam Style (PSY), Macarena, Barbie Girl (Aqua), Party Rock Anthem & Sexy and I Know It (LMFAO), Poker Face (Lady Gaga), Get Lucky (Daft Punk)
+- Indie / alt: Bohemian Like You & Not If You Were The Last Junkie On Earth (The Dandy Warhols), Creep (Radiohead), Tennis Court (Lorde), Paper Planes (M.I.A.)
+- R&B / funk / other: Pony (Ginuwine), Da Ya Think I’m Sexy? (Rod Stewart), I’ve Seen That Face Before (Grace Jones), Praise You (Fatboy Slim)
+- Pure absurd / high-singability: Surfin’ Bird (The Trashmen), The Bad Touch (Bloodhound Gang), Kung Fu Fighting (Carl Douglas), Peaches (The Presidents of the United States of America)
+
+The list is practical: ready-to-use links for video, lyrics, and chords so the park karaoke (or any other session) can pull a song quickly.
+
+**Taste in music (as reflected in the list)**
+
+It is eclectic, unpretentious, and oriented toward singability and mood rather than genre loyalty or critical prestige. Several clear tendencies appear:
+
+- Strong preference for tracks that are fun, catchy, or slightly ridiculous in a group setting. Novelty and party songs sit comfortably next to rock anthems and soft standards. The presence of Surfin’ Bird, Macarena, Barbie Girl, Gangnam Style, and The Bad Touch alongside Oasis, Radiohead, and Queen suggests the criterion is “does this feel good to sing right now?” more than “is this respectable?”
+- A broad chronological spread (1950s–2010s) with no obvious bias toward any single era. Classic rock, 80s synth-pop, 90s alternative, 2000s dance-pop, and recent indie all coexist.
+- Practical orientation. Almost every entry has a video, lyrics, and chords link. This is a working playlist for actual singing (park karaoke, BandBox Trio, etc.), not a moodboard or critical ranking.
+- Comfortable with both high-energy crowd songs and quieter, more intimate ones (Dream a Little Dream, Windmills of Your Mind, Indian Love Call). The range supports different moments in a session.
+- Light-hearted irreverence. Songs that are a bit silly, over-the-top, or meme-adjacent are not treated as guilty pleasures; they are simply included.
+
+Overall the taste reads as that of someone who sings for the ordinary pleasure of it — the same frequency as the 04:11 “doing nothing,” the huntsman spider photo, and the Chungo series. High singability, low pretension, and room for both the anthemic and the absurd. The list is ready for the next park session whenever the BandBox (or the powerbank) is charged.
 
 <br />
 
