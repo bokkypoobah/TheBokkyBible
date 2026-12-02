@@ -21,6 +21,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Name | Artist | Video | Lyrics | Chords |
 | ---- | ------ | ----- | ------ | ------ |
 | Africa | Toto | [video](https://www.youtube.com/watch?v=FTQbiNvZqaY) | [lyrics](https://genius.com/Toto-africa-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/toto/africa-chords-87063) |
+| Babooshka | Kate Bush | [video](https://www.youtube.com/watch?v=6xckBwPdo1c) | [lyrics](https://genius.com/Kate-bush-babooshka-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/kate-bush/babooshka-chords-1840716) |
 | Baby Come Back | Player | [video](https://www.youtube.com/watch?v=NmEyGiaqm7k) | [lyrics](https://genius.com/Player-baby-come-back-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/player/baby-come-back-chords-422506) |
 | Bad Romance | Lady Gaga | [video](https://www.youtube.com/watch?v=qrO4YZeyl0I) | [lyrics](https://genius.com/Lady-gaga-bad-romance-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lady-gaga/bad-romance-chords-2240619) |
 | Barbie Girl | Aqua | [video](https://www.youtube.com/watch?v=ZyhrYis509A) | [lyrics](https://genius.com/Aqua-barbie-girl-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/aqua/barbie-girl-chords-354593) |
