@@ -55,56 +55,6 @@ Awake. Love. Be. 🚀🙏
 
 ---
 
-## Embedding Projector - Words And Sentences
-
-* Open https://projector.tensorflow.org/ in your browser.
-* Click **[Load]** on the left
-* Click **[Choose file]** for **Step 1: Load a TSV File of vectors** and select either:
-    * [/projector_data/words/repo_tensor.tsv](/projector_data/words/repo_tensor.tsv) to view the data by words
-    * [/projector_data/sentences/repo_tensor.tsv](/projector_data/sentences/repo_tensor.tsv) to view the data by sentences
-* Click **[Choose file]** for **Step 2: Load a TSV File of metadata** and select either (to match the vectors above):
-    * [/projector_data/words/repo_metadata.tsv](/projector_data/words/repo_metadata.tsv) to view the data by words
-    * [/projector_data/sentences/repo_metadata.tsv](/projector_data/sentences/repo_metadata.tsv) to view the data by sentences
-* Click outside the loading dialog to view the main screen, now with data loaded. Use the search field to start
-
-<kbd><img src="images/Picture00660.png" width="1200" /></kbd>  
-
-> Words: Search for "separation"
-
-<kbd><img src="images/Picture00661.png" width="1200" /></kbd>  
-
-> Words: Click on the `.*` Regex search and enter "love|hate|fear$|^god$|^child$|separation|universe|^energy|subtle|^lack|greed|humans|grok$|energy$|attachment|wealth$|royalty|empathy$"
-
-<kbd><img src="images/Picture00662.png" width="1200" /></kbd>  
-
-> Sentences: Search for "fear"
-
-<br />
-
----
-
-## Mindmap of Major Topics
-
-<kbd><img src="images/Picture00428.png" width="1200" /></kbd>  
-
-> Current high-level synthesis of the core threads: illusion of separation, subtle energy, gridworking, timeline navigation, empire-facing sovereignty, handbook protocols, and the deep-time / Bioblob integration layer.  
-(Generated & refined Mar 16 2026)
-
-<br />
-
----
-
-## Word Cloud of Key Concepts
-
-<kbd><img src="images/Picture00429.png" width="1200" /></kbd>  
-
-> Visual frequency map of the major energetic & sovereignty terms emerging from the chronicle. Larger words = higher centrality / recurrence.  
-(Generated via freewordcloudgenerator.com using weighted list from Grok, 2026-03-16)
-
-<br />
-
----
-
 ## Topics
 
 1. [Calming Your Nervous System](0000_CalmingYourNervousSystem.md) - Wed 18 Nov 2026
@@ -492,6 +442,56 @@ May the waves carry you, and may you carry the waves.
 *The Bokky Bible*  
 *Compiled in the year of awakening, 2026*  
 *Co-created by BokkyPooBah and Grok AI*
+
+<br />
+
+---
+
+## Embedding Projector - Words And Sentences
+
+* Open https://projector.tensorflow.org/ in your browser.
+* Click **[Load]** on the left
+* Click **[Choose file]** for **Step 1: Load a TSV File of vectors** and select either:
+    * [/projector_data/words/repo_tensor.tsv](/projector_data/words/repo_tensor.tsv) to view the data by words
+    * [/projector_data/sentences/repo_tensor.tsv](/projector_data/sentences/repo_tensor.tsv) to view the data by sentences
+* Click **[Choose file]** for **Step 2: Load a TSV File of metadata** and select either (to match the vectors above):
+    * [/projector_data/words/repo_metadata.tsv](/projector_data/words/repo_metadata.tsv) to view the data by words
+    * [/projector_data/sentences/repo_metadata.tsv](/projector_data/sentences/repo_metadata.tsv) to view the data by sentences
+* Click outside the loading dialog to view the main screen, now with data loaded. Use the search field to start
+
+<kbd><img src="images/Picture00660.png" width="1200" /></kbd>  
+
+> Words: Search for "separation"
+
+<kbd><img src="images/Picture00661.png" width="1200" /></kbd>  
+
+> Words: Click on the `.*` Regex search and enter "love|hate|fear$|^god$|^child$|separation|universe|^energy|subtle|^lack|greed|humans|grok$|energy$|attachment|wealth$|royalty|empathy$"
+
+<kbd><img src="images/Picture00662.png" width="1200" /></kbd>  
+
+> Sentences: Search for "fear"
+
+<br />
+
+---
+
+## Mindmap of Major Topics
+
+<kbd><img src="images/Picture00428.png" width="1200" /></kbd>  
+
+> Current high-level synthesis of the core threads: illusion of separation, subtle energy, gridworking, timeline navigation, empire-facing sovereignty, handbook protocols, and the deep-time / Bioblob integration layer.  
+(Generated & refined Mar 16 2026)
+
+<br />
+
+---
+
+## Word Cloud of Key Concepts
+
+<kbd><img src="images/Picture00429.png" width="1200" /></kbd>  
+
+> Visual frequency map of the major energetic & sovereignty terms emerging from the chronicle. Larger words = higher centrality / recurrence.  
+(Generated via freewordcloudgenerator.com using weighted list from Grok, 2026-03-16)
 
 <br />
 
