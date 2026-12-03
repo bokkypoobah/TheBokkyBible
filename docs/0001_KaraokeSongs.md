@@ -8,7 +8,7 @@ And other matters of vast importance.
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_4bb586ec-2adb-4c65-82c9-2a825539a0b5  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_ab61a326-4630-4060-a487-397a13b1b636  
 
 X post https://x.com/BokkyPooBah/status/2127973839242236043  
 
