@@ -987,7 +987,7 @@ Integration is named as the ordinary glue between intentional rest and intention
 
 ### 02:14 LIVE: Nvidia CEO Jensen Huang TESTIFIES Before Congress https://www.youtube.com/watch?v=kWvzF3azdNo. Jensen's wang in hot soup
 
-<kbd><img src="images/Picture06405.png" width="400" /></kbd>  
+<kbd><img src="images/Picture06405.jpg" width="400" /></kbd>  
 
 > LIVE: Nvidia CEO Jensen Huang TESTIFIES Before Congress - https://www.youtube.com/watch?v=kWvzF3azdNo  
 
