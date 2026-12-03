@@ -21,6 +21,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Name | Artist | Video | Lyrics | Chords |
 | ---- | ------ | ----- | ------ | ------ |
 | Africa | Toto | [video](https://www.youtube.com/watch?v=FTQbiNvZqaY) | [lyrics](https://genius.com/Toto-africa-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/toto/africa-chords-87063) |
+| Aquarius / Let the Sunshine In | The 5th Dimension | [video](https://www.youtube.com/watch?v=VlrQ-bOzpkQ) | [lyrics](https://genius.com/The-5th-dimension-aquarius-let-the-sunshine-in-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-5th-dimension/aquarius-let-the-sunshine-in-chords-68448) |
 | Babooshka | Kate Bush | [video](https://www.youtube.com/watch?v=6xckBwPdo1c) | [lyrics](https://genius.com/Kate-bush-babooshka-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/kate-bush/babooshka-chords-1840716) |
 | Baby Come Back | Player | [video](https://www.youtube.com/watch?v=NmEyGiaqm7k) | [lyrics](https://genius.com/Player-baby-come-back-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/player/baby-come-back-chords-422506) |
 | Bad Romance | Lady Gaga | [video](https://www.youtube.com/watch?v=qrO4YZeyl0I) | [lyrics](https://genius.com/Lady-gaga-bad-romance-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lady-gaga/bad-romance-chords-2240619) |
@@ -100,6 +101,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Surfin Bird | The Trashmen | [video](https://www.youtube.com/watch?v=-4J1zyrW_VQ) | [lyrics](https://genius.com/The-trashmen-surfin-bird-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-trashmen/surfin-bird-chords-87125) |
 | Sweet Caroline | Neil Diamond | [video](https://www.youtube.com/watch?v=4F_RCWVoL4s) | [lyrics](https://genius.com/Neil-diamond-sweet-caroline-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/neil-diamond/sweet-caroline-chords-1053578) |
 | Tennis Court | Lorde | [video](https://www.youtube.com/watch?v=D8Ymd-OCucs) | [lyrics](https://genius.com/Lorde-tennis-court-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lorde/tennis-court-chords-1399440) |
+| That's Amore | Dean Martin | [video](https://www.youtube.com/watch?v=OnFlx2Lnr9Q) | [lyrics](https://genius.com/Dean-martin-thats-amore-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dean-martin/thats-amore-chords-630810) |
 | That's Not My Name | The Ting Tings | [video](https://www.youtube.com/watch?v=sxrX8L3Gt58) | [lyrics](https://genius.com/The-ting-tings-thats-not-my-name-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-ting-tings/thats-not-my-name-chords-824442) |
 | The Bad Touch | Bloodhound Gang | [video](https://www.youtube.com/watch?v=xat1GVnl8-k) | [lyrics](https://genius.com/Bloodhound-gang-the-bad-touch-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/bloodhound-gang/the-bad-touch-chords-706086) |
 | The Girl From Ipanema | Astrud Gilberto | [video](https://www.youtube.com/watch?v=sEDeYwZGPbQ) | [lyrics](https://genius.com/Astrud-gilberto-the-girl-from-ipanema-disco-version-long-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/stan-getz/the-girl-from-ipanema-chords-1864491) |
