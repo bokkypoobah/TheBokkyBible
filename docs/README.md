@@ -353,6 +353,7 @@ Awake. Love. Be. 🚀🙏
 1. [ECH HUNN DE CHUNGO](20261202_ECHHUNNDECHUNGO.md) - Wed 2 Dec 2026
 1. [Jensen's Wang](20261203_JensensWang.md) - Thu 3 Dec 2026
 1. [BENYEN SAN KACHE CHUNGO](20261204_BENYENSANKACHECHUNGO.md) - Fri 4 Dec 2026
+1. [KEMUR ALLT MEÐ KALDA CHUNGO](20261205_KEMURALLTMEDKALDACHUNGO.md) - Sat 5 Dec 2026
 
 See also [Global Table Of Content](GlobalTableOfContent.md)
 
