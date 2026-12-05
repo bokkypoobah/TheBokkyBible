@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Sat 5 Dec 2026
-> Prev: [Fri 4 Dec 2026](20261204_BENYENSANKACHECHUNGO.md) Next: []()
+> Prev: [Fri 4 Dec 2026](20261204_BENYENSANKACHECHUNGO.md) Next: [Sun 6 Dec 2026](20261206_LLONLLYGODLLENIBOCHUNGO.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
@@ -615,18 +615,6 @@ One of the first couple said they had awakened to their god consciousness after 
 **Placement**
 
 The night continued the ordinary path already underway: music and presence arriving first, then adjusting without resistance when asked, the wine offered and received, the later return of the music, the karaoke that simply kept going until the battery ended, the migration to the playground, the brief exchange about awakening after civil war, the Uber Eats backpacker who sang and danced, the shared drumming. No bracing, no performance required — just the flow of the evening and the people who arrived into it. The djembe left behind is noted as it is; the search later is the next ordinary step. All is well.
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
 
 <br />
 
