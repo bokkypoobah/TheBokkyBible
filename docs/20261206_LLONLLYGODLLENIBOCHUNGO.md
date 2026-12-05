@@ -19,7 +19,7 @@ Sun 6 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link <TODO>  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_3ea98829-6417-432a-bb6b-1de2b1277dbc  
 
 X post <TODO>  
 
