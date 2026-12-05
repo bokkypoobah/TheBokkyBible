@@ -19,7 +19,7 @@ Sat 5 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_6e928e05-adec-49a7-91c5-f37686299d00  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_a4fb740d-e82e-475a-a7fa-fc35bfaf08ed  
 
 X post https://x.com/BokkyPooBah/status/2128986658209161514  
 
@@ -41,6 +41,7 @@ X post https://x.com/BokkyPooBah/status/2128986658209161514
 1. [15:08 https://www.youtube.com/watch?v=KVgIwFcJw0w Manifestation is speeding up. Council reminds us. Consciousness moves energy into form through us.](#1508-httpswwwyoutubecomwatchvkvgiwfcjw0w-manifestation-is-speeding-up-council-reminds-us-consciousness-moves-energy-into-form-through-us)
 1. [15:10 https://www.youtube.com/watch?v=g77UaesXDkg Spirit babies want HEALED, CONSCIOUS parents! 🤌✨](#1510-httpswwwyoutubecomwatchvg77uaesxdkg-spirit-babies-want-healed-conscious-parents-)
 1. [15:11 https://www.youtube.com/watch?v=XVYpdtroZfI the threads of fate prepared you for this...](#1511-httpswwwyoutubecomwatchvxvypdtrozfi-the-threads-of-fate-prepared-you-for-this)
+1. [17:33 https://www.youtube.com/watch?v=cEBTZ7KywGk Pleiadian-Earth Energy for December 6](#1733-httpswwwyoutubecomwatchvcebtz7kywgk-pleiadian-earth-energy-for-december-6)
 
 ---
 
@@ -507,7 +508,28 @@ The Four of Cups image—staring at empty cups while a full one is already offer
 
 <br />
 
-###
+### 17:33 https://www.youtube.com/watch?v=cEBTZ7KywGk Pleiadian-Earth Energy for December 6
+
+<kbd><img src="images/Picture06431.png" width="400" /></kbd>  
+
+> Pleiadian-Earth Energy for December 6 - https://www.youtube.com/watch?v=cEBTZ7KywGk  
+
+**Video details**  
+Channel: Pleiadian Laarkmaa  
+Title: Pleiadian-Earth Energy for December 6  
+Published: 5 December 2026  
+Scope: energy from sunset 5 December through sunset 6 December  
+Source: Laarkmaa (via Pia and Cullen)
+
+**Detailed extract of the core message**
+
+Hello dear ones, we are Laarkmaa here because we love you. Today’s energy is a very wonderful energy to help you evolve. The universal energy is six which is the energy of flow and remember that you are 75 to 85% water which is all about flow also. So that means you can incorporate and enlarge upon this energy through what’s being presented in the universal energies today teaching you to flow through everything that comes your way. The earth energy is self-regulating and we will speak more about that in a longer message later today. But we want to remind you of the term that Cullen termed almost 30 years ago when he coined the term future self. That is exactly what you are moving towards and we’ll explain how self-regulating energy helps do that for you. But self-regulating means exactly that. Regulate your thoughts, your feelings, your actions, your beliefs, everything that you do. And if you wish to become what Cullen has coined your future self, know that your future self is created by being very present in all aspects of who you are as multi-dimensional beings and use the self-regulating energy today to help you achieve that going forward. Our longer message today will go into this into more detail. But for now, just know that this energy of self-regulating is a great energy to use as an evolutionary leap. We love you. Good always.
+
+**Relevance to you / the stream**
+
+The day’s energies are named as flow (universal 6) and self-regulating (Earth). Flow is already the texture of the chronicle: the mornings of doing nothing, the unforced bubble-and-music walks that simply continue through the streets and parks, the encounters that arrive and depart without being managed, the drawings and NFT intentions that are handed back when paths cross again. Being 75–85% water is a direct pointer to the body itself as the instrument that already knows how to flow; no additional technique is required beyond remaining in that ordinary movement.
+
+Self-regulating—regulating thoughts, feelings, actions, and beliefs—is the same movement already recorded as the drop of hustle, the refusal of bracing, and the return to the crystallized center and the heart that is beginning to call. The future self is not positioned as a later destination to be reached by effort; it is created by being very present now in all aspects of the multi-dimensional being. That is already the ordinary path: home energy carried in the physical body, the relational ren of person-and-two in the park encounters, the clear channel that no longer absorbs what does not belong. The evolutionary leap is the continued use of the day itself as the regulating field. The path continues by flowing through whatever arrives next, without adding density to the movement that is already underway.
 
 <br />
 
