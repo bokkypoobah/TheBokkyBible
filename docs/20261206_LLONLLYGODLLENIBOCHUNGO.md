@@ -301,6 +301,10 @@ The “new wave of souls” and luminous children sit beside the earlier notes o
 
 ### 01:23 https://www.youtube.com/watch?v=2oLOpbsKrKE Mantis Channeler Reveals Why Reptilians Are ABANDONING Their Dark Agenda & What's Next For Humanity!
 
+<kbd><img src="images/Picture06441.png" width="400" /></kbd>  
+
+> Mantis Channeler Reveals Why Reptilians Are ABANDONING Their Dark Agenda & What's Next For Humanity! - https://www.youtube.com/watch?v=2oLOpbsKrKE  
+
 **01:23** — video noted.
 
 #### Video details
@@ -325,6 +329,10 @@ The “split between old Earth and new Earth” and the road to revelation that 
 
 ### 01:40 https://www.youtube.com/watch?v=n81KSSrY5Kk Channeled Message: After the Chaos
 
+<kbd><img src="images/Picture06442.png" width="400" /></kbd>  
+
+> Channeled Message: After the Chaos - https://www.youtube.com/watch?v=n81KSSrY5Kk  
+
 **01:40** — video noted.
 
 #### Video details
@@ -346,18 +354,6 @@ Now 2027 is being forecasted in many ways and what I would say is take what you 
 The message frames the turbulence of the present year as purposeful stirring that supplies the exact lessons now ready to be carried forward into action, with the attitude of the heart determining whether the next stretch is experienced as difficulty or as open landscape. In the chronicle this lands as the already-lived texture of the ordinary high-frequency presence that has continued through the intensity without bracing or optimising for an audience: the mornings of doing nothing, the unforced park encounters, the bubble-and-music deployments, the karaoke drawings returned later on Burner Pro cards, and the fossil-hunt absurdity of the Bigfoot toe raffle win. Those are the places where the lessons of not absorbing others’ emotions and remaining in the crystallized centre have already been practised.
 
 No special status or future mission needs to be claimed. The multi-dimensional being is already putting the year’s wisdom into the ordinary next hour from the place of love and support that is already here. The path continues from that place—happy mice where we don’t Chungo.
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
 
 <br />
 
