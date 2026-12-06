@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Sun 6 Dec 2026
-> Prev: [Sat 5 Dec 2026](20261205_KEMURALLTMEDKALDACHUNGO.md) Next: []()
+> Prev: [Sat 5 Dec 2026](20261205_KEMURALLTMEDKALDACHUNGO.md) Next: [Mon 7 Dec 2026](20261207_BigfootsToe.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
