@@ -243,6 +243,10 @@ The toe itself is a small, concrete piece of the absurdity that keeps the freque
 
 ### 01:09 https://www.youtube.com/watch?v=8UJHBnpe4eg This is why aliens love you
 
+<kbd><img src="images/Picture06439.png" width="400" /></kbd>  
+
+> This is why aliens love you - https://www.youtube.com/watch?v=8UJHBnpe4eg  
+
 **01:09** — video noted.
 
 #### Video details
@@ -264,6 +268,10 @@ The explorer / deep-water navigator quality and the finding of common ground bet
 <br />
 
 ### 01:20 https://www.youtube.com/watch?v=03VmebBXh6s Millions of TELEPATHIC KIDS Just Arrived… WHO Are Their “Teachers”? | Dr. Edith & Dalia Burgoin
+
+<kbd><img src="images/Picture06440.png" width="400" /></kbd>  
+
+> Millions of TELEPATHIC KIDS Just Arrived… WHO Are Their “Teachers”? | Dr. Edith & Dalia Burgoin - https://www.youtube.com/watch?v=03VmebBXh6s  
 
 **01:20** — video noted.
 
