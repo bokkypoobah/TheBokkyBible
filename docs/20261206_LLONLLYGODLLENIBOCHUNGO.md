@@ -205,6 +205,18 @@ The “you are no longer the person who created it” maps onto the hermit energ
 
 ### 00:54 https://x.com/BokkyPooBah/status/2129470320562352472 I attended the Riversleigh Society annual general meeting yesterday and won Bigfoot's big little toe in a raffle
 
+<kbd><img src="images/Picture06438.png" width="400" /></kbd>  
+
+> Good evening beautiful kings, queens, NPCs and bots!  
+>  
+> I won Bigfoot’s Toe at a raffle.  
+>  
+> THANK YOU FOR YOUR ATTENTION TO THIS MATTER!  
+>  
+> #chadlife #dowhatyouwant #bewhoyouwanttobe  
+>  
+> https://x.com/BokkyPooBah/status/2129470320562352472  
+
 **00:54** — post noted.
 
 #### The X post
