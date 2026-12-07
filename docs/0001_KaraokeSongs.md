@@ -147,6 +147,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Name | Artist | Video | Karaoke | Lyrics | Chords |
 | ---- | ------ | ----- | ------- | ------ | ------ |
 | All I Want For Christmas Is You | Mariah Carey | [video](https://www.youtube.com/watch?v=yXQViqx6GMY) | [karaoke](https://www.youtube.com/watch?v=w_6GOrQob5o) | [lyrics](https://genius.com/Mariah-carey-all-i-want-for-christmas-is-you-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/mariah-carey/all-i-want-for-christmas-is-you-chords-903566) |
+| Jingle Bells | Misc | [video](https://www.youtube.com/watch?v=3CWJNqyub3o) | [karaoke](https://www.youtube.com/watch?v=Z8-jYQhqK3s) | [lyrics](https://genius.com/Christmas-songs-jingle-bells-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/misc-christmas/jingle-bells-chords-1061825) |
 | Last Christmas | Wham! | [video](https://www.youtube.com/watch?v=E8gmARGvPlI) | [karaoke](https://www.youtube.com/watch?v=kaBRnhxPLdE) | [lyrics](https://genius.com/Wham-last-christmas-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/wham/last-christmas-chords-169565) |
 
 <br />
