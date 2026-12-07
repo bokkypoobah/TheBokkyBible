@@ -142,6 +142,16 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 
 ---
 
+## Songs For Festive Seasons
+
+| Name | Artist | Video | Lyrics | Chords |
+| ---- | ------ | ----- | ------ | ------ |
+| All I Want For Christmas Is You | Mariah Carey | [video](https://www.youtube.com/watch?v=yXQViqx6GMY) | [karaoke](https://www.youtube.com/watch?v=w_6GOrQob5o) | [lyrics](https://genius.com/Mariah-carey-all-i-want-for-christmas-is-you-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/mariah-carey/all-i-want-for-christmas-is-you-chords-903566) |
+
+<br />
+
+---
+
 ## Songs For Sidewalks And Streets
 
 | Name | Artist | Video | Lyrics | Chords |
