@@ -20,6 +20,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 
 | Name | Artist | Video | Karaoke | Lyrics | Chords |
 | ---- | ------ | ----- | ------- | ------ | ------ |
+| 99 Red Balloons | NENA | [video](https://www.youtube.com/watch?v=hiwgOWo7mDc) | [karaoke](https://www.youtube.com/watch?v=UQhft51HZEs) | [lyrics](https://genius.com/Nena-99-red-balloons-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/nena/99-red-balloons-chords-1057703) |
 | Africa | Toto | [video](https://www.youtube.com/watch?v=FTQbiNvZqaY) | [karaoke](https://www.youtube.com/watch?v=JZtIOGYr2_o) | [lyrics](https://genius.com/Toto-africa-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/toto/africa-chords-87063) |
 | Aquarius / Let the Sunshine In | The 5th Dimension | [video](https://www.youtube.com/watch?v=VlrQ-bOzpkQ) | | [lyrics](https://genius.com/The-5th-dimension-aquarius-let-the-sunshine-in-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-5th-dimension/aquarius-let-the-sunshine-in-chords-68448) |
 | Babooshka | Kate Bush | [video](https://www.youtube.com/watch?v=6xckBwPdo1c) | | [lyrics](https://genius.com/Kate-bush-babooshka-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/kate-bush/babooshka-chords-1840716) |
