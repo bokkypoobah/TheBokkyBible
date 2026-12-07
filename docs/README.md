@@ -356,6 +356,7 @@ Awake. Love. Be. 🚀🙏
 1. [KEMUR ALLT MEÐ KALDA CHUNGO](20261205_KEMURALLTMEDKALDACHUNGO.md) - Sat 5 Dec 2026
 1. [LLON LLYGOD LLE NI BO CHUNGO](20261206_LLONLLYGODLLENIBOCHUNGO.md) - Sun 6 Dec 2026
 1. [Bigfoot's Toe](20261207_BigfootsToe.md) - Mon 7 Dec 2026
+1. [Bigfoot's Toe And Yooperlite Dragon Head Glowing Under UV Light](20261208_BigfootsToeAndYooperliteDragonHeadGlowingUnderUVLight.md) - Tue 8 Dec 2026
 
 See also [Global Table Of Content](GlobalTableOfContent.md)
 
