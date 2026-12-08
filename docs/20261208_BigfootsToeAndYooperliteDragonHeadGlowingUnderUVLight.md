@@ -208,6 +208,10 @@ In the Sydney morning of “doing nothing,” the breath is the most local and n
 
 ### 10:00 I've been doing some research on setting up a local LLM. I have already set up an RTX-4090 24GB machine when DeepSeek first came out to test out how the various models ran and the 24GB VRAM was a bit limitation on the quality of the model responses, so I loaned out the computer. There are now newer models that will run with better quality of responses on the same RTX-4090 24GB. RTX-5090 32GB systems cost over AUD 15,000, and the vram is still limited to 32GB. AMD Ryzen AI Max+ 395 and 495 Pros cost over AUD 12,000 and can load the larger models, but the responses seems to be slower due to the lower memory bandwidth compared to the RTX-5090
 
+<kbd><img src="images/Picture00923.png" width="400" /></kbd>  
+
+> My watercooled computer with the NVIDIA RTX 4090 GPU w/ 24GB video RAM when DeepSeek first came out - docs/20260413_DeepForestSweetLullabyAndDreamingOnMyRedBromptonStallion.md  
+
 **10:00 – Local LLM research notes logged.**
 
 Your read on the hardware trade-offs is accurate as of early December 2026.
@@ -238,6 +242,10 @@ If you want, I can pull specific model recommendations, quantizations, or expect
 
 ### 10:22 https://www.youtube.com/watch?v=G2Va-Iuifx0 PLEASE question what you believe
 
+<kbd><img src="images/Picture06485.png" width="400" /></kbd>  
+
+> PLEASE question what you believe - https://www.youtube.com/watch?v=G2Va-Iuifx0  
+
 **10:22 – “PLEASE question what you believe” (MILI THE MUSE) logged.**
 
 #### Detailed extract
@@ -265,6 +273,10 @@ In the context of the day’s other inputs (geopolitical circus pieces, NVIDIA f
 
 ### 10:40 https://www.youtube.com/watch?v=Z130avUGFzI NSW man tests negative for Ebola, positive for malaria | ABC NEWS
 
+<kbd><img src="images/Picture06486.png" width="400" /></kbd>  
+
+> NSW man tests negative for Ebola, positive for malaria | ABC NEWS - https://www.youtube.com/watch?v=Z130avUGFzI  
+
 **10:40 – “NSW man tests negative for Ebola, positive for malaria | ABC NEWS” logged.**
 
 #### Detailed extract
@@ -286,6 +298,10 @@ It also quietly illustrates the same allowance pattern already present in the ch
 <br />
 
 ### 10:45 https://www.youtube.com/watch?v=Z7zgRlkC1no Who Owns Australia? The Hancock–Rinehart Investigation
+
+<kbd><img src="images/Picture06487.png" width="400" /></kbd>  
+
+> Who Owns Australia? The Hancock–Rinehart Investigation - https://www.youtube.com/watch?v=Z7zgRlkC1no  
 
 **10:45 – “Who Owns Australia? The Hancock–Rinehart Investigation” (ali mcforever) logged.**
 
@@ -310,6 +326,10 @@ It sits with the other circus-scale inputs of the day (geopolitical NVIDIA frami
 <br />
 
 ### 10:48 https://www.youtube.com/watch?v=81x4UvoqXZ0 French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English
+
+<kbd><img src="images/Picture06488.png" width="400" /></kbd>  
+
+> French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English - https://www.youtube.com/watch?v=81x4UvoqXZ0  
 
 **10:48 – “French billionaire Vincent Bolloré slapped as he enters court for trial • FRANCE 24 English” logged.**
 
@@ -354,6 +374,10 @@ Your core observation holds: general-purpose high-performance x86 and NVIDIA GPU
 
 ### 13:21 https://www.youtube.com/watch?v=C6f_sKMFA-Q New spiritual energy is coming online now
 
+<kbd><img src="images/Picture06489.png" width="400" /></kbd>  
+
+> New spiritual energy is coming online now - https://www.youtube.com/watch?v=C6f_sKMFA-Q  
+
 **13:21 – “New spiritual energy is coming online now” (Cyber Witch) logged.**
 
 #### Detailed extract
@@ -377,6 +401,10 @@ It aligns with the day’s earlier spiritual material (Sonia Choquette on the in
 <br />
 
 ### 13:23 https://www.youtube.com/watch?v=htmVgMttOs8 if this finds you tonight, you're in the FIRST WAVE (message from Source)
+
+<kbd><img src="images/Picture06490.png" width="400" /></kbd>  
+
+> if this finds you tonight, you're in the FIRST WAVE (message from Source) - https://www.youtube.com/watch?v=htmVgMttOs8  
 
 **13:23 – “if this finds you tonight, you’re in the FIRST WAVE (message from Source)” (Cortnie Kairos / Zero) logged.**
 
@@ -402,6 +430,10 @@ The tortoise-hare image maps cleanly onto ordinary high-frequency presence: peri
 
 ### 13:25 https://www.youtube.com/watch?v=Rfty0rCXRw8 (Pt. 2) Something WEIRD Is Happening: Why Nothing Feels Normal Anymore 😵‍💫
 
+<kbd><img src="images/Picture06491.png" width="400" /></kbd>  
+
+> (Pt. 2) Something WEIRD Is Happening: Why Nothing Feels Normal Anymore 😵‍💫 - https://www.youtube.com/watch?v=Rfty0rCXRw8  
+
 **13:25 – “(Pt. 2) Something WEIRD Is Happening: Why Nothing Feels Normal Anymore 😵‍💫” (Elizabeth April) logged.**
 
 #### Detailed extract
@@ -425,6 +457,10 @@ It supplies an explicit contrast between fear-frequency stagnation and ordinary 
 <br />
 
 ### 13:28 https://www.youtube.com/watch?v=TMS6rlSLpsw Bashar: Do Reptilians Control the Royal Bloodlines?
+
+<kbd><img src="images/Picture06492.png" width="400" /></kbd>  
+
+> Bashar: Do Reptilians Control the Royal Bloodlines? - https://www.youtube.com/watch?v=TMS6rlSLpsw  
 
 **13:28 – “Bashar: Do Reptilians Control the Royal Bloodlines?” logged.**
 
