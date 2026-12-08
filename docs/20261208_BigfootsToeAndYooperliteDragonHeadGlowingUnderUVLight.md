@@ -11,7 +11,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Tue 8 Dec 2026
-> Prev: [Mon 7 Dec 2026](20261207_BigfootsToe.md) Next: []()
+> Prev: [Mon 7 Dec 2026](20261207_BigfootsToe.md) Next: [Wed 9 Dec 2026](20261209_WOFUCHSUNDHASECHUNGOSAGEN.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
