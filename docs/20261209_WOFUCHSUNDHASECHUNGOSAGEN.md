@@ -19,7 +19,7 @@ Wed 9 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_97a6b960-9400-4329-9371-64bda73d40b9  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_77eec911-3373-4f4d-9576-ce8fb38fc6c3  
 
 X post https://x.com/BokkyPooBah/status/2130426904637563106  
 
@@ -35,6 +35,7 @@ X post https://x.com/BokkyPooBah/status/2130426904637563106
 1. [08:58 I met a friend in the Sydney CBD who arrived while I was blowing a vortex of bubbles at an intersection. My friend told me that people around look at me like I'm strange and many people were taking photos/videos. Sometimes when I turn and face a group of people, e.g., across the intersection, I'll see one or more with their phones pointed at my bubbles with some trying to put it away in embarassment. Some will continue videoing and I sometimes give them a thumbs up. The world is a circus and I sometimes play my clown role (many hours every day)](#0858-i-met-a-friend-in-the-sydney-cbd-who-arrived-while-i-was-blowing-a-vortex-of-bubbles-at-an-intersection-my-friend-told-me-that-people-around-look-at-me-like-im-strange-and-many-people-were-taking-photosvideos-sometimes-when-i-turn-and-face-a-group-of-people-eg-across-the-intersection-ill-see-one-or-more-with-their-phones-pointed-at-my-bubbles-with-some-trying-to-put-it-away-in-embarassment-some-will-continue-videoing-and-i-sometimes-give-them-a-thumbs-up-the-world-is-a-circus-and-i-sometimes-play-my-clown-role-many-hours-every-day)
 1. [09:07 So funny. I am reading your responses above 'classic German idiom is “wo sich Fuchs und Hase gute Nacht sagen”' and my mind reads this like "Whoa sick fucks" and that's were my brain stops working](#0907-so-funny-i-am-reading-your-responses-above-classic-german-idiom-is-wo-sich-fuchs-und-hase-gute-nacht-sagen-and-my-mind-reads-this-like-whoa-sick-fucks-and-thats-were-my-brain-stops-working)
 1. [09:16 Please provide a detailed extract from the following and tell me it's relevance to me, thanks: https://www.youtube.com/watch?v=CzsxQb6vOJ8 F*ck everyone else.](#0916-please-provide-a-detailed-extract-from-the-following-and-tell-me-its-relevance-to-me-thanks-httpswwwyoutubecomwatchvczsxqb6voj8-fck-everyone-else)
+1. [09:29 Yesterday we were chatting about RTX-4090, RTX-5090, AMD Ryzen AI Max+ 395 and 495 Pros and more for use in a local AI setup as discussed in docs/20261208_BigfootsToeAndYooperliteDragonHeadGlowingUnderUVLight.md. Today I was looking at the ASUS ProArt GR1X, e.g., GR1X-BG0067AN, and nVidia DGX Spark Founders Edition Blackwell GB10 4TB SSD 128GB RAM (seems to be available for AUD 12,999). Please provide a comparison of these devices and it's suitability to get good quality AI model responses](#0929-yesterday-we-were-chatting-about-rtx-4090-rtx-5090-amd-ryzen-ai-max-395-and-495-pros-and-more-for-use-in-a-local-ai-setup-as-discussed-in-docs20261208_bigfootstoeandyooperlitedragonheadglowingunderuvlightmd-today-i-was-looking-at-the-asus-proart-gr1x-eg-gr1x-bg0067an-and-nvidia-dgx-spark-founders-edition-blackwell-gb10-4tb-ssd-128gb-ram-seems-to-be-available-for-aud-12999-please-provide-a-comparison-of-these-devices-and-its-suitability-to-get-good-quality-ai-model-responses)
 
 ---
 
@@ -203,7 +204,46 @@ In short, the extract reinforces the direction already underway: less surface ar
 
 <br />
 
-###
+### 09:29 Yesterday we were chatting about RTX-4090, RTX-5090, AMD Ryzen AI Max+ 395 and 495 Pros and more for use in a local AI setup as discussed in docs/20261208_BigfootsToeAndYooperliteDragonHeadGlowingUnderUVLight.md. Today I was looking at the ASUS ProArt GR1X, e.g., GR1X-BG0067AN, and nVidia DGX Spark Founders Edition Blackwell GB10 4TB SSD 128GB RAM (seems to be available for AUD 12,999). Please provide a comparison of these devices and it's suitability to get good quality AI model responses
+
+<kbd><img src="images/Picture06499.png" width="400" /></kbd>  
+
+> nVidia DGX Spark Founders Edition Blackwell GB10 4TB SSD 128GB RAM - https://www.jw.com.au/product/nvidia-dgx-spark-founders-edition-anz-4tb-128gb  
+
+**Both devices are extremely close for local AI.** They use essentially the same NVIDIA Grace Blackwell Superchip (GB10 in the DGX Spark / N1X in the ProArt GR1X), confirmed as the same silicon platform. Differences are mainly OS, software ecosystem, memory speed details, networking, and form-factor/pricing nuances rather than fundamental compute capability. [https://spark.enverge.ai/blog/dgx-spark-vs-rtx-spark](https://spark.enverge.ai/blog/dgx-spark-vs-rtx-spark)
+
+#### Specs Comparison (focus on 128 GB / high-storage configs)
+
+| Feature | ASUS ProArt GR1X (e.g. GR1X-BG0067AN) | NVIDIA DGX Spark Founders Edition (GB10, 128 GB / 4 TB) |
+|---------|---------------------------------------|---------------------------------------------------------|
+| **Chip** | NVIDIA RTX Spark N1X (20-core Arm Grace CPU: 10× Cortex-X925 + 10× Cortex-A725 + 6,144-core Blackwell GPU) | NVIDIA GB10 Grace Blackwell Superchip (identical core counts and architecture) |
+| **Memory** | Up to 128 GB LPDDR5X unified (shared CPU/GPU), ~300 GB/s claimed (LPDDR5X-9400) | 128 GB LPDDR5X unified, 273 GB/s (LPDDR5X-8533) |
+| **AI Performance** | Up to 1 PFLOPS FP4; supports ~120B-parameter LLMs with up to 1M-token context | Up to 1 PFLOPS FP4; supports inference on models up to ~200B parameters |
+| **Storage** | Dual M.2 NVMe (PCIe 5.0/4.0), up to 4 TB (GR1X-BG0067AN is the 128 GB / 4 TB config) | 4 TB NVMe (self-encrypting) |
+| **OS** | Windows 11 (Home or Pro) on Arm | NVIDIA DGX OS (Ubuntu-based Linux) with full CUDA/AI stack preinstalled |
+| **Power / TDP** | ~140 W chip, 240 W adapter; designed for 24/7 | 140 W chip, 240 W adapter |
+| **Size / Weight** | 150 × 150 × 51 mm, ~1.48 kg | ~150 × 150 × 50.5 mm, ~1.2 kg |
+| **Key I/O** | Multiple USB-C (DisplayPort Alt Mode), HDMI 2.1, 10 GbE, Wi-Fi 7, BT 5.4; up to 4× 4K displays | USB-C (incl. DP Alt), HDMI 2.1a, 10 GbE, Wi-Fi 7, BT 5.4 + ConnectX-7 200 Gbps for clustering |
+| **Approx. AUD Price** | Higher configs (128 GB / 4 TB) listed ~AUD 14,000–16,500+ depending on retailer | Around AUD 12,999 (as you noted; retail ranges roughly 10k–13k+ recently) |
+
+Sources include ASUS tech specs, NVIDIA/partner listings, StorageReview, Wccftech, TechRadar, and Australian retailer pages (JW, etc.). [https://www.asus.com/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/techspec/](https://www.asus.com/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/techspec/)
+
+#### Suitability for Good-Quality Local AI Model Responses
+
+**Both are strong for local inference of high-quality models.** The 128 GB unified memory is the standout feature versus discrete GPUs like an RTX 4090 (24 GB VRAM) or even 5090. It lets you comfortably run quantized versions of 70B–120B+ class models (and larger with aggressive quant or multi-node on the DGX) with long context, which is what drives response quality more than raw tokens/sec for most interactive use. You get privacy (no cloud), no per-token fees, and the ability to run agents that see local files.
+
+- **Response quality**: Driven primarily by the model you choose (e.g., strong open-weight reasoning/coding models in the 30B–120B range, quantized to FP4/NVFP4/Q4-class) and the software stack, not large differences between these two boxes. Measured inference speeds on the GB10/N1X platform are typically in the tens of tokens/sec for larger models and higher for smaller/efficient ones (e.g., 50–100+ tok/s on many medium models with optimized engines; lower on dense 70B+). Reviews of the GR1X show it competitive or slightly ahead in some Windows-based AI tests versus DGX Spark numbers, thanks in part to the higher claimed memory bandwidth and sustained 140 W desktop power. [https://sourceit.com.sg/blogs/news/asus-proart-gr1x-vs-nvidia-dgx-spark](https://sourceit.com.sg/blogs/news/asus-proart-gr1x-vs-nvidia-dgx-spark)
+- **Software reality**:
+  - **DGX Spark (Linux)**: Fuller, more mature AI stack out of the box (native vLLM, TensorRT-LLM, SGLang, NVIDIA playbooks, easy clustering via ConnectX-7). Better for advanced serving, fine-tuning, multi-user agents, or multi-node setups. Preferred if your priority is pure local AI development/inference.
+  - **ProArt GR1X (Windows on Arm)**: CUDA support exists (developer preview / evolving), and tools like Ollama and LM Studio run. Better if you also want a normal Windows desktop for creative apps, browsing, Office, light gaming, etc., alongside AI. Some advanced Linux-only serving engines need WSL or workarounds. Memory allocation to the GPU is more managed/fixed-share on Windows than the freer unified use on Linux.
+- **Practical notes vs previous discussion (RTX 4090/5090, Ryzen AI Max+ 395/495)**: These unified-memory mini systems trade some raw bandwidth and peak FLOPS of high-end discrete GPUs for far more capacity (128 GB vs 24 GB), making larger models and longer contexts practical without heavy offloading. They are more efficient and compact for always-on agent use. The AMD Ryzen AI Max+ options are competitive in some CPU/NPU or value scenarios but generally lag the Blackwell GPU + CUDA ecosystem for pure LLM throughput and software support. Discrete RTX cards remain excellent if you already have (or can pair) high-VRAM setups and prefer Windows/x86 flexibility.
+
+**Recommendation for your use case**:
+- Choose the **DGX Spark** if the main goal is the highest-quality, most flexible local AI responses, agents, and development (Linux stack + clustering headroom). At ~AUD 12,999 it is often the better pure-AI value.
+- Choose the **ProArt GR1X** (especially the 128 GB / 4 TB GR1X-BG0067AN) if you want Windows familiarity, dual use as a creative/desktop machine, and the slight memory-bandwidth edge. Expect a higher price for the matching high-spec config.
+- Either will deliver substantially better local model quality/capacity than typical consumer discrete-GPU setups limited by VRAM. Pair with good quantized models and optimized runtimes (llama.cpp, vLLM where available, Ollama, etc.) for the best responses.
+
+Prices and exact stock fluctuate with memory shortages; check current Australian retailer listings for the GR1X-BG0067AN and the DGX Founders Edition. Both are compact, low-power (for the performance), and designed for sustained local AI work.
 
 <br />
 
