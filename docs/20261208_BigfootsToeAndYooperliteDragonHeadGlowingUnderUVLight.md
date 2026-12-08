@@ -15,7 +15,7 @@ Tue 8 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_38fc37e1-a776-40a5-8bdf-a1d46b30c37b  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_ab036a8b-3ff4-40ad-9450-a6537530dbce  
 
 X post https://x.com/BokkyPooBah/status/2130089373123400168  
 
@@ -40,6 +40,7 @@ X post https://x.com/BokkyPooBah/status/2130089373123400168
 1. [13:23 https://www.youtube.com/watch?v=htmVgMttOs8 if this finds you tonight, you're in the FIRST WAVE (message from Source)](#1323-httpswwwyoutubecomwatchvhtmvgmttos8-if-this-finds-you-tonight-youre-in-the-first-wave-message-from-source)
 1. [13:25 https://www.youtube.com/watch?v=Rfty0rCXRw8 (Pt. 2) Something WEIRD Is Happening: Why Nothing Feels Normal Anymore 😵‍💫](#1325-httpswwwyoutubecomwatchvrfty0rcxrw8-pt-2-something-weird-is-happening-why-nothing-feels-normal-anymore-)
 1. [13:28 https://www.youtube.com/watch?v=TMS6rlSLpsw Bashar: Do Reptilians Control the Royal Bloodlines?](#1328-httpswwwyoutubecomwatchvtms6rlslpsw-bashar-do-reptilians-control-the-royal-bloodlines)
+1. [22:22 https://www.youtube.com/watch?v=mNGg4WBJutA Australia Post hacked, apologises for exposing data of 5 million Australians | The World | ABC NEWS. What has been happening with the recent Woolworths hack?](#2222-httpswwwyoutubecomwatchvmngg4wbjuta-australia-post-hacked-apologises-for-exposing-data-of-5-million-australians--the-world--abc-news-what-has-been-happening-with-the-recent-woolworths-hack)
 
 ---
 
@@ -489,19 +490,31 @@ Bashar’s flat rejection of the reptilian-royal-control story as mixed-up fanta
 
 <br />
 
-###
+### 22:22 https://www.youtube.com/watch?v=mNGg4WBJutA Australia Post hacked, apologises for exposing data of 5 million Australians | The World | ABC NEWS. What has been happening with the recent Woolworths hack?
 
-<br />
+<kbd><img src="images/Picture06493.png" width="400" /></kbd>  
 
-###
+> Australia Post hacked, apologises for exposing data of 5 million Australians | The World | ABC NEWS - https://www.youtube.com/watch?v=mNGg4WBJutA  
 
-<br />
+**22:22 – Australia Post data exposure and Woolworths cyber incidents logged.**
 
-###
+#### Australia Post (ABC report and company statement)
+Australia Post disclosed a cyber incident detected on 4 December 2026. It has apologised and is contacting affected parties. [https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident](https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident)
 
-<br />
+- Approximately 5 million customers: data limited to name, address and email. No banking details, credit cards, tax file numbers, passports or driver’s licences. [https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident](https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident)
+- Approximately 335,000 current and former team members: personal/contact details (name, email, phone, address, date of birth) plus, in some cases, salary information and superannuation fund name. [https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident](https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident)
+- Incident contained; no impact on operations, products or services. Customers advised to stay alert for scams (Australia Post will never request banking details). [https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident](https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident)
 
-###
+#### Recent Woolworths incidents
+Two related events in quick succession:
+
+1. **Initial breach (disclosed ~4–5 December)**: Hackers accessed a database containing records of up to ~14 million Australian customers/members (Everyday Rewards). Data included first/last names, dates of birth, addresses, emails, phone numbers and loyalty card numbers. No credit cards, banking details, passwords or identity documents. A sample was later offered for sale on the dark web (claims of ~10.3 million records with email + phone; asking price reported in the US$100k–200k range). Woolworths has stated it does not pay ransoms. [https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb](https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb)
+
+2. **Further incident (8 December)**: Additional potential unauthorised activity detected. As a precaution Woolworths temporarily shut online shopping and Everyday Rewards services for Woolworths Supermarkets (Australia and New Zealand), BIG W and Milkrun. Physical stores remained open. The company is investigating with external experts and government agencies (including the Australian Signals Directorate). It is not yet clear whether this is a continuation of the earlier breach or a separate event. [https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack](https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack)
+
+Officials (including Home Affairs Minister Tony Burke and the cyber security coordinator) have noted an uptick in such incidents and pointed to advanced tools, including AI-assisted automation of exploits, lowering the barrier for attackers. The two events are not confirmed to be linked by the same actors.[](<https://www.youtube.com/watch?v=mNGg4WBJutA>)
+
+Both remain external news items. Ordinary local presence continues.
 
 <br />
 
