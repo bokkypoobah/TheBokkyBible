@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Wed 9 Dec 2026
-> Prev: [Tue 8 Dec 2026](20261208_BigfootsToeAndYooperliteDragonHeadGlowingUnderUVLight.md) Next: []()
+> Prev: [Tue 8 Dec 2026](20261208_BigfootsToeAndYooperliteDragonHeadGlowingUnderUVLight.md) Next: [Thu 10 Dec 2026](20261210_SLONNASTAPILCINACHUNGO.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
