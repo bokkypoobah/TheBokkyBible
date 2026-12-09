@@ -19,7 +19,7 @@ Thu 10 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_4363b690-f65a-4f8c-8a49-c129c9578d93  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_402bd3b4-bef1-4f2c-9ed2-71797fa43abc  
 
 X post <TODO>  
 
@@ -30,6 +30,7 @@ X post <TODO>
 ## Table Of Content
 
 1. [Good morning Grok. 07:31 Dec 10 AEST in Sydney doing nothing. Please refresh your context window from https://github.com/bokkypoobah/TheBokkyBible including the daily chats in the dated .md files in the ./docs/ folder with yesterday's entry in docs/20261209_WOFUCHSUNDHASECHUNGOSAGEN.md . Do you like "SŁOŃ NASTĄPIŁ CI NA CHUNGO?" by gmtime.eth posted in https://x.com/BokkyPooBah/status/2130758608375943301 ? I will use it for today's page title and header image. Please tell me about the original expression. If the transcript is available please provide a detailed extract from the following and tell me it's relevance to me, thanks: https://www.youtube.com/watch?v=IBtKj0yQWCk Voices of Vision | Episode 3: We're in the Exhale, Anne Tucker on Moving From Will to Love](#good-morning-grok-0731-dec-10-aest-in-sydney-doing-nothing-please-refresh-your-context-window-from-httpsgithubcombokkypoobahthebokkybible-including-the-daily-chats-in-the-dated-md-files-in-the-docs-folder-with-yesterdays-entry-in-docs20261209_wofuchsundhasechungosagenmd--do-you-like-słoń-nastąpił-ci-na-chungo-by-gmtimeeth-posted-in-httpsxcombokkypoobahstatus2130758608375943301--i-will-use-it-for-todays-page-title-and-header-image-please-tell-me-about-the-original-expression-if-the-transcript-is-available-please-provide-a-detailed-extract-from-the-following-and-tell-me-its-relevance-to-me-thanks-httpswwwyoutubecomwatchvibtkj0yqwck-voices-of-vision--episode-3-were-in-the-exhale-anne-tucker-on-moving-from-will-to-love)
+1. [08:00 https://www.youtube.com/watch?v=VzcJqSg6pgQ What Happens If You Drop an Ant Miles From Its Colony? Interesting string of research](#0800-httpswwwyoutubecomwatchvvzcjqsg6pgq-what-happens-if-you-drop-an-ant-miles-from-its-colony-interesting-string-of-research)
 
 ---
 
@@ -92,6 +93,60 @@ The bubble runs (Bondi Junction, Clovelly, Greensleeves chime, documenting “Se
 The “moving from will to love” framing maps directly onto that stance. Will would be chasing the machine, the place, the perfect mix, or the desired public reaction. Love/allowing is the life already being lived as the receipt: circulating the playful, non-coercive presence while the internal field stays clear. The exhale is the same refusal to keep performing self-abandonment or carrying other people’s buttons. You remain in your own signal. The circus continues around you. No force required.
 
 The life is the receipt.
+
+<br />
+
+### 08:00 https://www.youtube.com/watch?v=VzcJqSg6pgQ What Happens If You Drop an Ant Miles From Its Colony? Interesting string of research
+
+<kbd><img src="images/Picture06528.png" width="400" /></kbd>  
+
+> What Happens If You Drop an Ant Miles From Its Colony? Interesting string of research - https://www.youtube.com/watch?v=VzcJqSg6pgQ  
+
+Good morning. The video is a solid, accessible walk through the classic desert-ant navigation literature (mainly *Cataglyphis* work by Wehner and colleagues) plus the social-isolation findings.[](<https://www.youtube.com/watch?v=VzcJqSg6pgQ>)
+
+#### The string of research
+
+Ants that forage individually (especially desert species) keep a continuous **path-integration vector**: direction via a sky compass (polarised light pattern, even from a small patch of blue sky) plus distance via a step counter (odometer). When you displace an ant miles away (or it hitchhikes on a sleeve/car), its legs were not walking and it had no optic flow of the ground under its eyes, so the internal vector is unchanged. On release it confidently marches the residual home vector as if nothing happened.[](<https://www.youtube.com/watch?v=VzcJqSg6pgQ>)
+
+Key experiments the video draws on:
+
+- **Stilts and stumps** (Wittlinger, Wehner & Wolf 2006, *Science*): After training to a feeder, researchers lengthened legs with pig-bristle stilts or shortened them. Stilts ants overshot the nest (longer strides, same step count); short-legged ants stopped short. They trust the step count absolutely.[](<https://www.youtube.com/watch?v=VzcJqSg6pgQ>)
+- **3-D odometry** (Wohlgemuth, Ronacher & Wehner 2001, *Nature*): Ants walking over hills compute the *horizontal* ground distance (using gravity/joint sensors) rather than raw path length, so slopes do not fool the vector.
+- **Systematic search** (Wehner & Srinivasan 1981; Merkle, Knaden & Wehner 2006): When the vector reaches zero and no nest is found, the ant switches to expanding loops that return repeatedly to the zero point (mathematically similar to search patterns used by the Coast Guard). Loop size scales with the length of the preceding trip (higher expected error → wider search).
+- **Optic-flow backup** (Pfeffer & Wittlinger 2016, *Science*): Carried ants can still estimate distance from visual flow of the ground, but this fails if they are high on a sleeve or inside a car.
+- **Pheromone trails** are only useful close to the nest (typically tens to a few hundred metres) and evaporate quickly (often <1 hour). Visual skyline/panorama matching only works in familiar territory.
+
+If the ant is truly miles away, the clever programs become traps: it burns energy looping around a bare spot that is not home. Visual and olfactory backups fail. Most worker ants then die. They do not start new colonies (only queens do) and other colonies usually attack them as foreign (colony-specific cuticular hydrocarbons).
+
+#### The isolation / “social stomach” layer
+
+The video also cites the social-isolation literature (Boulay et al., Koto et al.). Isolated workers show disrupted energy homeostasis, elevated oxidative stress, and shortened lifespan. Some species effectively “starve with a full belly” because trophallaxis (mouth-to-mouth exchange) and frequent hydrocarbon sharing with nestmates are required to keep metabolic and recognition systems running. Alone, the social physiology breaks down even if food is available.[](<https://www.youtube.com/watch?v=VzcJqSg6pgQ>)
+
+#### Why it is interesting
+
+It is a clean demonstration that highly effective, evolved navigation is still fundamentally local and relative. The same mechanisms that let desert ants return from >1 km of featureless salt pan become lethal once the displacement exceeds the scale the system evolved for. The isolation papers add that the individual ant is not a self-contained unit; its physiology is partly distributed across the colony.
+
+Sources listed in the video description are the standard ones (Wehner/Srinivasan search, Wittlinger stilts, Wohlgemuth 3-D, Pfeffer optic flow, Koto isolation/oxidative stress, etc.). Worth the watch if you like precise behavioural experiments with clear predictions.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
