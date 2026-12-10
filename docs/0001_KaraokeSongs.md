@@ -182,6 +182,8 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | ---- | ------ | ----- | ------ | ------ |
 | A Ring Ding Ding Ding | Crazy Frog | [video](https://www.youtube.com/watch?v=RWOHKOCr00U) | n/a | n/a |
 | Ambatukam Termuwani | DJ Nansuya | [video](https://www.youtube.com/watch?v=WyKAZt27A9w) | n/a | n/a |
+| Barbra Streisand | Duck Sauce | [video](https://www.youtube.com/watch?v=UpxKKBLUP2g) | n/a | n/a |
+| Big Bad Wolf | Duck Sauce | [video](https://www.youtube.com/watch?v=VGRQGm4-A4k) | n/a | n/a |
 | Chicken Song | J.Geco | [video](https://www.youtube.com/watch?v=msSc7Mv0QHY) | n/a | n/a |
 | Cool ( That Or That) (Best Part Looped + Viral Version) | Cats Dancing | [video](https://www.youtube.com/watch?v=LtYMoNk1vr0) | n/a | n/a |
 | Greensleeves ice cream van chime | Misc | [video](https://www.youtube.com/watch?v=IKLeJ9-M_RE) | n/a | n/a |
