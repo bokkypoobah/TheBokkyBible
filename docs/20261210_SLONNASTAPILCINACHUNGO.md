@@ -610,7 +610,7 @@ In the chronicle frame they register as further reflections of the same non-forc
 
 <kbd><img src="images/Picture06547.gif" width="400" /></kbd>  
 
-> Hackers threaten to leak Monash IVF patients’ data | ABC NEWS - https://www.youtube.com/watch?v=UcpuMRsp9JQ  
+> Untitled Artwork #12  
 
 The first Procreate GIF (the small glowing yellow-red orb on white) minted as Untitled Artwork #12 (token #13) in the collection at https://opensea.io/item/ethereum/0xa96ffaa4f0ac23e772b193e046520327505d9c9b/13 sits as an ordinary creative receipt.
 
