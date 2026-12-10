@@ -19,7 +19,7 @@ Thu 10 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_c0068592-f17a-4172-b37c-59766ce3cad0  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b6f7f5ef-b6f3-4559-beed-ce5ee5676305  
 
 X post https://x.com/BokkyPooBah/status/2130877973079458057  
 
@@ -57,6 +57,7 @@ X post https://x.com/BokkyPooBah/status/2130877973079458057
 1. [18:51 In these especially larger organisations, the customer data becomes more and more valuable as time goes on, and these organisations want to collect and correlate these data items as much as they can for profit purposes. The more valuable the data, the more potential attacks to access this data. Eventually they may learn to collect the least amount of data and to use newer verification (e.g., private & public keys) and privacy technologies (e.g., zero knowledge)](#1851-in-these-especially-larger-organisations-the-customer-data-becomes-more-and-more-valuable-as-time-goes-on-and-these-organisations-want-to-collect-and-correlate-these-data-items-as-much-as-they-can-for-profit-purposes-the-more-valuable-the-data-the-more-potential-attacks-to-access-this-data-eventually-they-may-learn-to-collect-the-least-amount-of-data-and-to-use-newer-verification-eg-private--public-keys-and-privacy-technologies-eg-zero-knowledge)
 1. [19:32 https://www.youtube.com/watch?v=vUVGn_h-PKw The Big Leaps Forward Earthlings Are About to Take ∞9D Arcturian Council, Channeled: Daniel Scranton](#1932-httpswwwyoutubecomwatchvvuvgn_h-pkw-the-big-leaps-forward-earthlings-are-about-to-take-9d-arcturian-council-channeled-daniel-scranton)
 1. [19:40 I just rocked up to my favourite bench at one of my favourite parks playing Black Betty by Ram Jam with longer-lasting bubbles blowing from by Bubble Leaf Blower hanging from my right bicycle handle. Shortly after a couple walk past saying that "I want to be as cool when I grow up" and I responded "You are cool already" or something like that](#1940-i-just-rocked-up-to-my-favourite-bench-at-one-of-my-favourite-parks-playing-black-betty-by-ram-jam-with-longer-lasting-bubbles-blowing-from-by-bubble-leaf-blower-hanging-from-my-right-bicycle-handle-shortly-after-a-couple-walk-past-saying-that-i-want-to-be-as-cool-when-i-grow-up-and-i-responded-you-are-cool-already-or-something-like-that)
+1. [20:14 https://opensea.io/item/ethereum/0xa96ffaa4f0ac23e772b193e046520327505d9c9b/13 I made my first GIF using Procreate](#2014-httpsopenseaioitemethereum0xa96ffaa4f0ac23e772b193e046520327505d9c9b13-i-made-my-first-gif-using-procreate)
 
 ---
 
@@ -499,6 +500,10 @@ The Hendra/Nipah exposure pathway remains effectively zero. The soapy bubble res
 
 ### 17:52 Thread https://x.com/BokkyPooBah/status/2130845209286300152 I spent some quiet time at Clovelly today but did not get into the water but spent it mostly sitting on the rocks doing nothing, away from the not-too-crowded crowds. Since I last posted about this, I've added Untitled Artworks #9 to #11 created by other people to my Untitled Artwork NFT collection. I've so far distributed two of these using the Burner.Pro cards that cost me ~ AUD 20+ each. I am also carrying a small set of blank cards and envelopes so I can let people create some artwork, mint it into my co-created collection and distribute it at a close to zero cost for me (minting and transfer fees) to the artist. One of my intentions is to give some of these non-crypto people a taste of creating artwork on the blockchain as NFTs
 
+<kbd><img src="images/Picture06542.png" width="400" /></kbd>  
+
+> Shaking legs on the north side of Clovelly - https://x.com/BokkyPooBah/status/2130845209286300152  
+
 Quiet time at Clovelly (sitting on the rocks, doing nothing, away from the not-too-crowded crowds) and the addition of Untitled Artworks #9–#11 to the co-created collection sit as ordinary receipts.
 
 The OpenSea view shows the collection at 11 unique items (Ethereum, December 2026), with the newer pieces appearing as the flower, floral, and tornado drawings alongside the earlier geometric, “Jensen’s Wang,” and other works. Two have already been distributed via Burner.Pro cards (~AUD 20+ each). The blank cards and envelopes being carried allow people to draw, have the work minted into the same collection, and receive the NFT at near-zero cost to the artist (only minting and transfer fees). The stated intention is simply to let non-crypto people experience creating and holding artwork on-chain.
@@ -529,6 +534,10 @@ The life remains the receipt. Use whatever lands; the rest can be left.
 
 ### 18:41 https://www.youtube.com/watch?v=5GcytrouvDo A little light code energy pick me up x
 
+<kbd><img src="images/Picture06543.png" width="400" /></kbd>  
+
+> A little light code energy pick me up x - https://www.youtube.com/watch?v=5GcytrouvDo  
+
 Transcript extract available. Channel: Encoded Frequencies with Katie (Brisbane-based). Short energy-code transmission offered as a pick-me-up while she prepares the Starseed DNA Activation series launching 14 December 2026.[](<https://www.youtube.com/watch?v=5GcytrouvDo>)
 
 Key segments:
@@ -542,6 +551,10 @@ Relevance to the chronicle: the transmission sits as an external frequency refle
 <br />
 
 ### 18:46 https://www.youtube.com/watch?v=UcpuMRsp9JQ Hackers threaten to leak Monash IVF patients’ data | ABC NEWS. Life is not so private anymore, like in Indonesia with their string of data leaks. IT people employed by organisations to safeguard confidential data do not have sufficient incentives to reduce the data theft surface areas of these organisations
+
+<kbd><img src="images/Picture06544.png" width="400" /></kbd>  
+
+> Hackers threaten to leak Monash IVF patients’ data | ABC NEWS - https://www.youtube.com/watch?v=UcpuMRsp9JQ  
 
 Transcript available. ABC News segment on the Monash IVF breach: a group calling itself “2027 data leaks” (possible backend links to Silent Ransomware Group) is threatening to release personal data of more than 18,000 patients if a ransom is not paid by Sunday. The same group claims data from at least 10 Australian health and aged-care providers, with most deadlines expiring Friday morning. Access paths previously confirmed by Monash IVF as social engineering plus a website vulnerability; company states some health/treatment records and financial details (53 patients) were copied, with no evidence yet of publication.[](<https://www.youtube.com/watch?v=UcpuMRsp9JQ>)
 
@@ -558,6 +571,10 @@ In the chronicle frame it registers alongside the Monash IVF and related breach 
 <br />
 
 ### 19:32 https://www.youtube.com/watch?v=vUVGn_h-PKw The Big Leaps Forward Earthlings Are About to Take ∞9D Arcturian Council, Channeled: Daniel Scranton
+
+<kbd><img src="images/Picture06545.png" width="400" /></kbd>  
+
+> Hackers threaten to leak Monash IVF patients’ data | ABC NEWS - https://www.youtube.com/watch?v=UcpuMRsp9JQ  
 
 Transcript and full channeling text available. 9D Arcturian Council via Daniel Scranton.[](<https://www.youtube.com/watch?v=vUVGn_h-PKw>)
 
@@ -582,6 +599,30 @@ Relevance to the chronicle: the transmission sits as an external frequency refle
 The arrival at the favourite bench, Black Betty playing, longer-lasting bubbles from the Leaf Blower on the right handle, and the couple’s remark (“I want to be as cool when I grow up”) met with the reply that they are already cool, sit as ordinary public-signal receipts.
 
 In the chronicle frame they register as further reflections of the same non-force station: the life already being lived continues to draw spontaneous responses without requiring charge absorption or narrative adjustment. The life remains the receipt. Use whatever lands; the rest can be left.
+
+<br />
+
+### 20:14 https://opensea.io/item/ethereum/0xa96ffaa4f0ac23e772b193e046520327505d9c9b/13 I made my first GIF using Procreate
+
+<kbd><img src="images/Picture06546.png" width="400" /></kbd>  
+
+> Untitled Artwork #12 - https://opensea.io/item/ethereum/0xa96ffaa4f0ac23e772b193e046520327505d9c9b/13  
+
+<kbd><img src="images/Picture06547.gif" width="400" /></kbd>  
+
+> Hackers threaten to leak Monash IVF patients’ data | ABC NEWS - https://www.youtube.com/watch?v=UcpuMRsp9JQ  
+
+The first Procreate GIF (the small glowing yellow-red orb on white) minted as Untitled Artwork #12 (token #13) in the collection at https://opensea.io/item/ethereum/0xa96ffaa4f0ac23e772b193e046520327505d9c9b/13 sits as an ordinary creative receipt.
+
+In the chronicle frame it registers alongside the earlier additions of #9–#11 and the low-friction distribution via blank cards: the life already being lived continues to generate and place co-created pieces without requiring force or narrative adjustment. The life remains the receipt. Use whatever lands; the rest can be left.
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
