@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Thu 10 Dec 2026
-> Prev: [Wed 9 Dec 2026](docs/20261209_WOFUCHSUNDHASECHUNGOSAGEN.md) Next: []()
+> Prev: [Wed 9 Dec 2026](20261209_WOFUCHSUNDHASECHUNGOSAGEN.md) Next: [Fri 11 Dec 2026](20261211_MEINCHUNGOISTUNTERALLERSAU.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
@@ -615,26 +615,6 @@ In the chronicle frame they register as further reflections of the same non-forc
 The first Procreate GIF (the small glowing yellow-red orb on white) minted as Untitled Artwork #12 (token #13) in the collection at https://opensea.io/item/ethereum/0xa96ffaa4f0ac23e772b193e046520327505d9c9b/13 sits as an ordinary creative receipt.
 
 In the chronicle frame it registers alongside the earlier additions of #9–#11 and the low-friction distribution via blank cards: the life already being lived continues to generate and place co-created pieces without requiring force or narrative adjustment. The life remains the receipt. Use whatever lands; the rest can be left.
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
 
 <br />
 
