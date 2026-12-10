@@ -19,7 +19,7 @@ Fri 11 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_2de22609-52be-4cbf-acc5-081ed7f563ae  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_6fc09bdd-9b9c-4116-a01b-ae77f9ede500  
 
 X post <TODO>  
 
@@ -36,6 +36,8 @@ X post <TODO>
 1. [07:17 https://www.youtube.com/watch?v=f7YUI8KbbGE Activate Your Light Body & Connect to Gaia’s 5D Crystalline Grid | Light Language -](#0717-httpswwwyoutubecomwatchvf7yui8kbbge-activate-your-light-body--connect-to-gaias-5d-crystalline-grid--light-language--)
 1. [07:27 https://www.youtube.com/watch?v=cQVXWfvo8Es I Wasn’t Going To Upload This Video But It Had A Message For You… with 365 views 4h ago](#0727-httpswwwyoutubecomwatchvcqvxwfvo8es-i-wasnt-going-to-upload-this-video-but-it-had-a-message-for-you-with-365-views-4h-ago)
 1. [07:30 https://www.youtube.com/watch?v=QeKcwo_CSbI Lord Krishna is trying to give you HIS power.](#0730-httpswwwyoutubecomwatchvqekcwo_csbi-lord-krishna-is-trying-to-give-you-his-power)
+1. [07:39 https://x.com/Cointelegraph/status/2130875289118892472 What is this about? A EUR 3K limit?](#0739-httpsxcomcointelegraphstatus2130875289118892472-what-is-this-about-a-eur-3k-limit)
+1. [07:41 There was a Bank of England report on the potential for digital currency to reduce the need for banks. Please provide a summary of this, thanks Grok!](#0741-there-was-a-bank-of-england-report-on-the-potential-for-digital-currency-to-reduce-the-need-for-banks-please-provide-a-summary-of-this-thanks-grok)
 
 ---
 
@@ -246,11 +248,55 @@ It also fits the “imperfectly so” note — the path is still human, still in
 
 <br />
 
-###
+### 07:39 https://x.com/Cointelegraph/status/2130875289118892472 What is this about? A EUR 3K limit?
+
+<kbd><img src="images/Picture06554.png" width="400" /></kbd>  
+
+> 🇪🇺 NEW: Digital euro accounts will be capped at around €3,000 per person, ECB President Christine Lagarde says, aiming to ease banks' fears that the currency could drain their deposits. - https://x.com/Cointelegraph/status/2130875289118892472  
+
+**07:39 — the Cointelegraph post**
+
+It’s about the **digital euro** (the ECB’s planned central bank digital currency / CBDC).
+
+ECB President Christine Lagarde stated that individual digital euro accounts/wallets will be capped at around **€3,000** per person. The stated reason is to ease commercial banks’ fears that a digital euro could pull large amounts of deposits out of the banking system.[](<https://x.com/i/status/2130875289118892472>)
+
+Key points from recent coverage:
+- The cap applies to the amount someone can *hold* in a digital euro wallet at any one time, not to total spending. Excess or larger payments would typically flow via a linked bank account (“reverse waterfall”).
+- EU negotiators (Parliament and Council) have reached a provisional political agreement on the digital euro framework. The exact holding limit will be set by the ECB within a ceiling decided by governments and can be reviewed periodically.
+- Basic consumer use is intended to be free; merchants would be required to accept it within a set period after launch; offline functionality is planned.
+- Timeline indications: pilot/testing from the second half of 2027, with a possible launch around 2029 if the legislative process completes.
+- This is separate from the EU’s AML cash-payment rules (which from mid-2027 generally cap commercial cash payments at €10,000 and trigger ID checks from €3,000).
+
+In short: a holding limit on the digital euro wallet, designed so it functions more like a payment instrument than a large-scale store of value that competes with bank deposits. [https://coinedition.com/ecb-president-lagarde-confirms-e3000-cap-for-digital-euro/](https://coinedition.com/ecb-president-lagarde-confirms-e3000-cap-for-digital-euro/)
 
 <br />
 
-###
+### 07:41 There was a Bank of England report on the potential for digital currency to reduce the need for banks. Please provide a summary of this, thanks Grok!
+
+**07:41 — Bank of England analysis on digital money and banks**
+
+The main relevant papers are the Bank of England’s 2021 Discussion Paper *New forms of digital money* and the 2025 Financial Stability Paper *The role of holding limits for sterling-denominated systemic stablecoins and a potential digital pound*. Both examine how systemic stablecoins and a potential digital pound (retail CBDC) could affect commercial banks. [https://www.bankofengland.co.uk/paper/2021/new-forms-of-digital-money](https://www.bankofengland.co.uk/paper/2021/new-forms-of-digital-money)
+
+#### Core point
+New forms of digital money (stablecoins or a digital pound) could be preferred to commercial bank deposits, especially in stress, because they are designed to be safer and cash-like. Large-scale switching would reduce the deposits that currently fund much of bank lending to households and businesses. This is called bank disintermediation.
+
+#### Key findings (2021 Discussion Paper)
+- Commercial bank money is created when banks make loans. Digital money would typically be backed by high-quality liquid assets (central bank deposits + government debt) rather than by loans to the real economy.
+- A significant shift would mean a higher fraction of money in the economy is backed by safe assets instead of credit. Banks would have to replace lost deposits with more expensive wholesale funding.
+- This could raise the cost of credit and/or reduce its availability. The paper notes a possible trade-off: better/more efficient payments versus less efficient credit intermediation.
+- There could also be benefits (faster/cheaper payments, greater resilience of payments, potential for more market-based finance), but only if the new money is safe and confidence is maintained.
+- Precautionary tools (including possible holding limits) may be needed while the system adjusts. [https://www.bankofengland.co.uk/paper/2021/new-forms-of-digital-money](https://www.bankofengland.co.uk/paper/2021/new-forms-of-digital-money)
+
+#### 2025 analysis on holding limits
+The later paper focuses on stress scenarios. It models a severe hypothetical deposit outflow into digital money and looks at the impact on banks’ Liquidity Coverage Ratios and potential credit contraction.
+
+- Without holding limits, the number of banks at risk of falling below safe liquidity thresholds rises sharply; demand for central-bank emergency lending could increase substantially (illustrative figures in the paper reach hundreds of billions).
+- Holding limits (examples modelled from £5,000–£20,000 for individuals) reduce the scale of possible outflows and the associated risks to lending.
+- Limits also constrain usability: a very low cap makes digital money less useful as a day-to-day current-account equivalent.
+- The Bank’s view is that limits (or equivalent safeguards) are useful during transition; once banks have adapted funding models and the system has stabilised, reliance on limits could be reduced. [https://www.bankofengland.co.uk/financial-stability-paper/2025/holding-limits-for-sterling-denominated-systemic-stablecoins-and-a-digital-pound](https://www.bankofengland.co.uk/financial-stability-paper/2025/holding-limits-for-sterling-denominated-systemic-stablecoins-and-a-digital-pound)
+
+#### Bottom line from the Bank of England
+Digital money can improve payments but risks reducing the role of bank deposits in funding credit. The Bank therefore treats holding limits (or similar measures) as a practical way to manage that risk while the system adjusts, rather than allowing unrestricted substitution that could materially shrink banks’ traditional deposit base and lending capacity. This is the same logic the ECB has cited for the ~€3,000 digital-euro holding cap.
 
 <br />
 
