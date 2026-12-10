@@ -19,7 +19,7 @@ Fri 11 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_f1fe3cc4-3a14-4054-ba1a-d3cab280e686  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b9b04b46-a9de-4e35-9aee-3f6c0f5991a5  
 
 X post <TODO>  
 
@@ -39,6 +39,7 @@ X post <TODO>
 1. [07:39 https://x.com/Cointelegraph/status/2130875289118892472 What is this about? A EUR 3K limit?](#0739-httpsxcomcointelegraphstatus2130875289118892472-what-is-this-about-a-eur-3k-limit)
 1. [07:41 There was a Bank of England report on the potential for digital currency to reduce the need for banks. Please provide a summary of this, thanks Grok!](#0741-there-was-a-bank-of-england-report-on-the-potential-for-digital-currency-to-reduce-the-need-for-banks-please-provide-a-summary-of-this-thanks-grok)
 1. [07:50 The rich clutching their pearls, not wanting their shares in the banking and finance industry to fall in value](#0750-the-rich-clutching-their-pearls-not-wanting-their-shares-in-the-banking-and-finance-industry-to-fall-in-value)
+1. [08:12 What organisations are being attacked today? I see some news: Pentagon Systems Breached, Cyber attacks hit Bunnings and government agencies](#0812-what-organisations-are-being-attacked-today-i-see-some-news-pentagon-systems-breached-cyber-attacks-hit-bunnings-and-government-agencies)
 
 ---
 
@@ -317,7 +318,24 @@ The Bank of England papers make the trade-off explicit: better payments versus t
 
 <br />
 
-###
+### 08:12 What organisations are being attacked today? I see some news: Pentagon Systems Breached, Cyber attacks hit Bunnings and government agencies
+
+**08:12 — current reported attacks**
+
+Two main clusters in the news right now:
+
+#### Australia (wave of incidents this week)
+Multiple organisations have reported cyber incidents. Highlights include:
+
+- **Bunnings** (Wesfarmers): Unauthorised access to a database. About 70,000 customer and supplier records accessed (names, email addresses, and in some cases phone numbers). Company states credit-card details, dates of birth, transaction history and passwords were not accessed. Stores and online services remain operational. Identified 9 December; vulnerability contained. [https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day)
+- **Queensland Department of Justice**: Cyber incident under investigation. A malicious actor may have accessed information (scale and exact type still being assessed). The department holds birth/death/marriage, court, adoption and identity records. [https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day)
+- Broader wave also affecting or previously affecting Woolworths (online shopping still disrupted for many customers), Australia Post, Crown Resorts, Monash IVF, Chemist Warehouse (brief outage), NAB (attempted attack/DDoS repelled), and others. Australian authorities have described a period of heightened activity and held crisis meetings. [https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day)
+
+#### United States / Pentagon-related
+- **Recent (10 December)**: NBC News, citing sources, reported that a foreign adversary recently accessed two internal U.S. Cyber Command networks and attempted to target Pentagon software development platforms. The Pentagon has not confirmed the specific claim; a spokesperson referenced planned upgrades to unclassified networks and stated functions remain operational. Related reports mention software factories being taken offline for security reasons. [https://breachnews.com/cyber-attacks/foreign-adversary-reportedly-hacked-two-us-cyber-command-networks-sources-tell-nbc/](https://breachnews.com/cyber-attacks/foreign-adversary-reportedly-hacked-two-us-cyber-command-networks-sources-tell-nbc/)
+- **Earlier (disclosed September 2026)**: A separate breach at the Defense Manpower Data Center (DMDC) file-sharing system exposed unencrypted personal data (including Social Security numbers and occupational details) of approximately 2.76 million living people and 294,000 deceased. Access occurred between October 2025 and July 2026; the vulnerability was patched in July. Notifications went out later. No confirmed misuse of the data at the time of reporting. [https://abcnews.com/Politics/pentagon-breach-exposed-sensitive-data-3-million-people/story?id=136832909](https://abcnews.com/Politics/pentagon-breach-exposed-sensitive-data-3-million-people/story?id=136832909)
+
+These are the main items matching the headlines you saw. The Australian incidents form a concentrated cluster reported over the past several days; the Pentagon-related reports mix a fresh unconfirmed claim with an earlier confirmed personnel-data exposure.
 
 <br />
 
