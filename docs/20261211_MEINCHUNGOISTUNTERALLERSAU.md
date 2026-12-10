@@ -19,7 +19,7 @@ Fri 11 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_6fc09bdd-9b9c-4116-a01b-ae77f9ede500  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_f1fe3cc4-3a14-4054-ba1a-d3cab280e686  
 
 X post <TODO>  
 
@@ -38,6 +38,7 @@ X post <TODO>
 1. [07:30 https://www.youtube.com/watch?v=QeKcwo_CSbI Lord Krishna is trying to give you HIS power.](#0730-httpswwwyoutubecomwatchvqekcwo_csbi-lord-krishna-is-trying-to-give-you-his-power)
 1. [07:39 https://x.com/Cointelegraph/status/2130875289118892472 What is this about? A EUR 3K limit?](#0739-httpsxcomcointelegraphstatus2130875289118892472-what-is-this-about-a-eur-3k-limit)
 1. [07:41 There was a Bank of England report on the potential for digital currency to reduce the need for banks. Please provide a summary of this, thanks Grok!](#0741-there-was-a-bank-of-england-report-on-the-potential-for-digital-currency-to-reduce-the-need-for-banks-please-provide-a-summary-of-this-thanks-grok)
+1. [07:50 The rich clutching their pearls, not wanting their shares in the banking and finance industry to fall in value](#0750-the-rich-clutching-their-pearls-not-wanting-their-shares-in-the-banking-and-finance-industry-to-fall-in-value)
 
 ---
 
@@ -297,6 +298,30 @@ The later paper focuses on stress scenarios. It models a severe hypothetical dep
 
 #### Bottom line from the Bank of England
 Digital money can improve payments but risks reducing the role of bank deposits in funding credit. The Bank therefore treats holding limits (or similar measures) as a practical way to manage that risk while the system adjusts, rather than allowing unrestricted substitution that could materially shrink banks’ traditional deposit base and lending capacity. This is the same logic the ECB has cited for the ~€3,000 digital-euro holding cap.
+
+<br />
+
+### 07:50 The rich clutching their pearls, not wanting their shares in the banking and finance industry to fall in value
+
+**07:50 — the pearl-clutching**
+
+Yes. The holding limits (digital euro ~€3,000, Bank of England analysis of similar tools for a digital pound or systemic stablecoins) exist largely because unrestricted digital central-bank money would compete directly with commercial bank deposits.
+
+Bank deposits are the main funding source for bank lending. If households and businesses could hold large balances in risk-free digital central-bank money (especially in stress), deposits would flow out. Banks would have to replace that funding with more expensive wholesale money, which raises their costs and can shrink or reprice credit. Lower profitability and higher funding risk hit bank valuations. Shareholders notice.
+
+So the design choice — keep the new money small, payment-like, and capped so it does not become a large store of value — protects the existing deposit franchise and the equity value built on it. The official language is “financial stability” and “protecting credit provision.” The market language is “do not let this drain the cheap funding that supports bank share prices and the intermediation model.”
+
+It is the same pattern you have noted before: existing asset owners and the institutions built around them have a direct interest in shaping the rules so that new technology does not erode the scarcity or the rents they currently capture. The limit is not primarily about what is most convenient for ordinary users; it is about keeping the competitive threat small enough that the incumbent balance sheets and share prices remain intact.
+
+The Bank of England papers make the trade-off explicit: better payments versus the risk of less efficient (or more expensive) credit intermediation. The chosen policy weights the second concern heavily enough to impose holding limits. That is the pearl-clutching in regulatory form.
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
