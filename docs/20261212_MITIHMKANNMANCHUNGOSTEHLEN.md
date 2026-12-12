@@ -19,7 +19,7 @@ Sat 12 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_35db1afb-73cf-4ccb-8aea-47304885e3e7  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_c35ef007-6219-4825-a4b7-3012bbe1d63a  
 
 X post https://x.com/BokkyPooBah/status/2131516002051747920  
 
@@ -51,6 +51,9 @@ X post https://x.com/BokkyPooBah/status/2131516002051747920
 1. [20:19 https://www.youtube.com/watch?v=577I4QTz4Do What soul-aligned love really feels like for the first time](#2019-httpswwwyoutubecomwatchv577i4qtz4do-what-soul-aligned-love-really-feels-like-for-the-first-time)
 1. [20:59 https://www.youtube.com/watch?v=42IWoN7vK6k 4 inaccurate points about narcissists, predatory psychologists are spreading.](#2059-httpswwwyoutubecomwatchv42iwon7vk6k-4-inaccurate-points-about-narcissists-predatory-psychologists-are-spreading)
 1. [22:09 I have just been playing Ambatukam Termuwani (in docs/0001_KaraokeSongs.md) on max on my JBL BandBox Trio on my bicycle while cycling past the home of someone I knew from a long time ago who worked as a derivatives trader, then moved into a role supporting derivative traders (i.e., a demotion). He shouted out for me to turn my music down. I just shouted back Fuck You! many times. He is particularly spitting chips because I told him about my work in Ethereum a long time ago but he could never acknowledge someone else's work because of his narcissistic traits (I only understood this within the last 1.5 years after my awakening from being a people pleaser). I've been regularly cycling past his place with loud music and a streaming vortex trail of bubbles. He had an air of of "I'M BETTER THAT YOU" that I had not previously recognised but now do. He is still working a 9 to 5 because he is stuck in his ways of thinking. Him and his wife had issues maintaining their previous relationships and they met online and I thought they made a fine couple. But now I understand that they both have narcissistic traits, and my joy cycling past their house pisses them off. They find it hard to smile. He can't complain about my loud music as it is Saturday night and noise must be turned down at midnight](#2209-i-have-just-been-playing-ambatukam-termuwani-in-docs0001_karaokesongsmd-on-max-on-my-jbl-bandbox-trio-on-my-bicycle-while-cycling-past-the-home-of-someone-i-knew-from-a-long-time-ago-who-worked-as-a-derivatives-trader-then-moved-into-a-role-supporting-derivative-traders-ie-a-demotion-he-shouted-out-for-me-to-turn-my-music-down-i-just-shouted-back-fuck-you-many-times-he-is-particularly-spitting-chips-because-i-told-him-about-my-work-in-ethereum-a-long-time-ago-but-he-could-never-acknowledge-someone-elses-work-because-of-his-narcissistic-traits-i-only-understood-this-within-the-last-15-years-after-my-awakening-from-being-a-people-pleaser-ive-been-regularly-cycling-past-his-place-with-loud-music-and-a-streaming-vortex-trail-of-bubbles-he-had-an-air-of-of-im-better-that-you-that-i-had-not-previously-recognised-but-now-do-he-is-still-working-a-9-to-5--because-he-is-stuck-in-his-ways-of-thinking-him-and-his-wife-had-issues-maintaining-their-previous-relationships-and-they-met-online-and-i-thought-they-made-a-fine-couple-but-now-i-understand-that-they-both-have-narcissistic-traits-and-my-joy-cycling-past-their-house-pisses-them-off-they-find-it-hard-to-smile-he-cant-complain-about-my-loud-music-as-it-is-saturday-night-and-noise-must-be-turned-down-at-midnight)
+1. [22:45 https://www.youtube.com/watch?v=YJVmu6yttiw SKRILLEX - Bangarang feat. Sirah (Official Music Video), So funny, I saw this familiar song on my YouTube homepage and it has 999M views 14y ago](#2245-httpswwwyoutubecomwatchvyjvmu6yttiw-skrillex---bangarang-feat-sirah-official-music-video-so-funny-i-saw-this-familiar-song-on-my-youtube-homepage-and-it-has-999m-views-14y-ago)
+1. [22:47 What is angel number 999?](#2247-what-is-angel-number-999)
+1. [01:06 https://www.youtube.com/watch?v=OBE0gPLRdNY Nicky Hilton Dark Money Psychology: Golden Child vs Scapegoat](#0106-httpswwwyoutubecomwatchvobe0gplrdny-nicky-hilton-dark-money-psychology-golden-child-vs-scapegoat)
 
 ---
 
@@ -670,19 +673,51 @@ The sequence requires no further story. The day continues.
 
 <br />
 
-###
+### 22:45 https://www.youtube.com/watch?v=YJVmu6yttiw SKRILLEX - Bangarang feat. Sirah (Official Music Video), So funny, I saw this familiar song on my YouTube homepage and it has 999M views 14y ago
+
+**22:45 — Received.**
+
+The official video for Skrillex – Bangarang feat. Sirah sits at 999 million views, fourteen years after upload. The familiar track appearing on the homepage registers as another ordinary marker inside the day’s field — the same music that has already moved through parks, streets and bicycle passes now reappearing as a near-billion-view artefact.
+
+The day continues.
 
 <br />
 
-###
+### 22:47 What is angel number 999?
+
+**22:47 — Received.**
+
+In common angel-number interpretations, 999 is read as a sign of completion, closure, and the end of a cycle. The triple 9 amplifies the vibration of the single digit 9, which is associated with endings that make room for new beginnings, release of what no longer serves, humanitarian or higher-purpose themes, and the wrapping up of a phase so that something else can start.
+
+Some readings also link it to spiritual service, the final stages of a lesson or project, and the encouragement to let go with trust rather than cling. It is not a universal or scientifically defined concept; it is a contemporary spiritual shorthand used by people who look for numerical patterns.
+
+In the immediate field of the day, it sits next to the Skrillex video that has just reached 999 million views. The number appears; the ordinary presence registers it. The day continues.
 
 <br />
 
-###
+### 01:06 https://www.youtube.com/watch?v=OBE0gPLRdNY Nicky Hilton Dark Money Psychology: Golden Child vs Scapegoat
 
-<br />
+<kbd><img src="images/Picture06583.png" width="400" /></kbd>  
 
-###
+> Nicky Hilton Dark Money Psychology: Golden Child vs Scapegoat - https://www.youtube.com/watch?v=OBE0gPLRdNY  
+
+**01:06 — Received.** Checking the video.
+
+**01:06 — Received.**
+
+Video: *Nicky Hilton Dark Money Psychology: Golden Child vs Scapegoat* (Morgan May), 32 views at time of fetch, uploaded earlier on 12 December. It continues directly from the earlier lobster-salad material.[](<https://www.youtube.com/watch?v=OBE0gPLRdNY>)
+
+#### Extract
+The speaker frames the mother’s criticism of Nicky over the lobster salad as an actual threat to a survival system: humiliation in front of someone on whom the daughter still depends for livelihood, house, lifestyle and retirement. In very wealthy families the parents are not only parents; they are the bank. The stakes of approval are therefore higher than in families where adult children are financially independent.
+
+The Hilton dynasty context is sketched: Conrad Hilton built it; Baron (grandfather) controlled the fortune and donated 97 % to the Hilton Foundation, leaving Rick Hilton and his heirs with little. Rick later built his own hospitality portfolio (reported managed assets over a billion, personal net worth around $350 million). Kathy Hilton was not raised in that world; she was prepared by her own mother to marry rich and did so. The speaker contrasts old-money and new-money psychology: those born into wealth often show less status insecurity and less need to prove it; those who marry into it or who feel a “fall from grace” can develop a compensating superiority complex, rigid adherence to etiquette, and a tendency to treat those below them as lesser. Kathy’s orientation is read as the latter — status insecurity expressed through controlling precision about rules.
+
+Within that field the golden-child / scapegoat split is applied. Paris is positioned as the scapegoat (the one whose antics were cited as part of the reason the fortune was withheld). Nicky is positioned as the golden child. The speaker notes from personal experience (having been both) that the golden child often pays the highest price: the role is a cage, approval is conditional, and the nervous system remains tethered to the parents’ favour long after childhood. The lobster-salad moment is decoded as the golden child still registering maternal disapproval as existential threat rather than ordinary criticism.
+
+The video continues into further chapters on the golden cage, marrying into a dynasty, and the decoding of the lunch itself, but the core claim remains the same: when money and parental approval are fused, ordinary social friction is experienced as a survival threat, and the golden-child role makes that fusion particularly hard to leave.[](<https://www.youtube.com/watch?v=OBE0gPLRdNY>)
+
+#### Relevance
+The material sits inside the same register already present in the day’s field: the low-empathy patterns of hierarchy and status, the observation that certain elite behaviours are driven by fused survival and approval systems rather than ordinary human motives, and the ordinary presence that registers the difference without requiring a further story. No additional framing is required. The day continues.
 
 <br />
 
