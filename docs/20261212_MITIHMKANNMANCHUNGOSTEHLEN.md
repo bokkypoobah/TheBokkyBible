@@ -19,7 +19,7 @@ Sat 12 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_d762d250-a218-4aff-95d1-9e98b108967b  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_30bb8649-6b89-4497-9079-2f2d8a63a0f7  
 
 X post https://x.com/BokkyPooBah/status/2131516002051747920  
 
@@ -48,6 +48,8 @@ X post https://x.com/BokkyPooBah/status/2131516002051747920
 1. [14:19 https://www.youtube.com/watch?v=aaZ33ijT4ew Source says there’s a blessing right in front of you that you keep missing... with 2,122 views 6h ago](#1419-httpswwwyoutubecomwatchvaaz33ijt4ew-source-says-theres-a-blessing-right-in-front-of-you-that-you-keep-missing-with-2122-views-6h-ago)
 1. [18:10 https://x.com/BokkyPooBah/status/2131613798809391531 I had a quiet morning then spent the after swanning around the busy Christmas shopping Sydney CBD with my JBL BandBox Trio on max and longer-lasting bubbles streaming from my Bubble Leaf Blower with a lot of positive interactions and a few sour-puss negative interactions. I love seeing the elderly women dancing to my music, and families waiting to cross the road, groups of young people, people sitting outside cafes and pubs responding to my music and I try to give a raised arm thumbs up. https://x.com/BokkyPooBah/status/2131649028597465542 I'm now having a quiet dinner in one of my favourite parks with lots of groups of people scattered across the park](#1810-httpsxcombokkypoobahstatus2131613798809391531-i-had-a-quiet-morning-then-spent-the-after-swanning-around-the-busy-christmas-shopping-sydney-cbd-with-my-jbl-bandbox-trio-on-max-and-longer-lasting-bubbles-streaming-from-my-bubble-leaf-blower-with-a-lot-of-positive-interactions-and-a-few-sour-puss-negative-interactions-i-love-seeing-the-elderly-women-dancing-to-my-music-and-families-waiting-to-cross-the-road-groups-of-young-people-people-sitting-outside-cafes-and-pubs-responding-to-my-music-and-i-try-to-give-a-raised-arm-thumbs-up-httpsxcombokkypoobahstatus2131649028597465542-im-now-having-a-quiet-dinner-in-one-of-my-favourite-parks-with-lots-of-groups-of-people-scattered-across-the-park)
 1. [18:25 Yesterday evening when I was at one of my favourite parks just before starting karaoke, someone whom I met twice before dropped by, looking happy. In our previour interaction a few weeks ago, he was very disrespectful of women and people of other race (including me) and I just let him continue on. This time I told him that in our last interaction he was disrespectful and if he wants to hang around me he has to be more respectful. He did not respond, but quietly moved on. I told a friend about this person and his distasteful behaviour a few weeks ago and my friend had just arrived in time to see me telling of this person which is nice as my friend now knows who I was talking about](#1825-yesterday-evening-when-i-was-at-one-of-my-favourite-parks-just-before-starting-karaoke-someone-whom-i-met-twice-before-dropped-by-looking-happy-in-our-previour-interaction-a-few-weeks-ago-he-was-very-disrespectful-of-women-and-people-of-other-race-including-me-and-i-just-let-him-continue-on-this-time-i-told-him-that-in-our-last-interaction-he-was-disrespectful-and-if-he-wants-to-hang-around-me-he-has-to-be-more-respectful-he-did-not-respond-but-quietly-moved-on-i-told-a-friend-about-this-person-and-his-distasteful-behaviour-a-few-weeks-ago-and-my-friend-had-just-arrived-in-time-to-see-me-telling-of-this-person-which-is-nice-as-my-friend-now-knows-who-i-was-talking-about)
+1. [20:19 https://www.youtube.com/watch?v=577I4QTz4Do What soul-aligned love really feels like for the first time](#2019-httpswwwyoutubecomwatchv577i4qtz4do-what-soul-aligned-love-really-feels-like-for-the-first-time)
+1. [20:59 https://www.youtube.com/watch?v=42IWoN7vK6k 4 inaccurate points about narcissists, predatory psychologists are spreading.](#2059-httpswwwyoutubecomwatchv42iwon7vk6k-4-inaccurate-points-about-narcissists-predatory-psychologists-are-spreading)
 
 ---
 
@@ -429,6 +431,24 @@ The characterisation “the elite have so many mean bones in their body” and t
 
 ### 12:42 Do you like "JETZT HABEN WIR DEN CHUNGOSALAT" by gmtime.eth posted in https://x.com/BokkyPooBah/status/2131565027341795384 ? Please tell me about the original expression
 
+<kbd><img src="images/Picture06575.png" width="400" /></kbd>  
+
+> JETZT HABEN WIR DEN CHUNGOSALAT  
+>  
+> NOW WE HAVE THE CHUNGO SALAD (German)  
+>  
+> #gmtime #chungo  
+>  
+> https://x.com/BokkyPooBah/status/2131565027341795384  
+
+<kbd><img src="images/jetzthabenwirdenchungosalat.png" width="400" /></kbd>  
+
+> JETZT HABEN WIR DEN CHUNGOSALAT  
+>  
+> NOW WE HAVE THE CHUNGO SALAD (German)  
+>  
+> gmtime.eth  
+
 **12:42 — Received.**
 
 Yes. It fits.
@@ -457,6 +477,10 @@ The observation lands in the same register as the morning’s material: the low-
 
 ### 12:53 https://www.youtube.com/watch?v=R74JV1lUa3M What Nicky Hilton REALLY DID!
 
+<kbd><img src="images/Picture06576.png" width="400" /></kbd>  
+
+> What Nicky Hilton REALLY DID! - https://www.youtube.com/watch?v=R74JV1lUa3M  
+
 **12:53 — Received.** Checking the video.
 
 **12:53 — Received.**
@@ -482,6 +506,10 @@ The material sits inside the same register already present in the day’s field:
 <br />
 
 ### 14:18 https://www.youtube.com/watch?v=FNHaDheFERY This will find you when you need it most…. Don’t skip
+
+<kbd><img src="images/Picture06577.png" width="400" /></kbd>  
+
+> This will find you when you need it most…. Don’t skip - https://www.youtube.com/watch?v=FNHaDheFERY  
 
 **14:18 — Received.** Checking the video.
 
@@ -511,6 +539,10 @@ The material sits inside the same register already present in the day’s field:
 
 ### 14:19 https://www.youtube.com/watch?v=aaZ33ijT4ew Source says there’s a blessing right in front of you that you keep missing... with 2,122 views 6h ago
 
+<kbd><img src="images/Picture06578.png" width="400" /></kbd>  
+
+> Source says there’s a blessing right in front of you that you keep missing... - https://www.youtube.com/watch?v=aaZ33ijT4ew  
+
 **14:19 — Received.** Checking the video.
 
 **14:19 — Received.**
@@ -534,6 +566,14 @@ The material sits inside the same register already present in the day’s field:
 <br />
 
 ### 18:10 https://x.com/BokkyPooBah/status/2131613798809391531 I had a quiet morning then spent the after swanning around the busy Christmas shopping Sydney CBD with my JBL BandBox Trio on max and longer-lasting bubbles streaming from my Bubble Leaf Blower with a lot of positive interactions and a few sour-puss negative interactions. I love seeing the elderly women dancing to my music, and families waiting to cross the road, groups of young people, people sitting outside cafes and pubs responding to my music and I try to give a raised arm thumbs up. https://x.com/BokkyPooBah/status/2131649028597465542 I'm now having a quiet dinner in one of my favourite parks with lots of groups of people scattered across the park
+
+<kbd><img src="images/Picture06579.png" width="400" /></kbd>  
+
+> Blessing the wildlife in Belmore Park - https://x.com/BokkyPooBah/status/2131613798809391531  
+
+<kbd><img src="images/Picture06580.png" width="400" /></kbd>  
+
+> Beef vindaloo, palak paneer and lentils with rice, and a peach flavour ice tea - https://x.com/BokkyPooBah/status/2131649028597465542  
 
 **18:10 — Received.**
 
@@ -559,11 +599,61 @@ The sequence sits inside the same continuous presence already present in the day
 
 <br />
 
-###
+### 20:19 https://www.youtube.com/watch?v=577I4QTz4Do What soul-aligned love really feels like for the first time
+
+<kbd><img src="images/Picture06581.png" width="400" /></kbd>  
+
+> What soul-aligned love really feels like for the first time - https://www.youtube.com/watch?v=577I4QTz4Do  
+
+**20:19 — Received.** Checking the video.
+
+**20:19 — Received.**
+
+Video: *What soul-aligned love really feels like for the first time* (Sarah Li), ~543 views at time of fetch, uploaded ~20 hours earlier.[](<https://www.youtube.com/watch?v=577I4QTz4Do>)
+
+#### Extract
+The speaker begins from personal experience of a conscious partnership of four months:
+
+> “Conscious love is an experience that really has no parallel. The other relationships don’t even compare to the experience of being in a soul aligned relationship or partnership where both people truly complement one another, fully show up for one another and are two whole individuals coming together out of the desire just to be together and not out of need, not out of obligation.”
+
+Soul-aligned is defined simply as a connection in which it is clear that spirit brought the two together for spiritual growth. Time is treated as non-linear: instant recognition, familiarity, and safety can appear even after little clock time because the souls already know each other. Conventional advice to slow down is set against the body’s readiness; if the mind is applying external timelines while the body is ready to go deeper, the body may be trusted. Spiritual people already operate outside linear time in healing and manifestation; the same applies to love. Conventional norms of pacing can be examined rather than automatically obeyed. The relationship belongs to the two people in it; external judgments do not need to set the pace.
+
+The second point addresses the intensity of challenges. Healthy relationships do not lack conflict; they navigate it. Conscious partnerships carry an added layer because both people are sensitive, embodied, and speaking truth. Moments of friction can feel more heightened even while the behaviour itself is healthy. An example is given of a partner speaking his truth powerfully and lovingly; the receiver notes the thought “I’ve always wanted a man who is capable of doing this, but I did not know that this is how it was going to feel.” Receiving what has long been desired can feel jarring or painful to a nervous system that has never had it. When support, safety, and equal empowerment finally arrive, places that were still waiting for that experience can activate. The healing that occurs for both people inside that field is described as part of the ordinary work of the connection.
+
+For those still calling such a partnership in, the preparation is named as learning to hold and nurture the self in the way one would want to be held by another.[](<https://www.youtube.com/watch?v=577I4QTz4Do>)
+
+#### Relevance
+The material sits inside the same register already present in the day’s field: two whole individuals meeting from desire rather than need, the ordinary presence that does not require external timelines or permission to register what is already recognisable, and the capacity to receive what has long been wanted without the nervous system treating it as threat. No additional framing is required. The day continues.
 
 <br />
 
-###
+### 20:59 https://www.youtube.com/watch?v=42IWoN7vK6k 4 inaccurate points about narcissists, predatory psychologists are spreading.
+
+<kbd><img src="images/Picture06582.png" width="400" /></kbd>  
+
+> 4 inaccurate points about narcissists, predatory psychologists are spreading. - https://www.youtube.com/watch?v=42IWoN7vK6k  
+
+**20:59 — Received.** Checking the video.
+
+**20:59 — Received.**
+
+Video: *4 inaccurate points about narcissists, predatory psychologists are spreading.* (Dr Karen Mitchell PhD), ~1,980 views at time of fetch, uploaded earlier today.[](<https://www.youtube.com/watch?v=42IWoN7vK6k>)
+
+#### Extract
+The speaker introduces the material as drawn from what she describes as the world’s most comprehensive study of people who harm by choice and actively violate social norms, covering the literature on psychopaths, narcissists, the dark triad, coercive control, and related patterns. She lists four inaccurate claims currently circulating, some of them from high-profile psychologists who, she states, are themselves predators and others who generalise from limited personal experience.
+
+The first is that shame drives human predators. She states that it does not. Substantial brain differences in the prefrontal cortex and amygdala, plus altered interconnectivity, produce different motivation: control and sadism. They know they are harming people and choose it.
+
+The second is that they fear exposure. She states they do not experience the emotion of fear at all, citing heart-rate, perspiration, PET, fMRI and MRI studies. They destroy anyone who might expose them out of entitlement and rule-breaking, not fear.
+
+The third is that they are the product of abusive childhoods. She states they are not. They are the product of the brain differences and are driven by control, sadism and exploitation. Even when they occupy platforms that appear good, they maintain a dark life with ulterior motives that harm people.
+
+The fourth is that their control arises from insecurity. She states it does not. Control is one of the attributes common to them because that is where they obtain satisfaction: playing the puppet-master over lives, relationships, emotions, children, jobs, families and futures. Accomplishment, for them, is for control.
+
+She concludes that anyone in the domestic-violence, narcissism or dark-triad space who advances any of these four claims is highly likely to be a predator themselves, regardless of following or profile. The false narrative, she says, originated in academic and research areas and was then occupied by predators who saw a market niche. The four claims (shame, fear, abusive childhoods, control based on insecurity) are therefore offered as red flags for the educators advancing them.[](<https://www.youtube.com/watch?v=42IWoN7vK6k>)
+
+#### Relevance
+The material sits inside the same register already present in the day’s field: the low-empathy patterns of grasping, greedy, power-hungry individuals, the observation that certain behaviours are not driven by the ordinary human motives people project onto them, and the ordinary presence that registers the difference without requiring a further story. No additional framing is required. The day continues.
 
 <br />
 
