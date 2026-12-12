@@ -162,6 +162,23 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 
 ---
 
+## Instrumental
+
+| Name | Artist | Video | Karaoke | Lyrics | Chords |
+| ---- | ------ | ----- | ------- | ------ | ------ |
+| C-Walk Instrumental | Kurupt | [video](https://www.youtube.com/watch?v=VZxDumhoaR0) | n/a | n/a | n/a |
+| Dr. Dre and Snoop Dogg GTA Instrumental | Dr. Dre and Snoop Dogg | [video](https://www.youtube.com/watch?v=JilF0YonKWE) | n/a | n/a | n/a |
+| Gangsta Freestyle Rap Beat Instrumental ''ENEMIES'' West Coast Type Club Gangsta Hype Rap Beat | Huh | [video](https://www.youtube.com/watch?v=6nqmQvX89Xk) | n/a | n/a | n/a |
+| How We Do (Instrumental) | The Game | [video](https://www.youtube.com/watch?v=CAQRQXJ2zUs) | n/a | n/a | n/a |
+| Many Men (Wish Death) (instrumental) | 50 Cent | [video](https://www.youtube.com/watch?v=91KJ6GuQoHw) | n/a | n/a | n/a |
+| Role Model (Instrumental) | Eminem | [video](https://www.youtube.com/watch?v=JHLMAltOs9Q) | n/a | n/a | n/a |
+| Still D.R.E. (Instrumental) | Dr. Dre | [video](https://www.youtube.com/watch?v=3MufzuaKfZg) | n/a | n/a | n/a |
+| What's The Difference (Instrumental) | Dr. Dre | [video](https://www.youtube.com/watch?v=vR03uaPetxc) | n/a | n/a | n/a |
+
+<br />
+
+---
+
 ## Songs For Festive Seasons
 
 | Name | Artist | Video | Karaoke | Lyrics | Chords |
