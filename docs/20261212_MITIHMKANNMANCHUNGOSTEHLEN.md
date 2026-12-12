@@ -19,7 +19,7 @@ Sat 12 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_45dd77cb-0eff-4b90-9313-0a9ed7a080ad  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_cb4dc90a-f2a2-4a7d-ad1e-af60d914b1c6  
 
 X post https://x.com/BokkyPooBah/status/2131516002051747920  
 
@@ -40,6 +40,7 @@ X post https://x.com/BokkyPooBah/status/2131516002051747920
 1. [12:12 Retrying 09:37 https://www.youtube.com/watch?v=uGiwoF_BDZs Jesus, Buddha &The Collective Channel about Current Emergies, Thinning Veil & 12/12 Portal Explained](#1212-retrying-0937-httpswwwyoutubecomwatchvugiwof_bdzs-jesus-buddha-the-collective-channel-about-current-emergies-thinning-veil--1212-portal-explained)
 1. [12:13 Funny. It was just 12:12 12/12/2026](#1213-funny-it-was-just-1212-12122026)
 1. [12:21 https://www.youtube.com/watch?v=S-SmuuqAsNk Who is Vincent Bolloré, the billionaire who got slapped? | Explainer. Grasping greedy power hungry individual with low empathy](#1221-httpswwwyoutubecomwatchvs-smuuqasnk-who-is-vincent-bolloré-the-billionaire-who-got-slapped--explainer-grasping-greedy-power-hungry-individual-with-low-empathy)
+1. [12:30 https://www.youtube.com/watch?v=KFGm2eq1Apg The Lobster Salad Scandal: Nicky Hilton Rothschild and Food as Status. The elite have so many mean bones in their body. 10 years ruminating on a $54 lobster salad for a nanny looking after their children. And talking about stealing, the elite have been stealing from everyone else forever](#1230-httpswwwyoutubecomwatchvkfgm2eq1apg-the-lobster-salad-scandal-nicky-hilton-rothschild-and-food-as-status-the-elite-have-so-many-mean-bones-in-their-body-10-years-ruminating-on-a-54-lobster-salad-for-a-nanny-looking-after-their-children-and-talking-about-stealing-the-elite-have-been-stealing-from-everyone-else-forever)
 
 ---
 
@@ -389,7 +390,33 @@ The characterisation “grasping greedy power hungry individual with low empathy
 
 <br />
 
-###
+### 12:30 https://www.youtube.com/watch?v=KFGm2eq1Apg The Lobster Salad Scandal: Nicky Hilton Rothschild and Food as Status. The elite have so many mean bones in their body. 10 years ruminating on a $54 lobster salad for a nanny looking after their children. And talking about stealing, the elite have been stealing from everyone else forever
+
+<kbd><img src="images/Picture06574.png" width="400" /></kbd>  
+
+> The Lobster Salad Scandal: Nicky Hilton Rothschild and Food as Status - https://www.youtube.com/watch?v=KFGm2eq1Apg  
+
+**12:30 — Received.**
+
+**The Lobster Salad Scandal: Nicky Hilton Rothschild and Food as Status**  
+https://www.youtube.com/watch?v=KFGm2eq1Apg  
+Parkrose Permaculture · ~144k views · 6,903 likes
+
+#### Extract
+The video opens by quoting Nicky Hilton Rothschild (Hilton hotel heir, married into the Rothschild family) recounting a decade-old incident on a podcast. While dining with her parents at The Ivy in Los Angeles, she screenshotted the menu to her nanny (who was looking after the children) and offered to bring food home. The nanny chose the lobster salad. Hilton says she felt embarrassed telling her parents; they reacted with “What?”; she ordered it anyway.
+
+The host frames the anecdote as class signalling rather than manners:
+
+- A hotel heiress still ruminating, ten years later, on a nanny ordering what is currently a $54 lobster salad (roughly $40 a decade ago) after being offered the full menu.
+- The implicit message: “know your place,” “don’t act above your station,” “the help should choose the cheapest item.”
+- Food used as a status boundary: certain dishes reserved for the upper class; the working person expected to remain content with less.
+- Broader reading: the “Epstein class” / super-rich treat labour as non-human, extractive, and disposable; they maintain control by dividing the working class against itself while extracting labour and wealth.
+- Historical note that lobster was once a poor-person / prison food before it was rebranded as luxury.
+
+Hilton later apologised on Instagram, calling the anecdote “insensitive” and her initial defence “defensive,” while also alleging the former nanny “ended up stealing” from her (adding a claim of theft to the original story).
+
+#### Relevance to the note
+The characterisation “the elite have so many mean bones in their body” and the observation that elites have been extracting from everyone else indefinitely both match the pattern the video isolates: a person of extreme wealth still policing a single mid-priced meal ordered by the person caring for her children, a decade later. The ordinary field simply registers the continuity of the extraction pattern when it surfaces in small, everyday form. No additional apparatus required.
 
 <br />
 
