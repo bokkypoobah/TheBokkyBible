@@ -55,6 +55,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Girls Just Want To Have Fun | Cyndi Lauper | [video](https://www.youtube.com/watch?v=PIb6AZdTr-A) | | [lyrics](https://genius.com/Cyndi-lauper-girls-just-want-to-have-fun-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/cyndi-lauper/girls-just-want-to-have-fun-chords-95644) |
 | God Save The Queen | Sex Pistols | [video](https://www.youtube.com/watch?v=yqrAPOZxgzU) | | [lyrics](https://genius.com/Sex-pistols-god-save-the-queen-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/sex-pistols/god-save-the-queen-chords-1083650) |
 | Going Out of My Head | Petula Clark | [video](https://www.youtube.com/watch?v=4uXqe5sY0ro) | | [lyrics](https://genius.com/Petula-clark-goin-out-of-my-head-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/little-anthony-and-the-imperials/going-out-of-my-head-chords-2210945) |
+| Great Southern Land | Icehouse | [video](https://www.youtube.com/watch?v=3mkidP2OUCk) | [karaoke](https://www.youtube.com/watch?v=aeLeqBXxszg) | [lyrics](https://genius.com/Icehouse-great-southern-land-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/icehouse/great-southern-land-chords-1769321) |
 | Hallelujah | Jeff Buckley | [video](https://www.youtube.com/watch?v=y8AWFf7EAc4) | | [lyrics](https://genius.com/Jeff-buckley-hallelujah-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/jeff-buckley/hallelujah-chords-198052) |
 | Happy Together | The Turtles | [video](https://www.youtube.com/watch?v=9ZEURntrQOg) | | [lyrics](https://genius.com/The-turtles-happy-together-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-chords-87214) |
 | Hey Boy Hey Girl | The Chemical Brothers | [video](https://www.youtube.com/watch?v=tpKCqp9CALQ) | | [lyrics](https://genius.com/The-chemical-brothers-hey-boy-hey-girl-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-chemical-brothers/hey-boy-hey-girl-guitar-pro-679340) |
@@ -203,6 +204,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Big Bad Wolf | Duck Sauce | [video](https://www.youtube.com/watch?v=VGRQGm4-A4k) | n/a | n/a |
 | Chicken Song | J.Geco | [video](https://www.youtube.com/watch?v=msSc7Mv0QHY) | n/a | n/a |
 | Cool ( That Or That) (Best Part Looped + Viral Version) | Cats Dancing | [video](https://www.youtube.com/watch?v=LtYMoNk1vr0) | n/a | n/a |
+| Gosh | Jamie xx | [video](https://www.youtube.com/watch?v=hTGJfRPLe08) | n/a | n/a |
 | Greensleeves ice cream van chime | Misc | [video](https://www.youtube.com/watch?v=IKLeJ9-M_RE) | n/a | n/a |
 | Hotel Transilvania 3 Kraken | SeaVolution & Wave Rider | [video](https://www.youtube.com/watch?v=-II6fv8NMfY) | n/a | n/a |
 | Je t'aime... moi non plus | Serge Gainsbourg & Jane Birkin | [video](https://www.youtube.com/watch?v=GlpDf6XX_j0) | [lyrics](https://genius.com/Jane-birkin-and-serge-gainsbourg-je-taime-moi-non-plus-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/serge-gainsbourg/je-taime-moi-non-plus-chords-916280) |
