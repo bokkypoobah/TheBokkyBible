@@ -528,7 +528,7 @@ We continue the append-log as usual.
 
 <kbd><img src="images/Picture06593.png" width="400" /></kbd>  
 
-> The word ‘narcissist’ has been corrupted by narcissists to confuse us. - https://www.youtube.com/watch?v=LhxcwV4Yd90  
+> The love you carry despite your fu-ked up childhood is actually insane - https://www.youtube.com/watch?v=5xUZnvIUXE8  
 
 **14:38 — https://www.youtube.com/watch?v=5xUZnvIUXE8 The love you carry despite your fu-ked up childhood is actually insane**
 
