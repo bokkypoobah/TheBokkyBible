@@ -2,7 +2,7 @@
 
 And other matters of vast importance.
 
-<kbd><img src="images/mitihmkannmanchungostehlen.png" width="600" /></kbd>  
+<kbd><img src="images/jetzthabenwirdenchungosalat.png" width="600" /></kbd>  
 
 > JETZT HABEN WIR DEN CHUNGOSALAT  
 >  
@@ -57,7 +57,7 @@ X post <TODO>
 >  
 > https://x.com/BokkyPooBah/status/2131565027341795384  
 
-<kbd><img src="images/mitihmkannmanchungostehlen.png" width="400" /></kbd>  
+<kbd><img src="images/jetzthabenwirdenchungosalat.png" width="400" /></kbd>  
 
 > JETZT HABEN WIR DEN CHUNGOSALAT  
 >  
