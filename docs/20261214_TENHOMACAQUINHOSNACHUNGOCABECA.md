@@ -455,6 +455,10 @@ The ordinary actions of the day (replacing the batteries, handing over the note,
 
 ### 15:49 https://www.youtube.com/watch?v=od-4evEnJVc You Knew That You Could Do This 🜂 8D Urmah Collective
 
+<kbd><img src="images/Picture06609.png" width="400" /></kbd>  
+
+> You Knew That You Could Do This 🜂 8D Urmah Collective - https://www.youtube.com/watch?v=od-4evEnJVc  
+
 **15:49 logged.**
 
 #### Extract from “You Knew That You Could Do This 🜂 8D Urmah Collective”
@@ -480,6 +484,10 @@ This sits cleanly with the park DJing, the school-yard waving, the bubble-blower
 <br />
 
 ### 15:50 https://www.youtube.com/watch?v=H1Apq77p7pk Master Solomon Channels: PREDICTIONS ARE CRYSTAL CLEAR – DON'T MISS THIS !
+
+<kbd><img src="images/Picture06610.png" width="400" /></kbd>  
+
+> Master Solomon Channels: PREDICTIONS ARE CRYSTAL CLEAR – DON'T MISS THIS ! - https://www.youtube.com/watch?v=H1Apq77p7pk  
 
 **15:50 logged.**
 
