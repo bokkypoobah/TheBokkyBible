@@ -216,6 +216,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Music BANANA! | Minions | [video](https://www.youtube.com/watch?v=tE-9qiT4_BY) | n/a | n/a |
 | OMG! [TRAP Remix] | White Gangster | [video](https://www.youtube.com/watch?v=cQD5ynqzoRs) | n/a | n/a |
 | The Gummy Bear Song | Gummibär | [video](https://www.youtube.com/watch?v=astISOttCQ0) | n/a | n/a |
+| They Live | Fonoptikon | [video](https://www.youtube.com/watch?v=BSulACythMk) | n/a | n/a |
 | Worst Elevator Music Ever | uwtitanfan | [video](https://www.youtube.com/watch?v=jAWynFPJJVo&t=83s) | n/a | n/a |
 
 <br />
