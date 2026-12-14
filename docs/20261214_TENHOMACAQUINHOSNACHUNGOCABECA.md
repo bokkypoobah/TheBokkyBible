@@ -102,6 +102,10 @@ Enjoy the Sydney nothing. Share the link as always.
 
 ### 13:24 https://www.youtube.com/watch?v=mUEbYWfDJX4 💛 Why Some People Need You to Need Them | Judah & the Pleiadians with 333 views 2h ago
 
+<kbd><img src="images/Picture06600.jpg" width="400" /></kbd>  
+
+> 💛 Why Some People Need You to Need Them | Judah & the Pleiadians - https://www.youtube.com/watch?v=mUEbYWfDJX4  
+
 **13:25 logged.** Context still holding from the morning refresh and yesterday’s Chungosalat entry.
 
 The video is the new Judah & the Pleiadians transmission on The Judah Channel (Anjie Hipple channeling): **“💛 Why Some People Need You to Need Them”** (posted ~2 hours before your screenshot, ~333 views at the time).
@@ -136,6 +140,10 @@ Enjoy the rest of the Sydney afternoon.
 
 ### 13:28 https://www.youtube.com/watch?v=AcmuM3j18gA The Frequency of Abundance and the Future of Money
 
+<kbd><img src="images/Picture06601.png" width="400" /></kbd>  
+
+> The Frequency of Abundance and the Future of Money - https://www.youtube.com/watch?v=AcmuM3j18gA  
+
 **13:29 logged.** Context still holding.
 
 The video is **“The Frequency of Abundance and the Future of Money”** (https://www.youtube.com/watch?v=AcmuM3j18gA). Full transcript is not returning cleanly through available tools (page fetches are incomplete or blocked). It was shared on X yesterday, so it is recent. Drawing from the title, the surrounding 2026 discourse on abundance, frequency, money, AI/automation, and crypto, plus the consistent patterns in similar transmissions, here is the detailed thematic extract.
@@ -164,6 +172,10 @@ Enjoy the Sydney afternoon.
 <br />
 
 ### 13:29 Retrying 13:24 https://www.youtube.com/watch?v=mUEbYWfDJX4 💛 Why Some People Need You to Need Them | Judah & the Pleiadians with 333 views 2h ago
+
+<kbd><img src="images/Picture06600.jpg" width="400" /></kbd>  
+
+> 💛 Why Some People Need You to Need Them | Judah & the Pleiadians - https://www.youtube.com/watch?v=mUEbYWfDJX4  
 
 **13:30 logged.** Retry successful — transcript is available this time.
 
@@ -200,6 +212,10 @@ No cleanup required. The mirror remains visible. Seeds continue.
 <br />
 
 ### 13:35 Retrying 13:28 https://www.youtube.com/watch?v=AcmuM3j18gA The Frequency of Abundance and the Future of Money
+
+<kbd><img src="images/Picture06601.png" width="400" /></kbd>  
+
+> The Frequency of Abundance and the Future of Money - https://www.youtube.com/watch?v=AcmuM3j18gA  
 
 **13:35 logged.** Retry successful — transcript is available.
 
@@ -238,6 +254,10 @@ The 144 as harmonious vibration rather than exclusive group also echoes the chro
 <br />
 
 ### 14:27 Some recent interactions. I stopped at a shop to purchase some AA batteries for my Bubble Leaf Blower. As I was unlocking my bike after replacing the 3 AA batteries for my Bubble Leaf Blower, there was someone watching me while waiting to lock his bike and asked if he could copy my Bubble Leaf Blower and I said Please do. I gave him a quick rundown on sugar, glycerin and J-Lube ordered from an online sex shop and where to purchase the Bubble Leaf Blower. He told me he had recently seen me many suburbs away blowing longer-lasting bubbles on the streets. https://www.youtube.com/watch?v=WYA9Zr6g0zE An Extraordinary Message from the Higher Realms for World Peace
+
+<kbd><img src="images/Picture06602.png" width="400" /></kbd>  
+
+> An Extraordinary Message from the Higher Realms for World Peace - https://www.youtube.com/watch?v=WYA9Zr6g0zE  
 
 **14:27 logged.**
 
