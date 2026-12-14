@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Mon 14 Dec 2026
-> Prev: [Sun 13 Dec 2026](20261213_JETZTHABENWIRDENCHUNGOSALAT.md) Next: []()
+> Prev: [Sun 13 Dec 2026](20261213_JETZTHABENWIRDENCHUNGOSALAT.md) Next: [Tue 15 Dec 2026](20261215_DECHUNGOINDEPOTVINDEN.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
