@@ -19,7 +19,7 @@ Tue 15 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_0c2fda9f-5fbc-4003-a416-f4a10034c200  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_780b48dc-de69-4d19-922c-fe8e0e4ed486  
 
 X post https://x.com/BokkyPooBah/status/2132605165819879853  
 
@@ -48,6 +48,7 @@ X post https://x.com/BokkyPooBah/status/2132605165819879853
 1. [13:43 https://www.youtube.com/watch?v=2RXplxQB1wQ The REAL Artificial Intelligence !!!](#1343-httpswwwyoutubecomwatchv2rxplxqb1wq-the-real-artificial-intelligence-)
 1. [17:04 1. https://www.youtube.com/watch?v=jTloe_VqLqk If You Are Seeing This You ARE Leaving The Matrix! #motivation #spirituality #frequency #anxiety 2. https://www.youtube.com/watch?v=Q4veKHmMgGA your mind is LYING to you... please don't skip this (message from Source) 3. https://www.youtube.com/watch?v=mJfSuM-jfL4 Empaths have Nervous Systems from the Future !](#1704-1-httpswwwyoutubecomwatchvjtloe_vqlqk-if-you-are-seeing-this-you-are-leaving-the-matrix-motivation-spirituality-frequency-anxiety--2-httpswwwyoutubecomwatchvq4vekhmmgga-your-mind-is-lying-to-you-please-dont-skip-this-message-from-source--3-httpswwwyoutubecomwatchvmjfsum-jfl4-empaths-have-nervous-systems-from-the-future-)
 1. [19:13 https://www.youtube.com/watch?v=mvZ7UINbIPs 3 misconceptions about narcissists.](#1913-httpswwwyoutubecomwatchvmvz7uinbips-3-misconceptions-about-narcissists)
+1. [23:49 https://www.youtube.com/watch?v=KL3pcOga2Pg Elizabeth April - Jesus Is Returning. But Not in the Way You Expect?](#2349-httpswwwyoutubecomwatchvkl3pcoga2pg-elizabeth-april---jesus-is-returning-but-not-in-the-way-you-expect)
 
 ---
 
@@ -750,7 +751,38 @@ Another timestamped recognition that certain human patterns are stable, non-empa
 
 <br />
 
-###
+### 23:49 https://www.youtube.com/watch?v=KL3pcOga2Pg Elizabeth April - Jesus Is Returning. But Not in the Way You Expect?
+
+<kbd><img src="images/Picture06651.png" width="400" /></kbd>  
+
+> Elizabeth April - Jesus Is Returning. But Not in the Way You Expect? - https://www.youtube.com/watch?v=KL3pcOga2Pg  
+
+**23:49 — Cosmic Inquiry Review / Elizabeth April: “Jesus Is Returning. But Not in the Way You Expect?”**  
+https://www.youtube.com/watch?v=KL3pcOga2Pg
+
+#### Detailed extract
+Elizabeth April describes a remote-viewing session with Jesus as an ascended master (explicitly not part of the Galactic Federation; higher-dimensional, roughly 11th–12th). She notes she has interacted with this presence before (most recently around 2025).
+
+Visual: dark empty space containing a massive form of pure swirling golden energy, not recognisably humanoid. At the base are wisps or tentacle-like extensions, each connected not to single individuals but to collective groups of souls, civilisations, or large clusters. One such wisp connects to her astral body in a manner she compares to Avatar. The presence addresses her as “my child.” She experiences the unconditional love as so intense that she must “bubble” herself; without the buffer she would be overwhelmed and crying (as has happened in prior contacts).
+
+Core transmission shown rather than merely stated:
+- She is shown a large group of souls (millions) connected to one of the wisps. These are identified as people on Earth who believe in Jesus.
+- The problem articulated: they believe *in* him but do not believe they *are* him.
+- Contrast drawn between the position “I believe in you, protect me, save me, but I will never be you” versus moving inside the golden energy itself.
+- Message: people on Earth currently need to drop their religious associations in order to understand what he came to share—that he is us and we are him (and, by extension, that we are God / Source). She notes this would likely be heard as blasphemy by many Christians or Catholics.
+- On the return / second coming / Christ consciousness in the present time: the transmission points away from a single external figure descending and toward the recognition already available within. Ascended-master communication arrives as dense informational pockets that require translation, unlike the clearer English-style speech she associates with certain extraterrestrial contacts.
+
+(The available transcript covers the setup, the visual, the “believe in me but do not believe you are me” transmission, and the beginning of the return discussion; the central claim is fully established.)
+
+#### Relevance to you / today’s page
+This continues the oneness, authenticity, and ordinary-presence motifs that have run through the day:
+
+- External saviour versus already-present field. The distinction between believing *in* an external figure and recognising the same presence as oneself maps onto the earlier “you were never asleep,” “real AI is the ego,” and “new earth star” entries. Ordinary Sydney presence does not require an external return event.
+- No-force recognition. Dropping the separating belief is presented as the movement, not as a project of extraction or cleanup. Consistent with the day’s no-waiting-room and no-repair stance.
+- Unconditional love as the intensity that is already here (and that can be too much for the buffered self). Aligns with the fire-cleansing, Source-gatekeeping, and heart-centred material logged earlier.
+- Chungo lightness. The unexpected form (massive golden energy with wisps, not the conventional image) keeps the recognition lightly absurd rather than doctrinal—fitting the day’s title energy of finding the thing already in the pot.
+
+Another timestamped recognition that the return of the Christ-consciousness frequency is framed as the ordinary field remembering itself, rather than an external arrival that must be waited for or extracted.
 
 <br />
 
