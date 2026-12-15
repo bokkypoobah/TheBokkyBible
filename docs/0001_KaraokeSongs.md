@@ -172,6 +172,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 
 | Name | Artist | Video | Karaoke | Lyrics | Chords |
 | ---- | ------ | ----- | ------- | ------ | ------ |
+| Ballad Of Tom Jones | Space | [video](https://www.youtube.com/watch?v=k9zL9wlMvZE) | [karaoke](https://www.youtube.com/watch?v=9D28JdRPFeo) | [lyrics](https://genius.com/Space-the-ballad-of-tom-jones-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/space/ballad-of-tom-jones-chords-1011004) |
 | Endless Love | Lionel Richie & Diana Ross | [video](https://www.youtube.com/watch?v=UsqDoz2Co4o) | [karaoke](https://www.youtube.com/watch?v=yYgFs1_BUV0) | [lyrics](https://genius.com/Lionel-richie-and-diana-ross-endless-love-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lionel-richie/endless-love-chords-147821) |
 
 
