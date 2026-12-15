@@ -168,6 +168,17 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 
 ---
 
+## Duets
+
+| Name | Artist | Video | Karaoke | Lyrics | Chords |
+| ---- | ------ | ----- | ------- | ------ | ------ |
+| Endless Love | Lionel Richie & Diana Ross | [video](https://www.youtube.com/watch?v=UsqDoz2Co4o) | [karaoke](https://www.youtube.com/watch?v=yYgFs1_BUV0) | [lyrics](https://genius.com/Lionel-richie-and-diana-ross-endless-love-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lionel-richie/endless-love-chords-147821) |
+
+
+<br />
+
+---
+
 ## Instrumental
 
 | Name | Artist | Video | Karaoke | Lyrics | Chords |
