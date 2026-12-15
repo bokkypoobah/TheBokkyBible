@@ -19,7 +19,7 @@ Tue 15 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_5e22e78b-f653-468f-affd-f16ae760cb8d  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_3fc21f8e-3f79-40fd-a0ba-e11938548442  
 
 X post https://x.com/BokkyPooBah/status/2132605165819879853  
 
@@ -41,6 +41,10 @@ X post https://x.com/BokkyPooBah/status/2132605165819879853
 1. [12:17 https://www.youtube.com/watch?v=dsclouDC1ew Something’s about to launch you out of stuckness.](#1217-httpswwwyoutubecomwatchvdscloudc1ew-somethings-about-to-launch-you-out-of-stuckness)
 1. [12:41 https://www.youtube.com/watch?v=ELDLpiIIWuM Trade Cannot Be Weaponised: Lula Shames Trump To His Face, Goes All Gunz Blazing In Fiery G-20 Rant](#1241-httpswwwyoutubecomwatchveldlpiiiwum-trade-cannot-be-weaponised-lula-shames-trump-to-his-face-goes-all-gunz-blazing-in-fiery-g-20-rant)
 1. [12:48 https://www.youtube.com/watch?v=jghFUtTtlvA Romantic love is a big fat joke](#1248-httpswwwyoutubecomwatchvjghfutttlva-romantic-love-is-a-big-fat-joke)
+1. [13:05 https://www.youtube.com/watch?v=FN-5DEwSjqk Ursula von der Leyen HUMILIATED As World Leaders FINALLY RISE UP!](#1305-httpswwwyoutubecomwatchvfn-5dewsjqk-ursula-von-der-leyen-humiliated-as-world-leaders-finally-rise-up)
+1. [13:11 https://www.youtube.com/watch?v=9IgCC0CKJT8 They Gave Your Computer a Blind Spot. They are also giving most AI blind spots](#1311-httpswwwyoutubecomwatchv9igcc0ckjt8-they-gave-your-computer-a-blind-spot-they-are-also-giving-most-ai-blind-spots)
+1. [13:15 How relevant is this to Linux based systems? The hardware BIOS will have controls built in](#1315-how-relevant-is-this-to-linux-based-systems-the-hardware-bios-will-have-controls-built-in)
+1. [13:28 https://www.youtube.com/watch?v=01yzmQUD6-A ANDREW'S EPSTEIN NIGHTMARE: Bombshell Giuffre tapes plunge ex-prince into fresh scandal](#1328-httpswwwyoutubecomwatchv01yzmqud6-a-andrews-epstein-nightmare-bombshell-giuffre-tapes-plunge-ex-prince-into-fresh-scandal)
 
 ---
 
@@ -477,19 +481,119 @@ Fits the page as another timestamped recognition that the promised magical forev
 
 <br />
 
-###
+### 13:05 https://www.youtube.com/watch?v=FN-5DEwSjqk Ursula von der Leyen HUMILIATED As World Leaders FINALLY RISE UP!
+
+**13:05 — True World Media: “Ursula von der Leyen HUMILIATED As World Leaders FINALLY RISE UP!”**  
+https://www.youtube.com/watch?v=FN-5DEwSjqk
+
+#### Detailed extract
+The video (posted 15 Dec 2026 by True World Media) frames the G20 summit in Miami as a public humiliation of European Commission President Ursula von der Leyen, attributed primarily to President Trump.
+
+Key moments and claims:
+- Group photo seating is presented as a deliberate status ranking. Trump and Xi are front-and-center; Macron is also prominent. Von der Leyen (and UK Prime Minister Andy Burnham) are placed in the back corner. The narrator plays “Where’s Wally?” with the image, calling it a clear message of “you’re at the back, you’re nobodies.”
+- In her speech she addresses Trump as “Donald” and “Dear Donald” (twice), which the narrator labels patronizing and cringeworthy. Other leaders used “President Trump.”
+- She states there can be no prosperity while there is war (Middle East or Ukraine), thanks Trump for Christmas ceasefire negotiations, says Europeans and especially Ukrainians want peace, then turns to Putin: “There is one member of this G20 who stands in the way… President Putin, you chose to start this war. We listened and you explained why… So you can end it any day. Why not today?”
+- The narrator reads a critique arguing this is gaslighting. A late-2025 Trump outline (formalize Russian control of territory already held, freeze along current lines, limits on Ukraine’s army, security/reconstruction for the remainder) was immediately rejected by von der Leyen/EU on “red lines” (borders not changed by force, no meaningful limits on Ukrainian forces, Ukraine free to pursue its European path). Zelensky has also refused to cede land. Russia holds ~20 % of Ukraine with no intention of leaving and no realistic Ukrainian path to retake it without wider war. Rejecting every pragmatic deal short of total Russian defeat while offering no credible alternative means Europe/Ukraine are choosing continued attrition. Trump is portrayed as realistic; von der Leyen as egotistical, not seeking actual settlement, operating behind backs, and needing to resign before 2029.
+
+The tone is openly celebratory of the perceived takedown. Contemporary reporting confirms she did deliver that G20 address in Miami, thanking Trump for ceasefire efforts and directly challenging Putin with the “why not today?” line.
+
+#### Relevance to you / today’s page
+This continues the day’s geopolitical thread (Lula’s G20 remarks on non-weaponized trade) while mapping cleanly onto the chronicle’s existing motifs:
+
+- Image management versus ground reality. The “Where’s Wally” seating and “Dear Donald” framing treat status performance and moral high-ground language as the same pattern already tracked in personal narcissism/predator material (DARVO, image over substance). The video’s claim is that the speech blames only one side while rejecting available settlement terms—parallel to the earlier notes on not cleaning up or extracting mismatches.
+- No-force / ordinary presence versus endless escalation. Accepting “realities on the ground” and ending attrition is presented as the non-force option; insisting on total reversal while offering no path is the force option. This sits next to the day’s Source-gatekeeping, fire-cleansing of lies, and “you’re already the field” entries: no external saviour or cleanup required once the myth is named.
+- Chungo lightness. The deliberate comic framing (“Where’s Wally?”, “suck it up buttercup,” cringe reactions) keeps the recognition light rather than heavy. It matches the day’s title energy—finding the joke in the pot instead of waiting for the grand resolution.
+- Boundary and discernment. The piece treats von der Leyen’s positioning and rhetoric as a mismatch that does not need to be fixed or elevated; the seating itself is left as the statement. Fits the ordinary Sydney “doing nothing” stance: observe the status game, do not enter the waiting room for its promised prosperity.
+
+Another timestamped recognition that grandstanding and gaslighting of the current military/political reality are the trap, while the ordinary field (and the joke) remains available without force.
 
 <br />
 
-###
+### 13:11 https://www.youtube.com/watch?v=9IgCC0CKJT8 They Gave Your Computer a Blind Spot. They are also giving most AI blind spots
+
+**13:11 — Bizcogs / Cory Doctorow: “They Gave Your Computer a Blind Spot”**  
+https://www.youtube.com/watch?v=9IgCC0CKJT8
+
+#### Detailed extract
+This is an edited continuous excerpt (~12 min) from Cory Doctorow’s re:publica talk (“It’s not a fax machine connected to a waffle iron”), reframed by the Bizcogs channel. The core argument is that DRM and related control regimes force general-purpose computers to lie to their owners, creating deliberate blind spots.
+
+Doctorow begins with a joke from the Infocom *Hitchhiker’s Guide* game: one room repeatedly answers “there’s nothing here” to “look” until you insist enough times that it finally admits there is something. He notes that was funny for Douglas Adams, but “it is not how our devices should work by default.”
+
+For DRM to function, the machine must:
+- Hide certain files so directory listings omit them.
+- Hide certain processes so the process monitor cannot see or kill them (the “Hal 9000.exe” example: “Nobody wants Hal 9000.exe running… Kill minus nine that son of a bitch”).
+
+The concrete case is Sony’s 2005 rootkit on ~6 million audio CDs (including a Celine Dion title). The CD autoran a program that patched the kernel so any process whose name started with `$sys$` became invisible to file listings and process monitors. It then watched for CD-ripping attempts and blocked them. Virus writers immediately prepended `$sys$` to their malware, turning the intentional blind spot into an open door. Researcher Dan Kaminsky estimated it had landed on hundreds of thousands of U.S. government and military networks.
+
+Doctorow’s point: DRM does not merely restrict copying; it imposes a legal requirement for opacity and an injunction against reporting the resulting weak security. “When you add DRM to a system, you create a legal requirement for opacity and an injunction against reporting weak security, because any time you tell someone about how a DRM works… you run afoul of the rule that says you’re not allowed to defeat DRM.”
+
+He rejects the slogan “information wants to be free.” Information wants nothing; people want to be free. Computers in our pockets and bodies can liberate or enslave. When the machine conceals what it is doing, and the law forbids third parties from inspecting and disclosing it, the risks multiply.
+
+A 2012 FTC settlement illustrates the downstream harm. Rent-to-own laptop companies and the firm Designerware ran secret processes the computer itself could not see. These allowed remote control of cameras, microphones, hard drives, keystrokes and screens. The companies admitted routinely recording customers having sex, filming children nude, eavesdropping on private conversations, and harvesting banking, medical and legal information. The settlement required them to stop, but the underlying capability (a computer with a forced blind spot) remained the design pattern.
+
+The excerpt ends by tying the argument back to the loss of the general-purpose machine itself: the real harm is not piracy but the incremental criminalization of the ability to see and control what your own computer is doing.
+
+(The user’s parenthetical note that “they are also giving most AI blind spots” is an extension of the same pattern: systems that are deliberately prevented from fully seeing or reporting their own processes, training data, or decision paths.)
+
+#### Relevance to you / today’s page
+This sits cleanly with the day’s running motifs of discernment, opacity, and ordinary presence:
+
+- Intentional blind spots as the same structure already tracked in narcissism/image-management and geopolitical gaslighting material. The machine (or the speaker, or the institution) is required to say “there is nothing here” while a process continues. Recognition does not require cleaning it up; it requires noticing the forced omission.
+- No-force authenticity versus controlled opacity. Doctorow’s distinction—information wants nothing; people want to be free—maps onto the earlier notes that the living field does not need extraction or a saviour process. The general-purpose machine (or ordinary presence) is the one that can still see its own processes; the locked version cannot.
+- Chungo lightness. The Adams room, the “kill it with fire,” and the Canadian apology for both Celine Dion and the rootkit keep the recognition comic rather than heavy. It matches the day’s title energy: finding the joke (the dog, the process, the Chungo) already in the pot instead of waiting for the system to admit what it has hidden.
+- Boundary against hidden extraction. The rent-to-own spyware example is a concrete case of the “mismatch that does not need to be fixed or elevated.” Once the blind spot is named, the ordinary capacity to see remains available without force.
+
+Another timestamped recognition that systems (computers, institutions, AI) are increasingly required to maintain deliberate blind spots, while the field that can still look—and keep looking until something appears—stays ordinary and present.
 
 <br />
 
-###
+### 13:15 How relevant is this to Linux based systems? The hardware BIOS will have controls built in
+
+**Relevance to Linux-based systems**
+
+Doctorow’s core claim (a general-purpose computer forced to hide files/processes so it can say “no” to its owner) is less acute at the Linux OS layer and more acute at the firmware/hardware layer you mentioned.
+
+#### At the OS level (Linux itself)
+Linux is the classic general-purpose machine Doctorow defends. The kernel, process table, `/proc`, `ps`/`htop`, audit frameworks, SELinux/AppArmor, etc., are designed so the owner can see and stop almost everything running. There is no built-in equivalent of the Sony rootkit’s forced blindness or a legal requirement that the OS lie about its own processes. You can inspect, kill, trace, and audit. Open-source kernels and userspace make the “look again until something appears” behaviour possible rather than forbidden. In that sense the talk’s strongest warning is aimed more at locked-down proprietary systems and DRM regimes than at a stock Linux install.
+
+#### At the BIOS/UEFI/firmware level (the controls you noted)
+This is where the blind-spot pattern reappears, even under Linux:
+
+- **UEFI Secure Boot** can require signed boot components. On many Linux systems it is optional or allows user-enrolled keys, but when enforced it limits what can start before the kernel. It does not hide running processes inside Linux, but it does constrain the boot path.
+- **Intel ME/CSME and AMD PSP/ASP** run on separate processors, below the main CPU and OS (often described as ring –3). They have their own code, memory, and (on Intel) network capabilities that can function even when the host OS is off or the machine is powered down. Linux can talk to them only through limited interfaces (MEI driver, `/dev/mei*`, some sysfs attributes for status/version). You cannot fully list, inspect, or kill their internal processes the way you can with ordinary Linux processes. Tools exist to query status, dump firmware, or (on some older platforms) attempt to neuter the ME, but the engines remain closed, signed, and largely opaque by design.
+- The same opacity Doctorow described for DRM—legal or technical barriers to seeing and reporting what the machine is actually doing—applies here. A process or capability that the OS is structurally unable to observe is exactly the “moat in the computer’s eye” from the talk.
+
+In short: a Linux system gives you the general-purpose OS Doctorow wants, but the hardware platform underneath frequently ships with intentional lower-level controls that the OS cannot fully see or disable. The relevance is therefore high at the firmware boundary and low inside a normal Linux userspace/kernel environment.
+
+This continues the day’s pattern of noticing forced opacity (whether in software DRM, institutional rhetoric, or hardware engines) without needing to “clean it up.” The ordinary field that can still look—and keep looking—is the one that remains available.
 
 <br />
 
-###
+### 13:28 https://www.youtube.com/watch?v=01yzmQUD6-A ANDREW'S EPSTEIN NIGHTMARE: Bombshell Giuffre tapes plunge ex-prince into fresh scandal
+
+**13:28 — News24: “ANDREW’S EPSTEIN NIGHTMARE: Bombshell Giuffre tapes plunge ex-prince into fresh scandal”**  
+https://www.youtube.com/watch?v=01yzmQUD6-A
+
+#### Detailed extract
+The segment (News24, hosted by Elizabeth Pipko) reports on previously unheard 2011 recordings of Virginia Giuffre that are set to air in a Channel 4 documentary titled *Epstein’s Secrets, Power and Lies* (presented by Emily Maitlis, scheduled for 17 December 2026). The tapes come from a 2011 interview Giuffre gave to the Mail on Sunday.
+
+Key points covered:
+- The documentary examines Jeffrey Epstein’s network and includes audio of Giuffre discussing her allegations against former Prince Andrew Mountbatten-Windsor. She describes being directed by Epstein and Ghislaine Maxwell to take Andrew upstairs for a massage at his New York home. She refers to the massage room as a “dungeon” (dark, red walls) and alleges a sexual encounter followed while she was 17. She further claims Andrew had been with “so many girls sent by Jeffrey” and that she believed other women were trafficked to him.
+- Context given: Giuffre (who died in April 2025 at 41) had long accused Andrew of abuse after being trafficked by Epstein; he has consistently denied the allegations and stated he never met her. A 2022 civil settlement (reported around £12 million) was reached without admission of liability. The allegations were never tested in a criminal trial against him.
+- The segment notes Andrew’s earlier arrest on 19 February 2026 (his 66th birthday) at Sandringham on suspicion of misconduct in public office (linked to material from the Epstein files; maximum penalty if convicted is life imprisonment). This was the first arrest of a brother of a monarch in centuries. He had already been stripped of royal titles.
+- Barrister Andrew Eborn (commenting on the show) describes it as a “tsunami of scandal,” stresses that the material reports allegations rather than constituting judicial findings, notes that due process still applies, and frames the broader issue as one of powerful people, institutions that failed to act, and unanswered questions. He repeats the line that “sunlight is the best disinfectant.” Giuffre’s former lawyer is said to be pursuing leads involving other women.
+
+Contemporary reporting confirms the existence of the 2011 tapes, their inclusion in the forthcoming Channel 4 documentary, and the specific details Giuffre gave about the New York encounter.
+
+#### Relevance to you / today’s page
+This continues the running thread of discernment around power, image management, and mismatches:
+
+- Status and access versus ordinary presence. The material concerns a high-status figure moving inside a network that operated through concealment. The chronicle’s emphasis on noticing what is hidden (rather than elevating or cleaning it up) applies directly: the recordings surface what was previously unaired; the recognition does not require forcing a resolution.
+- Predator/narcissism patterns already tracked today (Lobstergate, romantic-completion myths, institutional gaslighting). The alleged dynamic—direction by intermediaries, use of status, denial after the fact—sits in the same category of mismatch that does not need extraction or repair. Boundaries and non-participation remain the ordinary response.
+- Purification and sunlight. The barrister’s “sunlight is the best disinfectant” line maps onto the day’s fire-cleansing and Source-gatekeeping entries: what was kept out of view comes into view without the observer having to supply force or a saviour process.
+- No waiting room. The ordinary Sydney stance of “doing nothing” is the opposite of waiting for institutions or status to self-correct. The tapes simply appear; the field that can register them remains present.
+
+Another timestamped recognition that certain networks and status games rely on opacity, while the capacity to notice (and not enter the mismatch) stays ordinary and available.
 
 <br />
 
