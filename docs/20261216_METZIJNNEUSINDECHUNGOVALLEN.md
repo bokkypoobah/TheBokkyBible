@@ -19,7 +19,7 @@ Wed 16 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_9994abb5-72e5-4352-a4c6-0e360d073010  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_e60f6d51-0569-4c81-866c-4f45bbbd32cf  
 
 X post https://x.com/BokkyPooBah/status/2132951675271057862  
 
@@ -62,6 +62,7 @@ X post https://x.com/BokkyPooBah/status/2132951675271057862
 1. [22:04 https://www.youtube.com/watch?v=ASnYatWJo60 Elizabeth April - The 3 Types of Starseeds Revealed. Which One Are You?](#2204-httpswwwyoutubecomwatchvasnyatwjo60-elizabeth-april---the-3-types-of-starseeds-revealed-which-one-are-you)
 1. [02:53 https://www.youtube.com/watch?v=MDRz9p4Y4v0 John Perkins: Confessions of an Economic Hit Man with 55,523 views 5 hours ago and 2.2K likes](#0253-httpswwwyoutubecomwatchvmdrz9p4y4v0-john-perkins-confessions-of-an-economic-hit-man-with-55523-views-5-hours-ago-and-22k-likes)
 1. [02:58 https://www.youtube.com/watch?v=frcgT7EB2g0 Elizabeth April - 10 Starseed Missions – Which One Is Yours?](#0258-httpswwwyoutubecomwatchvfrcgt7eb2g0-elizabeth-april---10-starseed-missions--which-one-is-yours)
+1. [03:43 I have several speaker setups. Simplest is a Wonderboom 4 hanging on my bike handlebar. Next is the JBL PartyBox OTG2 with the wireless microphones that is too heavy and wide to be transported by bike. Next is the JBL BandBox Trio with the JBL PartyBox Wireless Microphone x 2 that is heavy but can fit into a front bicycle rack. The first does music only, while the second and third allows for karaoke playing regular songs over Bluetooth with AI vocal removal. I just came across a lighter setup: JBL Xtreme 5 Portable Bluetooth Speaker for AUD 399 currently and the JBL EasySing AI Mini Karaoke Microphones for AUD 269. At 2.9 kgs it is more portable when walking compared to the 6.5+ kgs for the PartyBox OTG2 and BandBox Trio](#0343-i-have-several-speaker-setups-simplest-is-a-wonderboom-4-hanging-on-my-bike-handlebar-next-is-the-jbl-partybox-otg2-with-the-wireless-microphones-that-is-too-heavy-and-wide-to-be-transported-by-bike-next-is-the-jbl-bandbox-trio-with-the-jbl-partybox-wireless-microphone-x-2-that-is-heavy-but-can-fit-into-a-front-bicycle-rack-the-first-does-music-only-while-the-second-and-third-allows-for-karaoke-playing-regular-songs-over-bluetooth-with-ai-vocal-removal-i-just-came-across-a-lighter-setup-jbl-xtreme-5-portable-bluetooth-speaker-for-aud-399-currently-and-the-jbl-easysing-ai-mini-karaoke-microphones-for-aud-269-at-29-kgs-it-is-more-portable-when-walking-compared-to-the-65-kgs-for-the-partybox-otg2-and-bandbox-trio)
 
 ---
 
@@ -900,7 +901,19 @@ This continues the ordinary-site thread of remembrance without solidification of
 
 <br />
 
-###
+### 03:43 I have several speaker setups. Simplest is a Wonderboom 4 hanging on my bike handlebar. Next is the JBL PartyBox OTG2 with the wireless microphones that is too heavy and wide to be transported by bike. Next is the JBL BandBox Trio with the JBL PartyBox Wireless Microphone x 2 that is heavy but can fit into a front bicycle rack. The first does music only, while the second and third allows for karaoke playing regular songs over Bluetooth with AI vocal removal. I just came across a lighter setup: JBL Xtreme 5 Portable Bluetooth Speaker for AUD 399 currently and the JBL EasySing AI Mini Karaoke Microphones for AUD 269. At 2.9 kgs it is more portable when walking compared to the 6.5+ kgs for the PartyBox OTG2 and BandBox Trio
+
+**03:43 — Received.**
+
+Current setups noted:
+
+- Wonderboom 4 on the bike handlebar (music only, lightest and simplest).
+- JBL PartyBox OTG2 + wireless mics (karaoke with AI vocal removal; too heavy/wide for bike transport).
+- JBL BandBox Trio + PartyBox Wireless Mic ×2 (karaoke with AI vocal removal; heavy but fits the front bicycle rack).
+
+New lighter option spotted: JBL Xtreme 5 (AUD 399) + JBL EasySing AI Mini Karaoke Microphones (AUD 269). At 2.9 kg it is more practical for walking than the 6.5+ kg PartyBox OTG2 or BandBox Trio, while still supporting Bluetooth playback with AI vocal removal for karaoke.
+
+Ordinary circuit of portable sound continues. The lighter combination reduces the charge-and-return friction already noted with the heavier kits. No further solidification required.
 
 <br />
 
