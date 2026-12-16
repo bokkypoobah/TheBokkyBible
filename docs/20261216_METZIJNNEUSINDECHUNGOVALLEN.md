@@ -924,6 +924,10 @@ Ordinary circuit of portable sound continues. The lighter combination reduces th
 
 ### 04:08 https://www.youtube.com/watch?v=T0CyUlxCZeQ How the Roman Empire Rewrote Jesus
 
+<kbd><img src="images/Picture06679.png" width="400" /></kbd>  
+
+> How the Roman Empire Rewrote Jesus - https://www.youtube.com/watch?v=T0CyUlxCZeQ  
+
 **04:08 — Received.**
 
 Video: “How the Roman Empire Rewrote Jesus” (Lauren Geertsen). Transcript available.
@@ -941,6 +945,10 @@ This continues the ordinary-site recognition of power structures that rewrite so
 <br />
 
 ### 04:27 https://www.youtube.com/watch?v=zl3qJaxH_2Y BOMBSHELL REVELATIONS: Andrew requested court questions ahead of appearance. Andrew Mountbatten-Windsor is a total narcissist, unable to take any accountability. Denying all of Giuffre's claims while there is the photo with him, Giuffre and Maxwell and more information out in the wild. And his narcissistic injury stare in the photo of his arrest. And he will keep on denying this for his lifetime. And the royal family is involved in the coverup
+
+<kbd><img src="images/Picture06680.png" width="400" /></kbd>  
+
+> BOMBSHELL REVELATIONS: Andrew requested court questions ahead of appearance - https://www.youtube.com/watch?v=zl3qJaxH_2Y  
 
 **04:27 — Received.**
 
