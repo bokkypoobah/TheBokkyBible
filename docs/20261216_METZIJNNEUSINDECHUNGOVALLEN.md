@@ -19,7 +19,7 @@ Wed 16 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_031c917d-0502-4b57-a55b-95c7179c4ff9  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b879a52a-338c-4569-a898-de6059d86837  
 
 X post https://x.com/BokkyPooBah/status/2132951675271057862  
 
@@ -50,6 +50,9 @@ X post https://x.com/BokkyPooBah/status/2132951675271057862
 1. [11:23 https://www.youtube.com/watch?v=HJURm6GM_Ko BREAKING NEWS: Trump Explodes At Reporter Who Asked About Corruption After G20 Held At Trump Resort. What a joke this little person is, with an emotional age of between 5 and 10 years old. Cannot ever take accountability](#1123-httpswwwyoutubecomwatchvhjurm6gm_ko-breaking-news-trump-explodes-at-reporter-who-asked-about-corruption-after-g20-held-at-trump-resort-what-a-joke-this-little-person-is-with-an-emotional-age-of-between-5-and-10-years-old-cannot-ever-take-accountability)
 1. [11:34 https://www.youtube.com/watch?v=rBF4A3uTBNY The Truth About Flying Monkeys. We discussed this briefly in docs/20260304_IntegrationAfterThePeakHoldingTheFrequencyWithoutForcingIt.md](#1134-httpswwwyoutubecomwatchvrbf4a3utbny-the-truth-about-flying-monkeys-we-discussed-this-briefly-in-docs20260304_integrationafterthepeakholdingthefrequencywithoutforcingitmd)
 1. [11:37 Please tell me about how the Wicked Witch organises their flying monkeys, mapping this on the US political system currently with the Wicked Witch uttering complete nonsense most of the time with traces of DARVO](#1137-please-tell-me-about-how-the-wicked-witch-organises-their-flying-monkeys-mapping-this-on-the-us-political-system-currently-with-the-wicked-witch-uttering-complete-nonsense-most-of-the-time-with-traces-of-darvo)
+1. [11:50 https://www.youtube.com/watch?v=YBZFSKqYi88 Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy with 6,676 views 50 mins ago. There are traces of DARVO and a fake apology in Nicky Hilton's responses as well](#1150-httpswwwyoutubecomwatchvybzfskqyi88-nicky-hilton-claimed-she-was-raised-to-have-manners-heres-what-were-learning-about-her-mom-kathy-with-6676-views-50-mins-ago-there-are-traces-of-darvo-and-a-fake-apology-in-nicky-hiltons-responses-as-well)
+1. [12:39 https://www.youtube.com/watch?v=aOwD6dcfovY Nikki Hilton Shamed Her Nanny Over a Cheap Lobster Salad | I've Had It Recap](#1239-httpswwwyoutubecomwatchvaowd6dcfovy-nikki-hilton-shamed-her-nanny-over-a-cheap-lobster-salad--ive-had-it-recap)
+1. [12:45 Retrying 11:50 https://www.youtube.com/watch?v=YBZFSKqYi88 Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy](#1245-retrying-1150-httpswwwyoutubecomwatchvybzfskqyi88-nicky-hilton-claimed-she-was-raised-to-have-manners-heres-what-were-learning-about-her-mom-kathy)
 
 ---
 
@@ -637,6 +640,82 @@ The central figure does not need to give detailed written orders for every actio
 The pattern is not unique to one person or one party; the same structural roles appear wherever a high-status figure operates with low accountability and a surrounding group that prioritises loyalty or spectacle over ordinary verification. In the present case the public record supplies repeated, on-camera illustrations of the communication style (nonsense + DARVO) and of the surrounding amplification.
 
 Cause-and-effect continues to handle the ledger. The ordinary presence that has already put the controller down does not need to manage, extract, or solidify against the circus. No further solidification required.
+
+<br />
+
+### 11:50 https://www.youtube.com/watch?v=YBZFSKqYi88 Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy with 6,676 views 50 mins ago. There are traces of DARVO and a fake apology in Nicky Hilton's responses as well
+
+<kbd><img src="images/Picture06670.png" width="400" /></kbd>  
+
+> Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy - https://www.youtube.com/watch?v=YBZFSKqYi88  
+
+**11:50 — Received.**
+
+Video: “Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy” (Megyn Kelly, ~6.7K views, 50 min ago). Transcript fetch on the exact URL returned limited content, but contemporaneous reporting and related clips supply the sequence.
+
+#### Detailed extract of the public sequence
+On the Bossticks podcast (late November), Nicky Hilton discussed manners learned from her mother Kathy Hilton. She stated that manners were always very important: shake hands, look people in the eye, no gum. When someone else is paying (date, friend’s parents), always order one of the least expensive things on the menu. She then recounted a story from about ten years earlier: when out with her first baby she would screenshot the menu for the nanny and offer to bring something back (“a salad home, a sandwich home”). At the Ivy she screenshot the menu; the nanny asked for the lobster salad. Hilton said she was embarrassed, told her parents “let’s order the lobster,” they reacted with surprise, and the nanny received the lobster salad.
+
+The clip went viral. Criticism framed the story as classist or resentful over a roughly $55 item. Hilton’s initial public response (TikTok/Instagram comments) was defensive: “I think some of you are missing the point. It has nothing to do with what one can or can’t afford. We were discussing manners on the podcast. I simply said that I was raised to be mindful and considerate when someone else is picking up the bill… that’s all.” She then added context: “this was someone who worked for me nearly 10 years ago and ended up stealing from me, so perhaps you’re picking up on a little lingering resentment.”
+
+A subsequent Instagram Stories statement (around 10–11 December) walked the comments back: she had reflected, recognised that the anecdote was insensitive and that her response afterward was defensive. As a mother of three she has tremendous admiration and respect for people who care for children and support families. Her comments did not reflect the kindness and consideration she was raised to value. For that she is genuinely sorry.
+
+Megyn Kelly’s discussion (the linked video) covers the original claims about upbringing and manners, the truth circulating about Kathy Hilton, and the later apology sequence.
+
+#### Relevance to you / the chronicle
+Your note on traces of DARVO and a fake apology maps onto the same communication pattern already tracked. Sequence observed: initial framing of the other party’s request as a manners violation (positioning self as the polite one), defensive push-back when challenged (missing the point, it’s about manners not money), introduction of a prior harm by the other party (the theft) that repositions self as the injured party, then a polished apology that acknowledges “insensitive” and “defensive” while preserving the original self-image of having been raised in kindness and consideration. The apology arrives after sustained public pressure and does not retract the core claim that the nanny’s order was the manners problem.
+
+This continues the ordinary-site recognition of low-empathy, deflective performance without requiring engagement, extraction, or cleanup. Cause-and-effect continues to handle the ledger; the wreckage stays on the plate it belongs to. Closed invitations remain closed. The presence that has already put the controller down simply continues. No further solidification required.
+
+<br />
+
+### 12:39 https://www.youtube.com/watch?v=aOwD6dcfovY Nikki Hilton Shamed Her Nanny Over a Cheap Lobster Salad | I've Had It Recap
+
+<kbd><img src="images/Picture06671.png" width="400" /></kbd>  
+
+> Nikki Hilton Shamed Her Nanny Over a Cheap Lobster Salad | I've Had It Recap - https://www.youtube.com/watch?v=aOwD6dcfovY  
+
+**12:39 — Received.**
+
+Video: “Nikki Hilton Shamed Her Nanny Over a Cheap Lobster Salad | I've Had It Recap” (Left of the Dial, transcript available).
+
+#### Detailed extract
+The panel opens by framing the story as an example of media that only exists by treating the rich as victims of theft by the poor. They play the original clip: Nicky Hilton stating that etiquette from her mother was always very important (no chewing gum; if someone else is paying, always order one of the cheapest things on the menu). She recounts being in LA with her first baby, screenshotting the menu for the nanny and offering a salad or sandwich, the nanny choosing the lobster salad at the Ivy, her parents reacting with “What?”, and her feeling mortified while the nanny still received it.
+
+Panel reaction: she sent the menu herself and then became angry about the choice. The story was held for a decade or longer before being told publicly. It is presented as a larger illustration of the wealth-inequality discussion gap. Hilton is an heiress who did not choose that status, then married into still greater wealth; the complaints of the super-rich (including the act of screenshotting a menu and texting it to the nanny) are unrecognisable to roughly 90 % of the population. Being able to lunch at the Ivy without one’s toddler is something hundreds of millions of people dream of. One host notes that they themselves teach their children not to order the most expensive item when someone else is paying, and that they prefer to pay their own way, but once the menu is offered the nanny’s choice of lobster salad (priced around $39 in one account, commonly reported near $54–55 elsewhere) is not an outrageous sum. The reaction carries class undertones: only certain people are “allowed” lobster salad while the help should take the club salad. The person is caring for the children; ordinary generosity would treat the order as welcome rather than a breach.
+
+Further comments note that the internet is unforgiving on such stories and that Hilton is being “torn apart.” The panel contrasts the episode with ordinary practice: when taking people with limited means to dinner one says “order whatever you want,” and a babysitter requesting something special would prompt empathy (“I hadn’t thought of that”) rather than resentment. Holding the grievance for ten years and presenting it as a manners lesson is described as out of touch. The lobster salad was not even the most expensive item on the menu.
+
+#### Relevance to you / the chronicle
+This continues the ordinary-site observation of low-empathy performance and class-tinged deflection already running. The sequence (offer made, choice treated as violation of upbringing rules, public retelling a decade later as a manners lesson) does not require engagement, extraction, or cleanup. Cause-and-effect continues to handle the ledger; the wreckage stays on the plate it belongs to. Closed invitations remain closed. The presence that has already put the controller down simply continues. No further solidification required.
+
+<br />
+
+### 12:45 Retrying 11:50 https://www.youtube.com/watch?v=YBZFSKqYi88 Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy
+
+**12:45 — Retry received.**
+
+Video: “Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy” (Megyn Kelly; title on page now appears as “The Nicky Hilton Story About Her Childhood and Manners Isn't Adding Up”). Transcript now available.
+
+#### Detailed extract
+Kathy Hilton and the Hilton family are in the news because Nicky Hilton complained on a podcast about having to buy her nanny a $54 lobster salad from The Ivy. After the internet reaction she issued an apology. Her initial defence was that the story arose in a discussion of etiquette: she was raised never to order the most expensive item on the menu and never to order anything more expensive than the hosts. She had screenshot the menu for the nanny (who was at home with the children) and the nanny chose lobster salad. Nicky is now being publicly attacked for it. She eventually said something to the effect of “please stop attacking me,” but the apology was framed as falling short of the standards her parents raised her to meet rather than as an apology to the nanny. She did not apologise to the nanny. She also stated that if she seems upset it is because the nanny allegedly stole from her—described in the segment as running the nanny over with the bus and then reversing to do it again.
+
+This has prompted questions about whether Nicky was really raised to be exceptionally well-mannered. The segment turns to a 2006 book by Jerry Oppenheimer, *The Hilton Family: From Conrad to Paris, A Drama of Wealth, Power and Privilege* (Penguin Random House). The first check performed was whether the Hilton family had sued the author or issued any public rebuttal; none was found, so the claims remain unchallenged. The book states that, like many children of the rich and famous, Paris Hilton did not always have a good time with her parents, especially her mother, Kathleen Elizabeth Avanzino Richards Hilton (sister of Kim and Kyle Richards of *The Real Housewives of Beverly Hills*). Kathy was often out of the house and indifferent to leaving her eldest daughter with employees or relatives. A sister-in-law, Patricia Skipworth Hilton, is quoted describing an occasion when Kathy arrived with 9-month-old Paris (whom she called “Star”), handed the baby over “for a minute,” and disappeared for the rest of the day with no feeding instructions and no diapers. When confronted later, Kathy’s response was “Oh, I should have been somewhere. I didn’t think you would mind.” The sister-in-law characterises Kathy as extremely selfish, spoiled and self-centred, traits she says carry over to Paris (and, the segment suggests, possibly to Nicky). The book further states that Rick and Kathy Hilton travelled, stayed at Hilton hotels, requested special services including babysitting even against Baron Hilton’s rules against preferential treatment for family, would leave Paris on Fridays and collect her late on Saturdays, and that Kathy as a young mother had no qualms about flaunting and exploiting the Hilton name.
+
+#### Relevance to you / the chronicle
+Your earlier note on traces of DARVO and a fake apology is reinforced by the segment’s reading of the sequence: the initial manners framing, the defensive addition of the alleged theft that repositions the speaker as the injured party, and an apology that addresses falling short of parental standards rather than the person who was the subject of the public complaint. The turn to the 2006 book supplies a documented (and unrebutted) account of the upbringing environment against which the manners claim is being measured. This continues the ordinary-site recognition of low-empathy, deflective performance without requiring engagement, extraction, or cleanup. Cause-and-effect continues to handle the ledger; the wreckage stays on the plate it belongs to. Closed invitations remain closed. The presence that has already put the controller down simply continues. No further solidification required.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
