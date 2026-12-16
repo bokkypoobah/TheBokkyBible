@@ -693,6 +693,10 @@ This continues the ordinary-site observation of low-empathy performance and clas
 
 ### 12:45 Retrying 11:50 https://www.youtube.com/watch?v=YBZFSKqYi88 Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy
 
+<kbd><img src="images/Picture06670.png" width="400" /></kbd>  
+
+> Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy - https://www.youtube.com/watch?v=YBZFSKqYi88  
+
 **12:45 — Retry received.**
 
 Video: “Nicky Hilton Claimed She Was Raised to Have Manners. Here's What We're Learning About Her Mom Kathy” (Megyn Kelly; title on page now appears as “The Nicky Hilton Story About Her Childhood and Manners Isn't Adding Up”). Transcript now available.
