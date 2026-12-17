@@ -177,7 +177,6 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Somebody That I Used To Know (feat. Kimbra) | Gotye | [video](https://www.youtube.com/watch?v=8UVNT4wvIGY) [+lyrics](https://www.youtube.com/watch?v=hhyi3rrVB6E) | [karaoke](https://www.youtube.com/watch?v=toHUpXZRgTQ) | [lyrics](https://genius.com/Gotye-somebody-that-i-used-to-know-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/gotye/somebody-that-i-used-to-know-chords-1094597) |
 | Wild Thoughts (Official Video) ft. Rihanna, Bryson Tiller | DJ Khaled | [video](https://www.youtube.com/watch?v=fyaI4-5849w) [+lyrics](https://www.youtube.com/watch?v=jNBcycYBGfw) | [karaoke](https://www.youtube.com/watch?v=jIK2dlKNo_s) | [lyrics](https://genius.com/Dj-khaled-wild-thoughts-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/dj-khaled/wild-thoughts-chords-2053119) |
 
-
 <br />
 
 ---
