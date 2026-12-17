@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Thu 17 Dec 2026
-> Prev: [Wed 16 Dec 2026](20261216_METZIJNNEUSINDECHUNGOVALLEN.md) Next: []()
+> Prev: [Wed 16 Dec 2026](20261216_METZIJNNEUSINDECHUNGOVALLEN.md) Next: [Fri 18 Dec 2026](20261218_EGKEMALVEGAFCHUNGO.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
