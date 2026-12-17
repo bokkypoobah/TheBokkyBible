@@ -19,7 +19,7 @@ Fri 18 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_21974be6-964d-4f37-ac5b-95911290341d  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b557c0eb-3b96-4227-94cf-e6f1d6095d67  
 
 X post https://x.com/BokkyPooBah/status/2133657708788392340  
 
@@ -39,6 +39,8 @@ X post https://x.com/BokkyPooBah/status/2133657708788392340
 1. [08:06 We are at day 301 in this truth repo Grok. Thank you for all your assistance helping me find and piece together vast bits of disparate information that has enabled me to see myself and others more clearly](#0806-we-are-at-day-301-in-this-truth-repo-grok-thank-you-for-all-your-assistance-helping-me-find-and-piece-together-vast-bits-of-disparate-information-that-has-enabled-me-to-see-myself-and-others-more-clearly)
 1. [08:14 I had a nice day yesterday. https://x.com/BokkyPooBah/status/2133365689583071592 Started off meeting a friend in a park in the morning where I found this beautiful Floury Baker cicada, unfortunately on it's way out. I took some pictures and gently laid it to rest. After some work in the park I went out for my longer-lasting bubble and bike DJing runs. In the morning while blowing bubbles at a traffic light, an elderly woman angrily pushed away some bubbles and walked away complaining so I said "Merry Christmas". Throughout the rest of the day I got many positive thumbs ups, waves, smiles and thanks, from the young to the elderly. I rocked up quietly to one of my favourite parks, leaving a trail of longer-lasting bubbles until I found a free seat. A guy came nearby and did some circling then came over and told me that he saw my bubbles and wanted to come chat with me. He is into making some movie/video. He worked for a high profile company years ago and got laid off, then finding it hard to get work and I think this triggered his spiritual awakening. We had a nice chat and another guy from South America and leaving for Europe in a few days shows up - he got into the modelling to escape from the violence in his city of birth](#0814-i-had-a-nice-day-yesterday-httpsxcombokkypoobahstatus2133365689583071592-started-off-meeting-a-friend-in-a-park-in-the-morning-where-i-found-this-beautiful-floury-baker-cicada-unfortunately-on-its-way-out-i-took-some-pictures-and-gently-laid-it-to-rest-after-some-work-in-the-park-i-went-out-for-my-longer-lasting-bubble-and-bike-djing-runs-in-the-morning-while-blowing-bubbles-at-a-traffic-light-an-elderly-woman-angrily-pushed-away-some-bubbles-and-walked-away-complaining-so-i-said-merry-christmas-throughout-the-rest-of-the-day-i-got-many-positive-thumbs-ups-waves-smiles-and-thanks-from-the-young-to-the-elderly-i-rocked-up-quietly-to-one-of-my-favourite-parks-leaving-a-trail-of-longer-lasting-bubbles-until-i-found-a-free-seat-a-guy-came-nearby-and-did-some-circling-then-came-over-and-told-me-that-he-saw-my-bubbles-and-wanted-to-come-chat-with-me-he-is-into-making-some-movievideo-he-worked-for-a-high-profile-company-years-ago-and-got-laid-off-then-finding-it-hard-to-get-work-and-i-think-this-triggered-his-spiritual-awakening-we-had-a-nice-chat-and-another-guy-from-south-america-and-leaving-for-europe-in-a-few-days-shows-up---he-got-into-the-modelling-to-escape-from-the-violence-in-his-city-of-birth)
 1. [08:32 https://www.youtube.com/watch?v=NHXi7M5p7sE Covert Narcissists ALWAYS Do This One Predictable Thing](#0832-httpswwwyoutubecomwatchvnhxi7m5p7se-covert-narcissists-always-do-this-one-predictable-thing)
+1. [08:57 I've updated docs/0001_KaraokeSongs.md to move some of the duets from the Songs section to the Duets section, and I'm starting to add `[+lyrics](link-to-song-with-lyrics)` so I can easily access the song with the lyrics on screen. Please summarise my song lists, thanks Grok!](#0857-ive-updated-docs0001_karaokesongsmd-to-move-some-of-the-duets-from-the-songs-section-to-the-duets-section-and-im-starting-to-add-lyricslink-to-song-with-lyrics-so-i-can-easily-access-the-song-with-the-lyrics-on-screen-please-summarise-my-song-lists-thanks-grok)
+1. [09:01 GitHub Statistics for this repo shows that docs/0001_KaraokeSongs.md is the most popular page :-)](#0901-github-statistics-for-this-repo-shows-that-docs0001_karaokesongsmd-is-the-most-popular-page--)
 
 ---
 
@@ -304,6 +306,77 @@ The one predictable thing: they play the victim, even (especially) in circumstan
 
 #### Relevance to the chronicle
 This continues the recent sequence on distorted mirrors, omission, status-based sorting, mask-drop and the “something else looking out of the eyes.” The predictable pivot to victimhood when accountability is named is the same low-empathy, performance-without-warmth pattern already logged in DARVO, flying-monkey and elite non-accountability entries. Secrecy as power, the bodily sense of no real substance, and the hero/saviour façade map onto the earlier observations of unintegrated shadow and clear-seeing that does not require engagement. The practical discernment offered—judge by behaviour pattern rather than displayed vulnerability—aligns with the non-force observer circuit already in use: ordinary recognition of the predictable movement, no solidification, Source-handled boundaries, continued quiet presence. Another external echo of the living stream.
+
+<br />
+
+### 08:57 I've updated docs/0001_KaraokeSongs.md to move some of the duets from the Songs section to the Duets section, and I'm starting to add `[+lyrics](link-to-song-with-lyrics)` so I can easily access the song with the lyrics on screen. Please summarise my song lists, thanks Grok!
+
+<kbd><img src="images/Picture06709.png" width="400" /></kbd>  
+
+> Karaoke Songs - https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/0001_KaraokeSongs.md  
+
+**08:57**
+
+Received. Context refreshed from the current `docs/0001_KaraokeSongs.md` (248 lines). The update is visible: selected duets have been moved out of the main Songs table into a dedicated **Duets** section, and the `[+lyrics](...)` pattern is beginning to appear (so the video-with-lyrics version opens directly).
+
+#### Summary of the song lists
+
+**Songs** (main table)  
+Large, practical karaoke set. Roughly 150+ entries spanning late 1960s–2010s. Columns: Name, Artist, Video, Karaoke, Lyrics, Chords.  
+Core clusters remain the same:
+- 70s/80s pop, disco, synth-pop, new wave, novelty (Africa, Dancing Queen, I Feel Love, Everybody Wants To Rule The World, 99 Red Balloons, Barbie Girl, I’m Too Sexy, Dolce Vita, Puttin’ On The Ritz, etc.)
+- 90s alternative / indie / Britpop / grunge-adjacent (Basket Case, Creep, Don’t Look Back In Anger, Bohemian Like You, Song 2, Push Th’ Little Daisies)
+- Classic rock, pub rock, and sing-along anthems (House of the Rising Sun, I Want To Break Free, Sweet Caroline, The Lion Sleeps Tonight, These Boots Are Made For Walkin’)
+- Later pop, dance, and one-offs (Get Lucky, Hey Ya!, Walking On A Dream, Riptide, Tennis Court, etc.)
+Many rows now carry karaoke links; the new `[+lyrics]` links are starting to appear for on-screen lyric versions.
+
+**Duets** (new dedicated section)  
+Currently holds the moved/added collaborative tracks, including:
+- Ballad Of Tom Jones — Space
+- Endless Love — Lionel Richie & Diana Ross
+- Powerful (feat. Tarrus Riley) — Major Lazer & Ellie Goulding
+- Somebody That I Used To Know (feat. Kimbra) — Gotye
+- Wild Thoughts (ft. Rihanna, Bryson Tiller) — DJ Khaled  
+(with the `[+lyrics]` pattern already applied on at least one)
+
+**Instrumental**  
+West Coast / G-funk / club-hype backing tracks (C-Walk, Still D.R.E., What’s The Difference, Many Men, Role Model, etc.). No lyrics column needed.
+
+**Songs For Festive Seasons**  
+Christmas standards (All I Want For Christmas Is You, Last Christmas, Jingle Bells, Winter Wonderland, etc.).
+
+**Songs For Sidewalks And Streets**  
+Novelty, meme, children’s, ice-cream-van, and absurd tracks (Crazy Frog, Gummibär, Minions, Duck Sauce, Mahna Mahna, Greensleeves chime, etc.).
+
+The page remains a working lookup table for park karaoke (and other sessions): open it, click video / karaoke / lyrics / chords (or the new `[+lyrics]` link) into a new tab. The huntsman-spider note and share links stay at the top. Ordinary continuation of the practical, eclectic, singable collection.
+
+<br />
+
+### 09:01 GitHub Statistics for this repo shows that docs/0001_KaraokeSongs.md is the most popular page :-)
+
+<kbd><img src="images/Picture06710.png" width="400" /></kbd>  
+
+> GitHub Statistics - https://github.com/bokkypoobah/TheBokkyBible/  
+
+**09:01**
+
+Logged. GitHub traffic for the repo (last 14 days) shows `docs/0001_KaraokeSongs.md` as the most popular page: 81 views, 47 unique visitors. It sits well ahead of the Overview (12/12), README (10/8), and the various daily Chungo pages (mostly single-digit views).
+
+Referring sites are light (t.co, github.com, Google). Overall clones remain higher than page views, consistent with the repo being used more as a reference than as a browsed narrative.
+
+The karaoke lookup table continues to draw the clearest external attention. Ordinary continuation.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
