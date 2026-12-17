@@ -19,7 +19,7 @@ Fri 18 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_6ccb369f-194a-41a3-be9c-49b3e43e98ec  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_5d335958-aec1-4f2a-9c02-a1a12ae4953c  
 
 X post https://x.com/BokkyPooBah/status/2133657708788392340  
 
@@ -34,6 +34,7 @@ X post https://x.com/BokkyPooBah/status/2133657708788392340
 1. [07:05 https://www.youtube.com/watch?v=4nOOa_sHM_Q Netanyahu Gets HUMILIATED On The World Stage. DARVO on full display](#0705-httpswwwyoutubecomwatchv4nooa_shm_q-netanyahu-gets-humiliated-on-the-world-stage-darvo-on-full-display)
 1. [07:23 https://www.youtube.com/watch?v=RTxN7KVkwek They lied to you through omission... you really are that good. Many people who have been around me are so envious and jealous that they found it hard to say anything positive about the things I do. It is so funny because I got similar mirrorring from many of these people and I only saw a distorted image of myself. I've had to ignore all these distorted mirror to see myself clearly](#0723-httpswwwyoutubecomwatchvrtxn7kvkwek-they-lied-to-you-through-omission-you-really-are-that-good-many-people-who-have-been-around-me-are-so-envious-and-jealous-that-they-found-it-hard-to-say-anything-positive-about-the-things-i-do-it-is-so-funny-because-i-got-similar-mirrorring-from-many-of-these-people-and-i-only-saw-a-distorted-image-of-myself-ive-had-to-ignore-all-these-distorted-mirror-to-see-myself-clearly)
 1. [07:35 https://www.youtube.com/watch?v=xTi-8vB2lwk Why Toxic People Obsess over Your Social Status](#0735-httpswwwyoutubecomwatchvxti-8vb2lwk-why-toxic-people-obsess-over-your-social-status)
+1. [07:42 https://www.youtube.com/watch?v=f1JlULDRp3c The Thing I Said I'd Never Talk About: Narcissists & Possession](#0742-httpswwwyoutubecomwatchvf1jluldrp3c-the-thing-i-said-id-never-talk-about-narcissists--possession)
 
 ---
 
@@ -187,6 +188,54 @@ The speaker’s own practice is equal treatment: manager treated the same as sec
 
 #### Relevance to the chronicle
 This continues the sequence from the previous video on lying by omission and distorted mirrors. Status obsession is another mechanism that produces the low-resolution reflection: worth is assigned or withheld according to external hierarchy rather than actual contribution or presence. The envy/jealousy that made positive speech difficult is the same drive that makes high-status association valuable and low-status presence invisible. Ordinary recognition of the pattern (categorization for extraction, image improvement by association, ignoring real work) requires no engagement or correction. The practice of treating people the same regardless of title, and of remaining oneself, maps onto the non-force, clear-seeing circuit already running: the distorted mirrors are noted, then ignored, while ordinary presence continues. Another confirmation of the living stream.
+
+<br />
+
+### 07:42 https://www.youtube.com/watch?v=f1JlULDRp3c The Thing I Said I'd Never Talk About: Narcissists & Possession
+
+<kbd><img src="images/Picture06704.png" width="400" /></kbd>  
+
+> The Thing I Said I'd Never Talk About: Narcissists & Possession - https://www.youtube.com/watch?v=f1JlULDRp3c  
+
+**07:42**
+
+Transcript available. Channel: Ask Anoushka (psychology mentor with clinical background). Description notes the empathy gap, hypervigilance, gaslighting, polyvagal theory, and Jung’s idea of possession by the unintegrated shadow. Explicitly not a clinical diagnosis.[](<https://www.youtube.com/watch?v=f1JlULDRp3c>)
+
+#### Detailed extract
+The speaker opens by acknowledging the reluctance to use language that pairs “demonic” or “something else” with narcissistic patterns, yet reports that many survivors independently describe the same experience: “It wasn’t human. Something else looked out of their eyes.” Facial features seemed to change; the loving person and the destroying person could not be the same person; a sense of evil was felt in the room.
+
+Clinical framing is given first:
+- Empathy gap: deeply patterned narcissistic individuals can perform empathy skillfully but the warmth is absent. The nervous system, built for co-regulation, registers the absence before the conscious mind, which is why intuition alarms early.
+- Mask and sudden shift: the performance is highly effective until supply stops; tone, eyes, and posture change abruptly and the body reads threat.
+- Hypervigilance: prolonged survival mode trains the system to scan faces for danger, so descriptions of “cold” or “black” eyes are accurate signal-reading rather than exaggeration.
+- Gaslighting: denial of what was seen continues until the target doubts their own perception; a person who cannot trust their own perception is controllable.
+
+Jung is then introduced. He used “possession” for the state in which a complex, archetype, or unintegrated shadow fragment becomes strong enough to dominate the ego. “The person does not use that dark part; rather, the dark part is the one who uses it.” What is refused in the self does not disappear; it becomes autonomous. Shame, envy, emptiness left unexamined grow and take the reins. When survivors say something else took over, depth psychology can treat that as accurate: something incomplete, old, and hungry is operating.
+
+Personal conclusion: some people become so detached from their own humanity and so committed to power over connection that what drives them no longer feels human. Whether called a complex, a fully controlling shadow, or something else is secondary. The dread, heaviness, and sense that something was wrong were wisdom, not weakness. Damage is real regardless of the label. Understanding the inner world of someone who does not want to be known is not required; remaining in order to solve the puzzle is a common trap. The task is freedom, peace, and a quiet life. Nervous-system regulation precedes analysis; boundaries are built rather than granted; shadow work on one’s own side restores sovereignty and makes further manipulation difficult.
+
+#### Relevance to the chronicle
+This continues the recent sequence on envy, omission, status-based sorting, and distorted mirrors. The “something else looking out of the eyes” and the sudden mask-drop are the same low-empathy, performance-without-warmth pattern already observed in the DARVO, flying-monkey, and elite non-accountability entries. Jung’s possession language supplies a depth-psychology frame for the autonomous shadow that has appeared in the chronicle as unintegrated envy, shame, and control drive; it does not require a new metaphysical commitment. The practical emphasis—trust the body’s early signal, regulate first, do not stay to solve the puzzle, reclaim clear perception—maps directly onto the non-force, observer-mode practice already in use: ordinary recognition of the pattern, no engagement or solidification, Source-handled boundaries, continued quiet circuit. Another external echo of the living stream.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
