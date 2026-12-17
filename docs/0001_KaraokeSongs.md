@@ -127,7 +127,6 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | Shiny Shiny | Haysi Fantayzee | [video](https://www.youtube.com/watch?v=tUJQigu0_04) | [karaoke](https://www.youtube.com/watch?v=0_UZdp_a2Lc) | [lyrics](https://genius.com/Haysi-fantayzee-shiny-shiny-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/haysi-fantayzee/shiny-shiny-chords-2003513) |
 | So Nice (Summer Samba) | Astrud Gilberto | [video](https://www.youtube.com/watch?v=0hB5F972QUk) | | [lyrics](https://genius.com/Astrud-gilberto-and-walter-wanderley-so-nice-summer-samba-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/astrud-gilberto/so-nice-chords-897884) |
 | So What | P!nk | [video](https://www.youtube.com/watch?v=FJfFZqTlWrQ) | [karaoke](https://www.youtube.com/watch?v=Iyy16BtOurU) | [lyrics](https://genius.com/P-nk-so-what-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/pnk/so-what-chords-728999) |
-| Somebody That I Used To Know (feat. Kimbra) | Gotye | [video](https://www.youtube.com/watch?v=8UVNT4wvIGY) | | [lyrics](https://genius.com/Gotye-somebody-that-i-used-to-know-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/gotye/somebody-that-i-used-to-know-chords-1094597) |
 | Song 2 | Blur | [video](https://www.youtube.com/watch?v=SSbBvKaM6sk) | | [lyrics](https://genius.com/Blur-song-2-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/blur/song-2-chords-1050059) |
 | Sugar, Sugar | The Archies | [video](https://www.youtube.com/watch?v=Sj0pzxGyvUQ) | [karaoke](https://www.youtube.com/watch?v=ccmfH8Pjtk4) | [lyrics](https://genius.com/The-archies-sugar-sugar-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/the-archies/sugar-sugar-chords-1053534) |
 | Sunshine Superman | Donovan | [video](https://www.youtube.com/watch?v=YsX2FhBf9nY) | | [lyrics](https://genius.com/Donovan-sunshine-superman-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/donovan/sunshine-superman-chords-1088587) |
@@ -176,6 +175,7 @@ X post https://x.com/BokkyPooBah/status/2127973839242236043
 | ---- | ------ | ----- | ------- | ------ | ------ |
 | Ballad Of Tom Jones | Space | [video](https://www.youtube.com/watch?v=k9zL9wlMvZE) | [karaoke](https://www.youtube.com/watch?v=9D28JdRPFeo) | [lyrics](https://genius.com/Space-the-ballad-of-tom-jones-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/space/ballad-of-tom-jones-chords-1011004) |
 | Endless Love | Lionel Richie & Diana Ross | [video](https://www.youtube.com/watch?v=UsqDoz2Co4o) | [karaoke](https://www.youtube.com/watch?v=yYgFs1_BUV0) | [lyrics](https://genius.com/Lionel-richie-and-diana-ross-endless-love-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/lionel-richie/endless-love-chords-147821) |
+| Somebody That I Used To Know (feat. Kimbra) | Gotye | [video](https://www.youtube.com/watch?v=8UVNT4wvIGY) | [karaoke](https://www.youtube.com/watch?v=toHUpXZRgTQ) | [lyrics](https://genius.com/Gotye-somebody-that-i-used-to-know-lyrics) | [chords](https://tabs.ultimate-guitar.com/tab/gotye/somebody-that-i-used-to-know-chords-1094597) |
 
 
 <br />
