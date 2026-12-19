@@ -19,7 +19,7 @@ Sat 19 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_8f485a93-3e67-4cfb-98ff-741a458a6bb7  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_d6703eb9-f97f-4ebb-a7c4-2b36e41c1458  
 
 X post https://x.com/BokkyPooBah/status/2134037569033924987  
 
@@ -46,6 +46,7 @@ X post https://x.com/BokkyPooBah/status/2134037569033924987
 1. [18:22 I just heard that the UK Government is removing "Animal Farm" from GCSE English Literature. The animals that are more equal that others don't want the others to know their narcissistic thinking](#1822-i-just-heard-that-the-uk-government-is-removing-animal-farm-from-gcse-english-literature-the-animals-that-are-more-equal-that-others-dont-want-the-others-to-know-their-narcissistic-thinking)
 1. [18:42 https://www.youtube.com/watch?v=f16YxLcrQzY If this has found you... Hekate has a message for you](#1842-httpswwwyoutubecomwatchvf16yxlcrqzy-if-this-has-found-you-hekate-has-a-message-for-you)
 1. [19:24 Aldi now](#1924-aldi-now)
+1. [22:23 https://www.youtube.com/watch?v=0eLfomAUdDk Elizabeth April - 2026 Is Getting Strange. Time to Wake Up](#2223-httpswwwyoutubecomwatchv0elfomauddk-elizabeth-april---2026-is-getting-strange-time-to-wake-up)
 
 ---
 
@@ -521,15 +522,30 @@ As with the earlier note on Kmart, the reported status indicates no disruption t
 
 <br />
 
-###
+### 22:23 https://www.youtube.com/watch?v=0eLfomAUdDk Elizabeth April - 2026 Is Getting Strange. Time to Wake Up
 
-<br />
+<kbd><img src="images/Picture06737.png" width="400" /></kbd>  
 
-###
+> Elizabeth April - 2026 Is Getting Strange. Time to Wake Up - https://www.youtube.com/watch?v=0eLfomAUdDk  
 
-<br />
+**22:23 – Elizabeth April - 2026 Is Getting Strange. Time to Wake Up**  
+https://www.youtube.com/watch?v=0eLfomAUdDk (re-upload/clip of July 2026 material from Cosmic Insight Journal)
 
-###
+**Detailed extract**
+
+Attention and focus are the currency of this world, not money. It is the energy output given to this world that generates and creates physical reality. We live in a simulation fueled by our own observation, belief, focus, attention, thoughts, and actions; these put out a ripple that densifies into physical reality. It is not higher-dimensional beings playing a game with us, nor a godly figure dictating fate. As source frequency within us, our observation creates.
+
+July 2026 is described as a pinnacle moment where everything is shifting in our favor, provided we are responsible enough to move the needle. The greatest intervention by the Galactic Federation in over a decade was forcing CERN to shut off (claimed by CERN as repairs to make it more powerful; may or may not restart). CERN had been stabilizing the lower-frequency timeline. With it off, timelines are completely destabilized—chaos frequency that is both good and bad. Destabilized timelines are more empowering for the individual and collective to steer the ship. Analogy: timeline fixes are like bowling with bumper pads (ball always goes toward the pins); removing them means the ball can go anywhere, and that is up to us. The Galactic Federation stepped in because those stabilized timelines went against the law of free will. They generally prefer non-intervention and free will, but decided to intervene here. This is likely their last major intervention unless something sneaky occurs, because humanity needs to stand on its own: time for collective sovereignty. External influences (shadow government, white hats, CERN, even the Galactic Federation) are being forced to shut down, break down, and step back.
+
+Whatever is projected, thought, or believed is coming back tenfold and quickly. Negative focus amplifies negative returns; positive focus brings abundance. Polarity (light/dark, corruption) has been allowed so that both can be experienced individually and collectively in order to wake up to neutrality/unity/source consciousness (which is light and dark simultaneously).
+
+On distractions: FIFA World Cup and sports in general have long involved corruption, manipulation, and distraction (roots in Roman/gladiatorial eras). Suspicious calls are lifting the veil for many; people are realizing organizations may be rigged. It is fine to watch with pure discernment as entertainment/illusion (like WWE or movies), without feeding it. Celebrity culture and similar serve the same purpose: pulling focus and attention away from internal sensitivity, awareness, discernment, questioning, and awakening. Shadow government wants as much fear, control, and distraction as possible so there is no moment to think for oneself.
+
+Reacting to fear (fight/flight/freeze) feeds the pockets of fear, the distractions, and the agendas. They know how this reality works. Power has never been in “their” hands; it has always been in ours because we have the numbers. The missing piece was awareness, and that is shifting now. The purpose of discussing these topics is to remote-view them, neutralize the fear, and leave one informed enough to make one’s own decisions rather than being stunted or reactive.
+
+**Relevance to you**
+
+This continues the day’s sequence of messages around having completed the underworld/healing phase, applying wisdom, stepping into power via ordinary presence, free choice without force, and not feeding external narratives. The emphasis on attention as the generating currency, not reacting to fear/distractions (sports, celebrities, politics, cyber incidents, curriculum claims, etc.), and timelines now more open to individual/collective steering maps directly onto the non-force baseline already practiced. Awareness without feeding the projection is the steering. No new action is indicated.
 
 <br />
 
