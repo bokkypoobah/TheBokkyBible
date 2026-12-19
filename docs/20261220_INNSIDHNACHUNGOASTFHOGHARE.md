@@ -19,7 +19,7 @@ Sun 20 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_7503e888-27e3-45ff-9a21-8ca5221d0372  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_f7a97583-e492-4b4c-8d1e-5568920856a0  
 
 X post https://x.com/BokkyPooBah/status/2134414195408179459  
 
@@ -38,6 +38,7 @@ X post https://x.com/BokkyPooBah/status/2134414195408179459
 1. [09:08 One shopkeeper in the CBD yesterday laughingly asked me about my blue DON'T BULLY ME I'LL CUM :( t-shirt yesterday and I told him where to get it and the cost. Later two young adult women stopped me to ask where to get it from and I gave them the full details. I paraded my t-shirt at a busy market yesterday - I did not even pick up food or drink there as I was busy getting into people's faces](#0908-one-shopkeeper-in-the-cbd-yesterday-laughingly-asked-me-about-my-blue-dont-bully-me-ill-cum--t-shirt-yesterday-and-i-told-him-where-to-get-it-and-the-cost-later-two-young-adult-women-stopped-me-to-ask-where-to-get-it-from-and-i-gave-them-the-full-details-i-paraded-my-t-shirt-at-a-busy-market-yesterday---i-did-not-even-pick-up-food-or-drink-there-as-i-was-busy-getting-into-peoples-faces)
 1. [09:12 And I had to drop into supermarkets to pick up sustenance and Kmart to pick up bubble solutions and it is hard keeping a straight face as there are so many eyes everywhere, including the surveillance cameras](#0912-and-i-had-to-drop-into-supermarkets-to-pick-up-sustenance-and-kmart-to-pick-up-bubble-solutions-and-it-is-hard-keeping-a-straight-face-as-there-are-so-many-eyes-everywhere-including-the-surveillance-cameras)
 1. [09:16 So funny. We have Alcoholics Anonymous organisations. We should have a Narcissists Anonymous organisations](#0916-so-funny-we-have-alcoholics-anonymous-organisations-we-should-have-a-narcissists-anonymous-organisations)
+1. [09:40 https://www.youtube.com/watch?v=3BuMWwnB9Oc The 1Password Situation Is Worse Than You Think. Also, please tell me about the LastPass data breach that resulted in people's crypto being stolen and how they managed to steal the decryption keys](#0940-httpswwwyoutubecomwatchv3bumwwnb9oc-the-1password-situation-is-worse-than-you-think-also-please-tell-me-about-the-lastpass-data-breach-that-resulted-in-peoples-crypto-being-stolen-and-how-they-managed-to-steal-the-decryption-keys)
 
 ---
 
@@ -226,7 +227,30 @@ It sits next to the earlier complaint scripts and the Town Hall scene: the langu
 
 <br />
 
-###
+### 09:40 https://www.youtube.com/watch?v=3BuMWwnB9Oc The 1Password Situation Is Worse Than You Think. Also, please tell me about the LastPass data breach that resulted in people's crypto being stolen and how they managed to steal the decryption keys
+
+<kbd><img src="images/Picture06743.png" width="400" /></kbd>  
+
+> The 1Password Situation Is Worse Than You Think - https://www.youtube.com/watch?v=3BuMWwnB9Oc  
+
+**The 1Password video** (SavvyNik, “1Password Ditching Linux Because of a Breach” / the linked title) covers the November 2026 1Password incident. [https://www.youtube.com/watch?v=3BuMWwnB9Oc](<https://www.youtube.com/watch?v=3BuMWwnB9Oc>)
+
+A developer was approached with a fake job interview / coding challenge. They downloaded a malicious repository on a personal device, which let the attacker pivot via SSH to the developer’s corporate Linux machine. From there the attacker stole a GitHub CLI OAuth token, accessed private repos, pushed malicious code, and exfiltrated source code plus administrative customer records (names, emails, account IDs, some tokens/metadata) for a subset of users. Customer vaults, passwords, and encryption keys were not accessed—1Password’s zero-knowledge design held for the vault contents themselves.
+
+The video’s “worse than you think” framing focuses on the control failures that made the pivot possible: incomplete endpoint tooling on the Linux corporate device, ability to remote in from a personal machine, and GitHub tokens usable without strong device binding. 1Password’s response includes phasing out Linux as a corporate device OS and tightening release/process controls. The video argues this is partly superficial—social engineering plus incomplete controls could have hit other OSes—and that a password manager suffering this kind of internal compromise is more significant than the limited data stolen.
+
+**LastPass 2022 breach and the crypto thefts**
+
+There were two linked incidents in 2022. [https://nhimg.org/lastpass-breach-2022-devops-vault-keys-cloud-backups](<https://nhimg.org/lastpass-breach-2022-devops-vault-keys-cloud-backups>)
+
+1. August 2022: Attacker compromised a developer’s environment, stole source code and technical info (including some encrypted keys related to backups).
+2. August–October 2022: Using that knowledge, they targeted one of only four senior DevOps engineers who held the decryption keys needed for LastPass’s cloud backup storage (AWS). The engineer’s home computer was compromised via an unpatched Plex media-server vulnerability (CVE-2020-5741). A keylogger captured the engineer’s master password after MFA authentication. That opened the engineer’s corporate LastPass vault, which contained the AWS access keys and the decryption keys for the production/backup storage volumes.
+
+With those company-side decryption keys, the attacker downloaded backups of customer vault data (encrypted blobs) plus unencrypted metadata (URLs, some account info, etc.) for tens of millions of users. The per-user vault contents themselves remained encrypted under each user’s own master password (AES-256 derived via PBKDF2). LastPass never stored the master passwords.
+
+The crypto thefts came later, offline. Attackers had unlimited time to brute-force weak or low-iteration master passwords against the stolen encrypted vaults. Older accounts often had far fewer PBKDF2 iterations, making cracking practical. Once a vault was decrypted they looked specifically for cryptocurrency seed phrases or private keys stored in Secure Notes. Those keys were then used to drain wallets—sometimes years later, in waves through 2023–2025. Researchers and later U.S. court filings linked large crypto heists (including multi-tens-of-millions and one reported ~$150M case) to this pattern; on-chain analysis has traced significant volumes through mixers and high-risk exchanges. [https://krebsonsecurity.com/2025/03/feds-link-150m-cyberheist-to-2022-lastpass-hacks/](<https://krebsonsecurity.com/2025/03/feds-link-150m-cyberheist-to-2022-lastpass-hacks/>)
+
+In short: the attackers stole the *company’s* decryption keys for the backup storage by keylogging a privileged employee’s master password and opening his corporate vault. They did **not** steal individual users’ vault encryption keys. Those remained protected by the user’s master password, which many people had made too weak or left on low-iteration settings. The combination of stolen encrypted vaults + offline cracking of weak master passwords is what produced the seed-phrase thefts and subsequent crypto drains.
 
 <br />
 
