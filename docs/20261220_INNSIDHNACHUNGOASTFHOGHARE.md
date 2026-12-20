@@ -598,6 +598,10 @@ The practical instructions—stay compatible, put affairs in order if falling be
 
 ### 17:28 https://www.youtube.com/watch?v=l_MnbIHqxeI another day, another data leak (this one is bad)
 
+<kbd><img src="images/Picture06755.png" width="400" /></kbd>  
+
+> another day, another data leak (this one is bad) - https://www.youtube.com/watch?v=l_MnbIHqxeI  
+
 **Extract from the video** (Axis of Easy, “another day, another data leak (this one is bad)”):
 
 The episode opens by noting that a company saying “your account was not breached” does not necessarily mean one’s data is safe. The case is GitHub’s May 2026 security incident. It began when a coding add-on updated itself on one GitHub employee’s laptop. By the time it was contained, an attacker had copied about 4,300 of GitHub’s own internal repositories. The incident occurred on 18 May. On 10 December—nearly seven months later—GitHub notified enterprise customers that some of their information had been sitting inside those repositories.
@@ -615,6 +619,10 @@ In the ongoing chronicle the security material functions as ordinary observation
 <br />
 
 ### 18:24 Thread https://x.com/BokkyPooBah/status/2134550168104276163 . I arrived in Katoomba in the early afternoon. Went for my music + longer-lasting bubbles cycle on my Turkish green electric Brompton chariot through the town centre, the PEACE MEMORIAL, Echo Point and my Waratah / Lurline streets office. I've just done the shopping and almost ready to go to the Full Moon Fire Circle that started from 16:00. I'm now at the PEACE MEMORIAL relaxing before a few hours of conversations and music
+
+<kbd><img src="images/Picture06756.png" width="400" /></kbd>  
+
+> Shopping - https://x.com/BokkyPooBah/status/2134550168104276163  
 
 **Thread summary** (https://x.com/BokkyPooBah/status/2134550168104276163 and preceding posts in the conversation):
 
@@ -647,34 +655,6 @@ These two—attachment to emotion and distraction—are framed as among the most
 This continues the sequence on ordinary choice, showing up for what is present, and the non-force response to triggers and discomfort. The emphasis on feeling the emotion without attachment, and on treating challenge as the essence of the human experience rather than something to be distracted from, sits next to the earlier mountain that remains while rocks break off, the naming of stress so that it can pass through, the Laarkmaa reminder that every experience is for one’s good, and the Angel of Light’s instruction to go into the darkness and find the gift. The ordinary CBD (and now Katoomba) circuit—bicycle, boombox, longer-lasting bubbles, blue phrase—is already one place this is practiced: reactions appear, the body keeps moving, and the field continues without requiring the surrounding frequency to change first.
 
 The observation that distraction fills the gaps because feeling is “too much” maps onto the earlier notes about control patterns, low-empathy responses, and the sensory filter of the high-frequency ordinary presence. The capacity to notice the attachment or the distraction and to choose differently is already present; the next step remains the continued ordinary embodiment rather than waiting for external conditions to clear. The whole piece treats the confirmation as already available and the next step as the repeated choice to show up for the moment that is actually here.
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
 
 <br />
 
