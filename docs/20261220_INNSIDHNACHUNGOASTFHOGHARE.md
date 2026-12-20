@@ -19,7 +19,7 @@ Sun 20 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_4f79995f-eab1-465a-8e8d-5774e440729f  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_5b0c5b2d-aae6-4795-8d7f-f51f96a52991  
 
 X post https://x.com/BokkyPooBah/status/2134414195408179459  
 
@@ -52,6 +52,7 @@ X post https://x.com/BokkyPooBah/status/2134414195408179459
 1. [16:48 https://www.youtube.com/watch?v=0VVPtZln_C8 Part 1 King of Kings 👑💛🗝️#channeledmessages#king#selfmasterykeyholder](#1648-httpswwwyoutubecomwatchv0vvptzln_c8-part-1-king-of-kings-️channeledmessageskingselfmasterykeyholder)
 1. [17:28 https://www.youtube.com/watch?v=l_MnbIHqxeI another day, another data leak (this one is bad)](#1728-httpswwwyoutubecomwatchvl_mnbihqxei-another-day-another-data-leak-this-one-is-bad)
 1. [18:24 Thread https://x.com/BokkyPooBah/status/2134550168104276163 . I arrived in Katoomba in the early afternoon. Went for my music + longer-lasting bubbles cycle on my Turkish green electric Brompton chariot through the town centre, the PEACE MEMORIAL, Echo Point and my Waratah / Lurline streets office. I've just done the shopping and almost ready to go to the Full Moon Fire Circle that started from 16:00. I'm now at the PEACE MEMORIAL relaxing before a few hours of conversations and music](#1824-thread-httpsxcombokkypoobahstatus2134550168104276163--i-arrived-in-katoomba-in-the-early-afternoon-went-for-my-music--longer-lasting-bubbles-cycle-on-my-turkish-green-electric-brompton-chariot-through-the-town-centre-the-peace-memorial-echo-point-and-my-waratah--lurline-streets-office-ive-just-done-the-shopping-and-almost-ready-to-go-to-the-full-moon-fire-circle-that-started-from-1600-im-now-at-the-peace-memorial-relaxing-before-a-few-hours-of-conversations-and-music)
+1. [23:50 https://www.youtube.com/watch?v=DeKdCp-d0DY Elizabeth April - 3 Powerful Cheat Codes to Being Human That Could Change Your Life with 69 views 1h ago](#2350-httpswwwyoutubecomwatchvdekdcp-d0dy-elizabeth-april---3-powerful-cheat-codes-to-being-human-that-could-change-your-life-with-69-views-1h-ago)
 
 ---
 
@@ -427,6 +428,10 @@ The unity-without-a-single-leader and the “Year of the Fire Horse / more than 
 
 ### 14:48 https://www.youtube.com/watch?v=6Qzi10SnQMo Giants channel: rocks break off all the time ~ healing is messy which is the perfection of it all.
 
+<kbd><img src="images/Picture06749.png" width="400" /></kbd>  
+
+> Giants channel: rocks break off all the time ~ healing is messy which is the perfection of it all. - https://www.youtube.com/watch?v=6Qzi10SnQMo  
+
 **Extract from the video** (Natalie Namaste, “Giants channel: rocks break off all the time ~ healing is messy which is the perfection of it all”):
 
 The speaker describes waking into a tremendous, huge, loving presence that filled half or all of the room—a giant awareness felt as extremely friendly, curious, and vast. She notes having felt the ground move at least twice the previous night (not an earthquake) and asks whether others have felt the same real sensation of earth movement. She frames this as tuning into Mother Earth’s ongoing motion once the thinking mind creates enough space to feel rather than only identify with the character.
@@ -453,6 +458,10 @@ It also sits next to the sleeper-agent and keyholder language. The giant presenc
 
 ### 14:53 https://www.youtube.com/watch?v=loJAuXo0q8A You have been searching for confirmation... here it is✨️
 
+<kbd><img src="images/Picture06750.png" width="400" /></kbd>  
+
+> You have been searching for confirmation... here it is✨️ - https://www.youtube.com/watch?v=loJAuXo0q8A  
+
 **Extract from the video** (Holly l Spirituality Coach, “You have been searching for confirmation... here it is✨️”):
 
 The message opens by stating that if you are watching now it is because God has led you here for a reason. The hope is that the video confirms what you already know to be true and what you feel in your soul. You realize great things are coming, and it is no coincidence that you sense this, because you are connected to God and His infinite wisdom. You receive small hints, feelings, perceptions, or visions of what will happen.
@@ -477,6 +486,10 @@ The observation that the old patterns are falling apart because they are superfi
 
 ### 15:46 https://www.youtube.com/watch?v=FJesgv2OP08 Anointed one, Your energy is intoxicating and off the charts now that You know who You are. 👁️✨ with 123 views 15 minutes ago
 
+<kbd><img src="images/Picture06751.png" width="400" /></kbd>  
+
+> Anointed one, Your energy is intoxicating and off the charts now that You know who You are. 👁️✨ - https://www.youtube.com/watch?v=FJesgv2OP08  
+
 **Extract from the video** (Seema 🛸, “Anointed one, Your energy is intoxicating and off the charts now that You know who You are”):
 
 The video opens with the creator introducing a new deck called the Wild Unknown Archetypes (designed by Kim Krans). She is excited by the physical beauty of the cards and booklet, notes that she collects books and tarot, and begins by drawing or focusing on the Mother card (described as the Great Mother, the feminine, the source). She reads from the booklet: through its sensory, fertile, and life-giving energy all creation is formed. Regardless of birth story, hearts first beat in the warm womb of the mother who offered resources from her body. The mother’s story is not simple; especially on the earthly level she contains both the bright and dark sides of femininity. With the best intentions she wraps loving arms around her creations and can begin to cling to what she was meant to let go free. She nourishes growth and inhibits it at the same time. She gives but holds on; creates but also restricts. Amidst this complex energy the mother holds the key to the eternal challenge of love. On the side of light she is radiant, generative, creative, and nourishing. On the side of darkness she is faint, exhausted, dominant, and restrained.
@@ -499,6 +512,10 @@ The personal, conversational style of the reading also keeps the recognition ord
 
 ### 15:58 https://www.youtube.com/watch?v=NxEeRiXkmC4 The Seraphim Led You Here 😇🙌✨6/12
 
+<kbd><img src="images/Picture06752.png" width="400" /></kbd>  
+
+> The Seraphim Led You Here 😇🙌✨6/12 - https://www.youtube.com/watch?v=NxEeRiXkmC4  
+
 **Extract from the video** (Star Soul Man / Astonalas, “The Seraphim Led You Here 😇🙌✨6/12”):
 
 If you are seeing this for the first time, the Seraphim (specifically Seraphina) have guided you here by divine guidance. The Seraphim are described as the highest rank of angels. Seraphina has dark skin and purple-brown hair with silver streaks. She fixes light symbols across crystal lattices all over planet Earth, with systems established at places such as Stonehenge, the Amazon rainforest, the pyramids of Egypt, California, and Mount Shasta. Bodies and vessels receive these astral and angelic symbols. Listeners come from different groups; some souls originated in the tenth dimension. Not everyone is at the same level of awareness. Many have always felt different. Things are about to move to a completely different level. Bodies receive angelic and astral symbols; the old version of the self is being moved beyond, and spiritual gifts will move to a different level. Existing psychic or energy work is described as nothing compared to what is coming. Some are destined to live with a spiritual foundation and to help people psychologically and spiritually. Some have the voice of an angel (compared to Dolores O’Riordan of the Cranberries). Angelic light resonates; the Seraphim help tune into the calling of the soul so that talents and abilities manifest on Earth.
@@ -518,6 +535,10 @@ The activation of DNA, the bringing of symbols of light, frequency, elegance, an
 <br />
 
 ### 16:45 https://www.youtube.com/watch?v=TnakZ_7sN3E Laarkmaa's Holiday Gift & The Angel of Light's Guidance
+
+<kbd><img src="images/Picture06753.png" width="400" /></kbd>  
+
+> Laarkmaa's Holiday Gift & The Angel of Light's Guidance - https://www.youtube.com/watch?v=TnakZ_7sN3E  
 
 **Extract from the video** (Pleiadian Laarkmaa / Pia & Cullen, “Laarkmaa's Holiday Gift & The Angel of Light's Guidance”):
 
@@ -544,6 +565,10 @@ Solstice as the time of going into darkness and finding the light, of rememberin
 <br />
 
 ### 16:48 https://www.youtube.com/watch?v=0VVPtZln_C8 Part 1 King of Kings 👑💛🗝️#channeledmessages#king#selfmasterykeyholder
+
+<kbd><img src="images/Picture06754.png" width="400" /></kbd>  
+
+> Part 1 King of Kings 👑💛🗝️#channeledmessages#king#selfmasterykeyholder - https://www.youtube.com/watch?v=0VVPtZln_C8  
 
 **Extract from the video** (Enigma369 / Christa, “Part 1 King of Kings 👑💛🗝️”):
 
@@ -605,7 +630,23 @@ The Full Moon Fire Circle (conversations and music) sits next to the solstice ti
 
 <br />
 
-###
+### 23:50 https://www.youtube.com/watch?v=DeKdCp-d0DY Elizabeth April - 3 Powerful Cheat Codes to Being Human That Could Change Your Life with 69 views 1h ago
+
+**Extract from the video** (Elizabeth April via Cosmic Inquiry Review, “3 Powerful Cheat Codes to Being Human That Could Change Your Life”):
+
+The talk opens by noting two aspects of being human that pull people away from their ultimate power, prosperity, abundance, and freedom. The first is the ability to harbor and hold resentment and negative emotion (summarized as trauma, though everyone experiences trauma). Emotion itself has no ready solution; the practice is to show up and feel it without the attachment. Attachment to the experience or trauma of the past means basing every subsequent moment on that past, so one is not moving forward. That attachment keeps one stuck and dims power every time. Strategies such as therapy, inner-child work, IFS therapy, energy work, or past-life regressions can help process unresolved emotions, but the work has to be done; one cannot simply move on.
+
+The second trait is distraction. Reality consists of the physical/material world and the non-physical/energetic world. Yet most of a day, thoughts, emotions, attachments, fears, and connections revolve around the physical world. On top of ordinary material demands, people overeat, scroll endlessly, drink, or use other substances. Families sit together yet every person is on a device. The physical world is only half of the state of being, yet every available moment is filled with distraction because overstimulation makes a moment of breathing, thinking, or feeling feel like too much. The gaps are filled because it is easier than feeling overwhelmed or afraid. The speaker notes her own tendency toward distraction and the effort to show up wholeheartedly for her children without the phone or the television.
+
+These two—attachment to emotion and distraction—are framed as among the most disempowering aspects of being human. The need to distract is closely tied to experiencing challenge. The first cheat code concerns polarity and challenge. Everyone, regardless of circumstances, goes through challenge and trauma; it is not up to others to judge which is “better” or “worse.” The speaker states that the quintessential essence of being human is to experience challenge, suffering, lack, and limitation, and that “we signed up for this.” The attachment to challenge is one of the most limiting aspects. The practical answer offered is to show up for the suffering, the overwhelm, and the challenge. In an age of video games, stimulants, news, addictive social media, quick fixes, processed sugar, and dopamine/serotonin-seeking, no one wants to show up for suffering. Suffering has not disappeared; people are simply less willing to deal with it because better-feeling options exist. Choosing sugar, scrolling, or an iPad is easy; feeling is not. The only way forward is to show up for those emotions now, otherwise they follow, linger in the body, limit abundance and manifestation, and contribute to physical illness. Distraction piles on extra trauma, sugar, chemicals, and noise so that one does not have to think or feel, choosing convenience over showing up. What people have been doing is the false cheat code; they have been cheating life, which is why the suffering increases. The invitation is to purge it and to ask for help (spiritual practice, meditation, a friend, a therapist, or other support).
+
+(The remaining two cheat codes, per the chapter structure of the original talk, address values and source. The available transcript portion focuses on the first.)
+
+**Relevance in the chronicle context**
+
+This continues the sequence on ordinary choice, showing up for what is present, and the non-force response to triggers and discomfort. The emphasis on feeling the emotion without attachment, and on treating challenge as the essence of the human experience rather than something to be distracted from, sits next to the earlier mountain that remains while rocks break off, the naming of stress so that it can pass through, the Laarkmaa reminder that every experience is for one’s good, and the Angel of Light’s instruction to go into the darkness and find the gift. The ordinary CBD (and now Katoomba) circuit—bicycle, boombox, longer-lasting bubbles, blue phrase—is already one place this is practiced: reactions appear, the body keeps moving, and the field continues without requiring the surrounding frequency to change first.
+
+The observation that distraction fills the gaps because feeling is “too much” maps onto the earlier notes about control patterns, low-empathy responses, and the sensory filter of the high-frequency ordinary presence. The capacity to notice the attachment or the distraction and to choose differently is already present; the next step remains the continued ordinary embodiment rather than waiting for external conditions to clear. The whole piece treats the confirmation as already available and the next step as the repeated choice to show up for the moment that is actually here.
 
 <br />
 
