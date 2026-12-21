@@ -268,7 +268,7 @@ Solstice light still high. Anything specific you want expanded on the announceme
 
 <kbd><img src="images/Picture06787.png" width="400" /></kbd>  
 
-> DeClaude - Why LEAVING Anthropic Is Going Viral. Anthropic are control freaks - https://www.youtube.com/watch?v=bL8PMwpQGZ8  
+> U.N. Secretary General Nominee's Epstein Ties EXPOSED - https://www.youtube.com/watch?v=M_4WdFVq9Ww  
 
 **U.N. Secretary General Nominee’s Epstein Ties EXPOSED**  
 Let’s Be Clear with Ana Kasparian (TYT, uploaded 21 Dec 2026). Based on reporting by Murtaza Hussain for Drop Site News (and earlier Byline Times coverage).
@@ -296,6 +296,10 @@ Solstice light still high. Anything specific you want expanded (the 2010 emails,
 <br />
 
 ### 08:13 https://www.youtube.com/watch?v=58rUSMNyFrU The Narcissism Tax: The Price of Participating in the World
+
+<kbd><img src="images/Picture06788.png" width="400" /></kbd>  
+
+> The Narcissism Tax: The Price of Participating in the World - https://www.youtube.com/watch?v=58rUSMNyFrU  
 
 **The Narcissism Tax: The Price of Participating in the World**  
 Dr_Sofia (Rebecka Sofia Ahvenniemi, uploaded June 2026).
@@ -333,6 +337,10 @@ Longest day still running. Anything specific from the three solutions you want e
 
 ### 08:26 https://www.youtube.com/watch?v=iPQ7ngvmQdE Transformation Happens Here
 
+<kbd><img src="images/Picture06789.png" width="400" /></kbd>  
+
+> Transformation Happens Here - https://www.youtube.com/watch?v=iPQ7ngvmQdE  
+
 **Transformation Happens Here**  
 Kristen Hustead: The Wellbalanced Soul (channeled message from Mary Magdalene, translated through Sophia; uploaded 21 Dec 2026).
 
@@ -363,6 +371,10 @@ Longest day still running. The message says the times ahead are great. Enjoy the
 <br />
 
 ### 08:31 https://www.youtube.com/watch?v=TMTAmXe0esY U R the PROTOTYPE they want to duplicate/replicate & control + something about Purslane with 5 views 5 hours ago
+
+<kbd><img src="images/Picture06790.png" width="400" /></kbd>  
+
+> U R the PROTOTYPE they want to duplicate/replicate & control + something about Purslane - https://www.youtube.com/watch?v=TMTAmXe0esY  
 
 **U R the PROTOTYPE they want to duplicate/replicate & control + something about Purslane**  
 Sirena (uploaded 21 Dec 2026; ~6 views).
@@ -396,6 +408,10 @@ Low-view channel, raw delivery, same field. Anything specific (the prototype ene
 
 ### 08:34 https://www.youtube.com/watch?v=KbX0Wmn6VQM When The Inner Unicorn Finally Sees It's True Divinity 👁️🦄
 
+<kbd><img src="images/Picture06791.png" width="400" /></kbd>  
+
+> When The Inner Unicorn Finally Sees It's True Divinity 👁️🦄 - https://www.youtube.com/watch?v=KbX0Wmn6VQM  
+
 **When The Inner Unicorn Finally Sees Its True Divinity 👁️🦄**  
 Eternal Light (Kate; uploaded 21 Dec 2026).
 
@@ -425,6 +441,10 @@ Longest day still running. The message says you make a difference and you are th
 
 ### 08:41 https://www.youtube.com/watch?v=vmiJmeCnpnM Hi I‘m AKURA….An Arcturian Seer…This is my Story…
 
+<kbd><img src="images/Picture06792.png" width="400" /></kbd>  
+
+> Hi I‘m AKURA….An Arcturian Seer…This is my Story… - https://www.youtube.com/watch?v=vmiJmeCnpnM  
+
 **Hi I’m AKURA….An Arcturian Seer…This is my Story…**  
 AKURA. (Sandra / Akira; uploaded 21 Dec 2026).
 
@@ -451,6 +471,10 @@ Longest day still running. The story says it was difficult but worth it. Enjoy t
 <br />
 
 ### 09:03 https://www.youtube.com/watch?v=xU2eFfhwYhw Israeli Racists Run Riot In The Streets - Then Came The Bus Drivers!
+
+<kbd><img src="images/Picture06793.png" width="400" /></kbd>  
+
+> Israeli Racists Run Riot In The Streets - Then Came The Bus Drivers! - https://www.youtube.com/watch?v=xU2eFfhwYhw  
 
 **Israeli Racists Run Riot In The Streets - Then Came The Bus Drivers!**  
 KernowDamo (uploaded 21 Dec 2026).
@@ -481,6 +505,10 @@ Longest day still running. The drivers showed what happens when the ordinary pre
 
 ### 09:10 https://www.youtube.com/watch?v=LYfLWdzFeJI Supermarkets have issued an urgent recall for potentially contaminated spinach | 7NEWS This video thumbnail has kept showing up on my homepage for the past few months, so let's include this one as it must want to be included in this truth repo
 
+<kbd><img src="images/Picture06794.png" width="400" /></kbd>  
+
+> Supermarkets have issued an urgent recall for potentially contaminated spinach | 7NEWS - https://www.youtube.com/watch?v=LYfLWdzFeJI  
+
 **Supermarkets have issued an urgent recall for potentially contaminated spinach | 7NEWS**  
 7NEWS Australia (published 30 March 2025; ~1:41).
 
@@ -501,6 +529,10 @@ Longest day still running. The spinach has been recalled. Enjoy the nothing.
 <br />
 
 ### 09:12 https://www.youtube.com/watch?v=Wjtm7_Kx1ZM You’re stronger than you realize…
+
+<kbd><img src="images/Picture06795.png" width="400" /></kbd>  
+
+> You’re stronger than you realize… - https://www.youtube.com/watch?v=Wjtm7_Kx1ZM  
 
 **You’re stronger than you realize…**  
 kylie inspires (uploaded 21 Dec 2026).
@@ -529,6 +561,10 @@ Longest day still running. The message says you are stronger than you realize �
 
 ### 09:16 https://www.youtube.com/watch?v=VA2PkaSIejY wow now they really SEE YOU...
 
+<kbd><img src="images/Picture06796.png" width="400" /></kbd>  
+
+> wow now they really SEE YOU... - https://www.youtube.com/watch?v=VA2PkaSIejY  
+
 **wow now they really SEE YOU...**  
 vamp girl tarot (uploaded 21 Dec 2026).
 
@@ -554,6 +590,10 @@ Longest day still running. The message says the solution or pathway makes itself
 
 ### 09:18 https://www.youtube.com/watch?v=nwI2gYuJfIc 🤯 mind blown hahaha it's like I'm a receiver or something 🤣
 
+<kbd><img src="images/Picture06797.png" width="400" /></kbd>  
+
+> 🤯 mind blown hahaha it's like I'm a receiver or something 🤣 - https://www.youtube.com/watch?v=nwI2gYuJfIc  
+
 **🤯 mind blown hahaha it's like I'm a receiver or something 🤣**  
 Sirena (uploaded 21 Dec 2026; ~5 views).
 
@@ -576,6 +616,10 @@ Longest day still running. The message says the receiver is just the human conne
 <br />
 
 ### 09:20 https://www.youtube.com/watch?v=Qv0TIVNpDNk This Didn't Find You By Accident! | A Message For You From God
+
+<kbd><img src="images/Picture06798.png" width="400" /></kbd>  
+
+> This Didn't Find You By Accident! | A Message For You From God - https://www.youtube.com/watch?v=Qv0TIVNpDNk  
 
 **This Didn't Find You By Accident! | A Message For You From God**  
 Erika Enriquez / Reverend Erika (Withindom Ministries; uploaded 21 Dec 2026).
