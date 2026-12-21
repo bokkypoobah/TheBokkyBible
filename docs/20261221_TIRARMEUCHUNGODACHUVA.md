@@ -383,6 +383,10 @@ The earlier talks on predatory envy and on the Anna’s Archive closure supply t
 
 ### 17:18 https://www.youtube.com/watch?v=HqSe6E90kxs This Love❤️‍🔥 Will Inspire SO Many People
 
+<kbd><img src="images/Picture06769.png" width="400" /></kbd>  
+
+> This Love❤️‍🔥 Will Inspire SO Many People - https://www.youtube.com/watch?v=HqSe6E90kxs  
+
 The video is a love-message channel from **limina heart** titled “This Love❤️‍🔥 Will Inspire SO Many People.” Transcript available (the reading continues past the portion extracted below).
 
 #### Detailed extract
@@ -407,6 +411,10 @@ TIRAR MEU CHUNGO DA CHUVA continues to hold the dual sense. The original Portugu
 
 ### 17:26 https://www.youtube.com/watch?v=fAfg5OfawmE god's about to let you in.
 
+<kbd><img src="images/Picture06770.png" width="400" /></kbd>  
+
+> god's about to let you in. - https://www.youtube.com/watch?v=fAfg5OfawmE  
+
 The video is a short channelled message by **freya ray** titled “god’s about to let you in.” Transcript available.
 
 #### Detailed extract
@@ -426,6 +434,10 @@ The earlier talks on predatory envy and on information opacity supply the contra
 <br />
 
 ### 17:39 https://www.youtube.com/watch?v=Ku1bx_UAAnI YOU ARE GOD’s STAR 🌟your patience is acknowledged #tarot
+
+<kbd><img src="images/Picture06771.png" width="400" /></kbd>  
+
+> YOU ARE GOD’s STAR 🌟your patience is acknowledged #tarot - https://www.youtube.com/watch?v=Ku1bx_UAAnI  
 
 The video is a tarot reading by **Nicole Love** titled “YOU ARE GOD’s STAR 🌟your patience is acknowledged #tarot.” Transcript available.
 
@@ -449,6 +461,10 @@ It also continues the “it’s your turn” Source transmission and the Exodus 
 
 ### 17:43 https://www.youtube.com/watch?v=iaknxH20hSg Dec. 2026 Solstice Energies & Their Aftermath ∞The 9D Arcturian Council Channeled by Daniel Scranton
 
+<kbd><img src="images/Picture06772.png" width="400" /></kbd>  
+
+> Dec. 2026 Solstice Energies & Their Aftermath ∞The 9D Arcturian Council Channeled by Daniel Scranton - https://www.youtube.com/watch?v=iaknxH20hSg  
+
 The video is a channelled message from the **9D Arcturian Council** via **Daniel Scranton**, titled “Dec. 2026 Solstice Energies & Their Aftermath.” Transcript available.
 
 #### Detailed extract
@@ -468,6 +484,10 @@ It also continues the multiple-timeline and “it’s your turn” threads. The 
 <br />
 
 ### 17:45 https://www.youtube.com/watch?v=hfuw5We4WKs your stillness and reflexivity and your big-strong heart
+
+<kbd><img src="images/Picture06773.png" width="400" /></kbd>  
+
+> your stillness and reflexivity and your big-strong heart - https://www.youtube.com/watch?v=hfuw5We4WKs  
 
 The video is a reflective transmission from **LUNA & L’UNO** titled “your stillness and reflexivity and your big-strong heart.” Transcript available (the reading continues past the portion extracted below).
 
@@ -493,6 +513,10 @@ TIRAR MEU CHUNGO DA CHUVA continues to hold the dual movement. The original Port
 
 ### 17:49 https://www.youtube.com/watch?v=tsp6cEtFwT8 You're About to Experience a Love You WON'T Have to Question… Not This Time
 
+<kbd><img src="images/Picture06774.png" width="400" /></kbd>  
+
+> You're About to Experience a Love You WON'T Have to Question… Not This Time - https://www.youtube.com/watch?v=tsp6cEtFwT8  
+
 The video is a tarot/collective reading from the channel **God Message**, titled “You're About to Experience a Love You WON'T Have to Question… Not This Time.” Transcript available.
 
 #### Detailed extract
@@ -515,6 +539,10 @@ It also continues the stillness and curtains-rising sequence. The preceding fog 
 
 ### 17:53 https://x.com/BokkyPooBah/status/2134598508934320415 I had a very nice time at the Full Moon Fire Circle last night in Katoomba - I'll talk about this later. I had to come back down to Sydney after an overnight stay in Katoomba, but before leaving Katoomba this morning I managed to catch one of my regular buskers and had some a nice short chat with him. He is looking slimmer and sharper with a nice haircut and singing songs for Christmas. And happier! Someone had just bumped into the back of his car so he now has an AUD 2.5k bill from the mechanic, and he showed me the cuts and sores on his hands and arms from attending to his rear bumper bar. I came back to Sydney to try arranging some things before business shut down for the Christmas period. Mission accomplished, and I can now relax after a few hectic days
 
+<kbd><img src="images/Picture06775.png" width="400" /></kbd>  
+
+> Full moon fire circle - https://x.com/BokkyPooBah/status/2134598508934320415  
+
 The post is the closing frame of yesterday’s Katoomba thread: “Full moon fire circle,” with the short video of the gathering itself.[](<https://x.com/i/status/2134598508934320415>)
 
 What you add around it is the ordinary circuit that follows. Overnight stay, then the morning catch of one of the regular buskers before the drive back down. He is thinner, sharper, hair cut, singing Christmas songs, and visibly happier. The same encounter also surfaces the practical friction: the rear bumper has been hit, the mechanic’s bill is AUD 2.5k, and the hands and arms carry the cuts and sores from working on it. Then the return to Sydney, the arrangements completed before the Christmas shutdown, and the explicit permission to relax after the hectic stretch.
@@ -528,6 +556,10 @@ Mission accomplished on the Sydney side, and the explicit “can now relax” is
 <br />
 
 ### 18:07 https://www.youtube.com/watch?v=oXbI59XYfUs The Antisemitism Royal Commission on freedom of speech
+
+<kbd><img src="images/Picture06776.png" width="400" /></kbd>  
+
+> The Antisemitism Royal Commission on freedom of speech - https://www.youtube.com/watch?v=oXbI59XYfUs  
 
 The video is an analysis by **Constitutional Clarion** titled “The Antisemitism Royal Commission on freedom of speech.” Transcript available (the discussion continues past the portion extracted below).
 
