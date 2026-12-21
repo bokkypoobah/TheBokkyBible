@@ -149,6 +149,10 @@ The solstice timing noted in the video also rhymes with the Full Moon Fire Circl
 
 ### 09:56 https://www.youtube.com/watch?v=Pp4ZHPL3z9c you make people believe in magic again
 
+<kbd><img src="images/Picture06761.png" width="400" /></kbd>  
+
+> you make people believe in magic again - https://www.youtube.com/watch?v=Pp4ZHPL3z9c  
+
 The video is a tarot / channel reading from **Sarah’s Oracle** titled “you make people believe in magic again.” Transcript available.
 
 #### Detailed extract
@@ -175,6 +179,10 @@ Not everyone gets access; the reading is clear on boundaries. The ones who do �
 
 ### 10:00 https://www.youtube.com/watch?v=W6wrev4IMW8 IT'S IN GOD'S HANDS
 
+<kbd><img src="images/Picture06762.png" width="400" /></kbd>  
+
+> IT'S IN GOD'S HANDS - https://www.youtube.com/watch?v=W6wrev4IMW8  
+
 The video is a tarot / spiritual guidance reading from **Freya Ray Angel Energy** titled “IT’S IN GOD’S HANDS.” Transcript available.
 
 #### Detailed extract
@@ -196,6 +204,10 @@ The “do nothing” heading from Katoomba into Sydney this morning is itself a 
 <br />
 
 ### 10:04 https://www.youtube.com/watch?v=D8-K1hP6s3c A message from your Atlantean past and future
+
+<kbd><img src="images/Picture06763.png" width="400" /></kbd>  
+
+> A message from your Atlantean past and future - https://www.youtube.com/watch?v=D8-K1hP6s3c  
 
 The video is from **Cyber Witch** (Orlee Stewart) titled “A message from your Atlantean past and future.” Transcript available (the reading continues past the portion extracted below).
 
@@ -220,6 +232,10 @@ The reading’s note that the earth is withdrawing support from coercive or addi
 <br />
 
 ### 13:35 https://www.youtube.com/watch?v=PYDrFbcUCO0 for the ONES who chose to remember... IT'S YOUR TURN (transmission from SOURCE)
+
+<kbd><img src="images/Picture06764.png" width="400" /></kbd>  
+
+> for the ONES who chose to remember... IT'S YOUR TURN (transmission from SOURCE) - https://www.youtube.com/watch?v=PYDrFbcUCO0  
 
 The video is a transmission from **Cortnie Kairos** channeling “Zero” (Source consciousness), titled “for the ONES who chose to remember... IT’S YOUR TURN (transmission from SOURCE).” Transcript available.
 
