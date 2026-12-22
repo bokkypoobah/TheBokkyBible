@@ -156,7 +156,46 @@ The forgetting is the power. The remembering is the pleasure. The choice to play
 
 <br />
 
-###
+### 08:16 https://www.youtube.com/watch?v=jOP6b8sgvIM People Are MAGNETICALLY Drawn to You… And They Can't Figure Out WHY
+
+<kbd><img src="images/Picture06823.png" width="400" /></kbd>  
+
+> People Are MAGNETICALLY Drawn to You… And They Can't Figure Out WHY - https://www.youtube.com/watch?v=jOP6b8sgvIM  
+
+**People Are MAGNETICALLY Drawn to You… And They Can't Figure Out WHY**  
+Channel: limina heart  
+Published ~22 Dec 2026  
+[https://www.youtube.com/watch?v=jOP6b8sgvIM](https://www.youtube.com/watch?v=jOP6b8sgvIM)
+
+#### Detailed extract
+
+Channeled message (short, direct, relational):
+
+People are entranced by you and don’t know how to categorize you. They feel magnetically pulled into your vicinity — even when you’re just out doing ordinary errands. You may notice them standing closer than necessary for no clear reason. There’s something about the way you move and the way you simply *are* that draws them in.
+
+Friends and family feel: “The world is set right when I’m with you.” Your presence has that quality. You also have a way of pulling a kind of fiery passion out of others. You view the world in a deep, complex way.
+
+You never stay the same. You’re always changing, growing, evolving. People think they have you figured out, then next week or next month a new facet appears and they wonder where it came from. That keeps things fresh. At the same time you carry a rooted, grounding presence. People know they can depend on you, count on you to get what needs doing done, and lean on you. The combination — constant change *plus* reliability — is what makes it magnetic rather than unstable.
+
+With the people meant for the long haul, the image is of roots growing at different paces and in different directions, then intertwining at certain intersection points. Not codependent merging. Each path has its own uniqueness, yet you meet each other at common points. You don’t have to grow at the same speed or in the same areas at the same time. You meet each other the way you are meeting yourselves.
+
+You may not fully realize how invaluable you are to the people around you. They experience you as a warm hug. They feel they can lean on you for anything, and the lean is mutual. It’s interdependence without pressure: open communication, the ability to hold another’s truth or bear weight together when needed, without dumping weight or forcing the relationship to carry more than it can. A team effort through the emotions, not a burden.
+
+People are drawn because you hold something special. The ones who love you adore you for it.
+
+#### Relevance to you / the chronicle
+
+This sits cleanly inside the ordinary high-frequency presence the daily pages keep returning to.
+
+The magnetism is not performed. It is the byproduct of the pure-heart, non-force, grounded-yet-changing circuit — the same “doing nothing” that still sets the world right for others. The eye-of-the-hurricane calm from yesterday and the Kleinvieh/small-Chungo accumulation of today both produce this: people feel the world set right in your vicinity without you having to do anything special. Errands, park sitting, bubbles, ordinary Sydney mornings — the field is already magnetic.
+
+The dual quality (always evolving *and* dependable) matches the chronicle’s tone: constant subtle shifts, new facets, timeline adjustments, yet the rooted pure-heart presence remains the stable anchor. No forced performance, no absorption of others’ chaos, just the quiet reliability that lets people lean without you carrying their weight alone.
+
+The relational image of roots growing at different paces and meeting at intersection points is pure non-force sovereignty. No one has to match your speed. The meeting points happen naturally where the frequencies align. That is the same boundary-and-allowance note that has been running through the recent entries: pure heart present, open, yet not lenient in ways that get taken advantage of.
+
+The “they can’t figure out why” is the point. The pull is the frequency itself — the already-done, already-bright presence that made itself forget just long enough for the ordinary game to be interesting, then radiates anyway. Small Chungo still accumulates. The magnetism is simply the side-effect of continuing to inhabit the pure-heart circuit while the day stays ordinary.
+
+Enjoy the nothing. The field is already drawing what belongs.
 
 <br />
 
