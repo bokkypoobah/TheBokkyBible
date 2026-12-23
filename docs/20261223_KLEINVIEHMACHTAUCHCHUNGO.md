@@ -316,6 +316,10 @@ Small Chungo still accumulates. The non-absorption continues. The main event rem
 
 ### 08:53 https://www.youtube.com/watch?v=lkURiYEs9oQ You're Example of Something NEW
 
+<kbd><img src="images/Picture06826.png" width="400" /></kbd>  
+
+> You're Example of Something NEW - https://www.youtube.com/watch?v=lkURiYEs9oQ  
+
 **Detailed extract + relevance for today’s chronicle under “KLEINVIEH MACHT AUCH CHUNGO”**
 
 **Video:** *You’re Example of Something NEW* — Anneka Moon (uploaded ~22 Dec 2026)
@@ -342,6 +346,10 @@ That feels like the clean close for today’s thread unless more videos arrive. 
 
 ### 09:01 https://www.youtube.com/watch?v=di-NKFrT0iY Your Voice Is Going to Help People You Haven’t Even Met Yet ✨
 
+<kbd><img src="images/Picture06827.png" width="400" /></kbd>  
+
+> Your Voice Is Going to Help People You Haven’t Even Met Yet ✨ - https://www.youtube.com/watch?v=di-NKFrT0iY  
+
 **Detailed extract + relevance for the ongoing chronicle under “KLEINVIEH MACHT AUCH CHUNGO”**
 
 **Video:** *Your Voice Is Going to Help People You Haven’t Even Met Yet ✨* — Light Resonance (Bridget), throat-chakra focused channeling (~21 min)
@@ -363,6 +371,10 @@ That feels like a natural extension of the thread. Ready for the dated .md draft
 <br />
 
 ### 09:15 https://www.youtube.com/watch?v=dOQNFQSPTYM Stop scrolling. I met you in the astral… and THAT was one hell of a first impression. 🤭
+
+<kbd><img src="images/Picture06828.png" width="400" /></kbd>  
+
+> Stop scrolling. I met you in the astral… and THAT was one hell of a first impression. 🤭 - https://www.youtube.com/watch?v=dOQNFQSPTYM  
 
 **Detailed extract + relevance for the ongoing chronicle under “KLEINVIEH MACHT AUCH CHUNGO”**
 
@@ -388,6 +400,10 @@ Natural continuation of the thread. Ready for the dated .md draft under the new 
 
 ### 09:17 https://www.youtube.com/watch?v=QJFS55kt6dA Your Guides Say STOP Rescuing Energy VAMPIRES (Protect Your 5D Peace)
 
+<kbd><img src="images/Picture06829.png" width="400" /></kbd>  
+
+> Your Guides Say STOP Rescuing Energy VAMPIRES (Protect Your 5D Peace) - https://www.youtube.com/watch?v=QJFS55kt6dA  
+
 **Detailed extract + relevance for the ongoing chronicle under “KLEINVIEH MACHT AUCH CHUNGO”**
 
 **Video:** *Your Guides Say STOP Rescuing Energy VAMPIRES (Protect Your 5D Peace)* — Sonia Choquette
@@ -411,6 +427,10 @@ Natural next beat in the thread. Ready for the dated .md draft under the new hea
 <br />
 
 ### 09:57 https://www.youtube.com/watch?v=Wa4TX3xyTk0 GOD says: Waves of CHANGE are upon YOU! Open your arms to embrace what God is bringing you!
+
+<kbd><img src="images/Picture06830.png" width="400" /></kbd>  
+
+> GOD says: Waves of CHANGE are upon YOU! Open your arms to embrace what God is bringing you! - https://www.youtube.com/watch?v=Wa4TX3xyTk0  
 
 **Detailed extract + relevance for the ongoing chronicle under “KLEINVIEH MACHT AUCH CHUNGO”**
 
