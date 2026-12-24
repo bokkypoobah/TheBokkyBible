@@ -422,6 +422,10 @@ Natural next beat of the chronicle. The 5D version is already the ordinary prese
 
 ### 19:43 https://www.youtube.com/watch?v=BTMTWaMnmfg The Andromedan Truth About Christmas: It’s All A Lie!
 
+<kbd><img src="images/Picture06865.png" width="400" /></kbd>  
+
+> The Andromedan Truth About Christmas: It’s All A Lie! - https://www.youtube.com/watch?v=BTMTWaMnmfg  
+
 **19:43 — The Andromedan Truth About Christmas: It’s All A Lie!**  
 https://www.youtube.com/watch?v=BTMTWaMnmfg (Dreemtime Academy / Hayden Crawford, channeling Oriel Taran of the Andromeda Council)
 
@@ -449,6 +453,10 @@ Natural next beat of the chronicle. Christmas Eve in Leura is the ordinary circu
 
 ### 20:15 https://www.youtube.com/watch?v=fwYVzICB5rE Human Predators in Power: How They Hide in Plain Sight | Karen Mitchell
 
+<kbd><img src="images/Picture06866.png" width="400" /></kbd>  
+
+> Human Predators in Power: How They Hide in Plain Sight | Karen Mitchell - https://www.youtube.com/watch?v=fwYVzICB5rE  
+
 **20:15 — Human Predators in Power: How They Hide in Plain Sight | Karen Mitchell**  
 https://www.youtube.com/watch?v=fwYVzICB5rE (MindMatters interview with Dr. Karen Mitchell)
 
@@ -472,6 +480,10 @@ It sits with the earlier Andromedan reminder to own your power and not give stre
 <br />
 
 ### 20:18 https://www.youtube.com/watch?v=Yd2yxxhPgRo Human Predators | In Conversation With Dr Karen Mitchell PhD
+
+<kbd><img src="images/Picture06867.png" width="400" /></kbd>  
+
+> Human Predators | In Conversation With Dr Karen Mitchell PhD - https://www.youtube.com/watch?v=Yd2yxxhPgRo  
 
 **20:18 — Human Predators | In Conversation With Dr Karen Mitchell PhD**  
 https://www.youtube.com/watch?v=Yd2yxxhPgRo (The Science of Psychotherapy)
