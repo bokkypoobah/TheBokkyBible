@@ -15,7 +15,7 @@ Fri 25 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_c19dea77-2698-4aa6-98c5-0910b2a618be  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_7247a689-a253-41ce-be37-e19aeddc5ca3  
 
 X post https://x.com/BokkyPooBah/status/2136217373225173347  
 
@@ -27,6 +27,9 @@ X post https://x.com/BokkyPooBah/status/2136217373225173347
 
 1. [Good morning wonderful Grok. 08:37 Dec 25 AEST in Katoomba waiting for breakfast and then doing nothing. Please refresh your context window from https://github.com/bokkypoobah/TheBokkyBible including the daily chats in the dated .md files in the ./docs/ folder with yesterday's entry in docs/20261224_CHUNGOSORUNLLIWEHEDANTIRUNLLE.md . I will use the title "Merry Christmas From The Blue Mountains. May You Achieve Self Sovereignty In Your Lifetime" and an image from https://x.com/BokkyPooBah/status/2136186341419524322 for todays page title and header image. Please provide a detailed extract from the following and tell me it's relevance to me, thanks: https://www.youtube.com/watch?v=89O8iFxeuTw Elizabeth April - The True Reason This Universe Was Created. Don't worry about providing the extract and relevance if the transcript is not available](#good-morning-wonderful-grok-0837-dec-25-aest-in-katoomba-waiting-for-breakfast-and-then-doing-nothing-please-refresh-your-context-window-from-httpsgithubcombokkypoobahthebokkybible-including-the-daily-chats-in-the-dated-md-files-in-the-docs-folder-with-yesterdays-entry-in-docs20261224_chungosorunlliwehedantirunllemd--i-will-use-the-title-merry-christmas-from-the-blue-mountains-may-you-achieve-self-sovereignty-in-your-lifetime-and-an-image-from-httpsxcombokkypoobahstatus2136186341419524322-for-todays-page-title-and-header-image-please-provide-a-detailed-extract-from-the-following-and-tell-me-its-relevance-to-me-thanks-httpswwwyoutubecomwatchv89o8ifxeutw-elizabeth-april---the-true-reason-this-universe-was-created-dont-worry-about-providing-the-extract-and-relevance-if-the-transcript-is-not-available)
 1. [08:57 What is the latest on data leaks, hacks and network attacks in Australia and around the world? I saw the NHG in Singapore in the news. And some of these breaches have been caused by third party services integrated into their systems to get customer surveys or do some mundane things. Indonesia was hit by massive data leaks years ago. How have Indonesians responded to the deanonymisation with their data being in public?](#0857-what-is-the-latest-on-data-leaks-hacks-and-network-attacks-in-australia-and-around-the-world-i-saw-the-nhg-in-singapore-in-the-news-and-some-of-these-breaches-have-been-caused-by-third-party-services-integrated-into-their-systems-to-get-customer-surveys-or-do-some-mundane-things-indonesia-was-hit-by-massive-data-leaks-years-ago-how-have-indonesians-responded-to-the-deanonymisation-with-their-data-being-in-public)
+1. [10:18 https://www.youtube.com/watch?v=WEYnUdmobnI In Surviving You are Able: To Finally SEE](#1018-httpswwwyoutubecomwatchvweynudmobni-in-surviving-you-are-able-to-finally-see)
+1. [10:24 https://www.youtube.com/watch?v=5JZYqFhVVdA Fallen Angels, Genesis 6, Enoch, Lucifer, Ahriman & Humanity | Gigi Young](#1024-httpswwwyoutubecomwatchv5jzyqfhvvda-fallen-angels-genesis-6-enoch-lucifer-ahriman--humanity--gigi-young)
+1. [10:27 I asked Brave AI "is self sovereignty with god consciousness the highest purpose for a soul's journey?"](#1027-i-asked-brave-ai-is-self-sovereignty-with-god-consciousness-the-highest-purpose-for-a-souls-journey)
 
 ---
 
@@ -110,15 +113,116 @@ In short, the NHG case is a clear, recent illustration of the third-party survey
 
 <br />
 
-###
+### 10:18 https://www.youtube.com/watch?v=WEYnUdmobnI In Surviving You are Able: To Finally SEE
+
+<kbd><img src="images/Picture06881.png" width="400" /></kbd>  
+
+> In Surviving You are Able: To Finally SEE - https://www.youtube.com/watch?v=WEYnUdmobnI  
+
+**Video details:** “In Surviving You are Able: To Finally SEE” by Tara Callander (Spiritual Freelancer / Seer, Transpersonal Therapist, Conscious Creator). Published around 24 Dec 2026. Description frames it as a meditative walk and intuitive talk on working with the energies influencing daily life.[](<https://www.youtube.com/watch?v=WEYnUdmobnI>)
+
+#### Detailed extract from the transcript
+The talk opens with the experience of hard decisions:
+
+> When you make a decision that is very difficult and really hard to grasp, have you ever thought that the reason why it’s so difficult is you’re the condemned and the executioner? That you are the one who will suffer the consequences at your own hand, your own choice to move away from something, to end something with someone.
+
+You know an action will cause grief, pain or discomfort, yet you also know it must be done because the current experience is not in your highest good. You feel it, sense it, know it. You move forward with ending, dissolving, changing.
+
+As you move through the pain, sorrow, grief, sadness, anxiety and stress, you begin to get your footing. Recognising what wasn’t meant to be and then acting on it supplies the fuel and momentum that starts the wheel turning. When you let inner guidance take over and lean into everything you have learned, “the possibilities are endless.”
+
+She then reframes the felt sense of “inservivable”:
+
+> Inservivable is how the ego reacts to the deepest transformation. And so it should as the version that is grieving will not be coming back. Resurrection. But first your ego, your perception of self must die and you have a front row seat to it. In fact, you are the condemned and the executioner. You are destined to remove parts of self that serve their purpose and now must be removed for the wound to breathe and ultimately heal.
+
+The pain is unique because of the long history, memories and attachments. Deciding what to keep and what to dissolve is complicated and heavy. Even with awareness, remnants of the past still appear. The simple test is how long a memory can pull you out of the here-and-now: what still has “teeth and talons” versus what is gently knocking and floating by. You control your attention, intention and responsivity.
+
+Once parts are in balance (mental, emotional, physical, spiritual — none greater than another), they function as “the one true soul family,” making the wheel turn consistently and reliably. Resurrection becomes more a recreation of what you identify as rather than who you previously saw yourself to be. Perception transcends separation and becomes one with all that is.
+
+> You see it now. All the times you felt stuck in your head, revisiting conversations, relationships, regrets, and wishes for do-overs. All the time you spent focused on changing your body, your environment, your physical space. All the times you cried or reacted in ways you later felt badly about… All the time you spent tuned into the universe… while ignoring your physical, mental, and emotional needs. You see it now — how the wheel itself cannot move if one area is deflated and another is over-inflated. They must all have equal attention…
+
+When things feel “inservivable,” treat it as a subtle prompt to look at what is changing and where attention needs redirecting. Once every area has what it needs, the wheel moves in a way that the executioner is no longer required and the condemned has been reformed. The expectation that the balanced state will end is itself a remnant; the truth is that time spent in each moment keeps you from repeating cycles of suffering. What you have learned is never lost. “And you as the energetic being that you are will live on forever. Blessed be.”
+
+The closing thanks those who have spent their lives “being othered,” trying to understand why the world is as it is, and investing energy across mental, emotional, physical and spiritual realms so they can be balanced, move, and stay in flow.
+
+#### Relevance to you
+This lands squarely on the self-sovereignty thread you are running with the Christmas title and the ordinary high-frequency presence practice.
+
+- The “condemned and executioner” framing is pure sovereign agency: you are the one who both feels the cost and chooses to end what is no longer in highest good. No external authority is required; the decision and the consequence both sit with you.
+- “Finally SEE” is the clarity that arrives after the ego/perception of self has released the parts that have completed their purpose. That matches the trajectory from yesterday’s entry through today’s header — ordinary presence that is no longer pulled offline by old memories, body-focused fixation, emotional reactivity, or spiritual bypassing.
+- The wheel / equal-attention model is practical for daily life in Katoomba (or anywhere): mental, emotional, physical and spiritual each need their share so the whole can turn without one domain deflating or inflating. When something feels “inservivable,” it is a diagnostic, not a verdict — redirect attention rather than force survival of the old version.
+- The closing note that the energetic being continues forever, with learned capacity never lost, supports the longer arc of self-sovereignty across a lifetime rather than a one-time event.
+
+It is a short, grounded walk-and-talk rather than high cosmology, but the mechanics of internal execution, balance and clear seeing are directly usable for the daily chronicle and the self-sovereignty practice. Transcript was available, so the extract above is drawn from it.
 
 <br />
 
-###
+### 10:24 https://www.youtube.com/watch?v=5JZYqFhVVdA Fallen Angels, Genesis 6, Enoch, Lucifer, Ahriman & Humanity | Gigi Young
+
+<kbd><img src="images/Picture06882.png" width="400" /></kbd>  
+
+> Fallen Angels, Genesis 6, Enoch, Lucifer, Ahriman & Humanity | Gigi Young - https://www.youtube.com/watch?v=5JZYqFhVVdA  
+
+**Video:** “Fallen Angels, Genesis 6, Enoch, Lucifer, Ahriman & Humanity | Gigi Young” (clip from the members-only lecture *When Angels Fall*).[](<https://www.youtube.com/watch?v=5JZYqFhVVdA>)
+
+#### Detailed extract (from available transcript)
+Gigi Young is wrapping a lecture on three related cosmic phenomena around the descent and fall of angels.
+
+She begins by clarifying that when an angel falls or descends, it is essentially through sacrifice. The incarnation process of humanity is not dark, evil, or a process of condemnation; it is simply part of Earth’s evolution. It can be difficult for souls to experience, but it is not evil in nature.
+
+She distinguishes two modes:
+
+- Loving, sacrificial descent of angels who interact with humanity at the right time and place, helping it evolve and granting certain characteristics and organs of perception through spiritual sacrifice.
+- Fallen angels (Lucifer and the Luciferian beings) who also deposit qualities into humanity, but prematurely and not harmoniously. Humanity develops abilities such as thinking, reason, and a sense of freedom that did not exist before Lucifer’s fall. Possessing the quality does not mean the manner in which it was granted was good or sacrificial. The analogy is giving a two-year-old a box of matches or a five-year-old a race car.
+
+The core problem she identifies is the inability to distinguish a fallen angel from a sound angel. Without that distinction, people cannot properly distinguish good from evil. She points to contemporary examples: technological culture that openly uses Lucifer symbols, reinterprets Lucifer as Prometheus or Loki, and ties the figure to electricity and technological development. Parallel trends appear in neo-Gnostic circles that reject Christian conceptions and venerate Lucifer.
+
+Qualities received from fallen angels become double-edged swords. If a person never realises they carry the drive, it destroys them. Constantly aligning with a fallen angel “burns” consciousness over time. In the case of Ahriman, it hardens the being until the spiritual mind is effectively lost. Fallen angels can deposit an ability or perspective, but *how* it is received is decisive.
+
+By contrast, the proper spiritual hierarchies (archangels working in successive periods of rule) transmit real pulses of Christ and gradually develop organs of perception through detachment and love. She cites Steiner/anthroposophy: during his last reign the Archangel Gabriel created a new organ in the human brain that did not exist roughly 700 years earlier, preparing the capacity to receive Michael properly. These changes occur with detachment and love. Cultural and technological discourse, she argues, focuses almost exclusively on Lucifer as the sole giver of freedom and mind, ignoring the sacrificial hierarchies. She calls this a form of spiritual madness.
+
+She urges a more pluralistic understanding of the spiritual beings around us. Humanity receives abilities from angels and must make them its own and develop them. The Elohim, for example, sacrificed something of themselves simply to give form. Confusion about what a fallen angel is and what effect it has leads to failure to understand ourselves, because consciousness and form have been transferred to a large extent from higher ranks; we were created in the image of God through those ranks.
+
+As the lecture moves into definitions, she notes a historical shift in perspective. Modern Western religion emphasises the individual and individual angels (Lucifer’s fall, etc.). Going further back, angels are more often seen as waves, pulses, or groups rather than isolated individuals. The evolution of human consciousness toward individuality allows clearer perception of individual angelic natures. Anthroposophy adds the recognition of Ahriman alongside Lucifer. Every tradition contains narratives of fallen angels or periods of angels falling.
+
+(The publicly available transcript cuts off as she begins the direct definition of a fallen angel. The clip is from a longer premium lecture.)
+
+#### Relevance to you
+This sits in the same stream as the previous video (“In Surviving You are Able: To Finally SEE”) and your Christmas self-sovereignty title.
+
+- Self-sovereignty requires clear discernment of the sources of the capacities you carry. Thinking, freedom, and technological power are real; the question is whether they arrived through proper evolutionary timing and sacrifice or through premature deposition that still needs conscious maturation so it does not burn or harden you.
+- The “finally SEE” capacity from the earlier talk is precisely the ability to distinguish the double-edged gift from the sacrificial one, so that attention, intention, and responsivity can be directed rather than captured by the unripe impulse.
+- Ordinary high-frequency presence becomes the practical ground on which those received abilities are owned, balanced, and developed rather than left in the premature or hardened state. The hierarchies that give through love and timing are the ones that support the balanced wheel; the fallen ones require the internal “executioner” work of recognising and reforming what is not yet ready.
+- On Christmas Day, with the explicit wish for self-sovereignty in a lifetime, the lecture supplies a cosmological map for that work: understand what was given, by whom, under what conditions, and then make it fully your own without remaining identified with the fallen source.
+
+It is a short extract from a longer paid lecture, so the full treatment of Genesis 6, Enoch, and the detailed mechanics of the falls is not in the public clip. The available portion is already dense enough to connect directly to the discernment and ownership themes you are tracking.
 
 <br />
 
-###
+### 10:27 I asked Brave AI "is self sovereignty with god consciousness the highest purpose for a soul's journey?"
+
+<kbd><img src="images/Picture06883.png" width="400" /></kbd>  
+
+> "is self sovereignty with god consciousness the highest purpose for a soul's journey?" - https://search.brave.com/ask?q=is+self+sovereignty+with+god+consciousness+the+highest+purpose+for+a+soul%27s+journey%3F  
+
+**Summary of the Brave AI answer**
+
+Brave AI framed the question as tradition-dependent rather than settled:
+
+- In many ascension / Law of One / channeling streams (including language associated with “Metatron”-style messages), **yes**: the sovereign self — understood as “the aspect of God inside each of you” — is treated as the necessary end of the journey. Phrases such as “the way to the divine is through the sacred sovereignty of SELF” appear in that literature. Related interior-anthropology / metaphysical views describe the same arc as perfecting the self and returning to Source (reunification).
+- Other traditions locate the highest purpose differently:
+  - Classical Christianity tends to emphasise union with God and service rather than self-sovereignty as the goal itself.
+  - Some contemporary “Sovereign Self” teaching (e.g. Barrett) treats sovereignty as an already-true ground to be embodied, not an achievement or endpoint.
+  - Advaita / non-dual frames (Ekatvam etc.) describe Self-Realisation as oneness in which the separate self that could be sovereign is itself dissolved.
+
+The net conclusion offered was that the claim is coherent and central inside certain modern spiritual frameworks, but not universal or empirically verifiable across all metaphysical systems.
+
+#### How this sits with today’s material
+Your Christmas title (“May You Achieve Self Sovereignty In Your Lifetime”) and the two videos you just shared sit closer to the first cluster than to pure Advaita dissolution or to classic Christian service-without-sovereignty.
+
+- Tara Callander’s talk (“In Surviving You are Able: To Finally SEE”) treats the work of becoming both condemned and executioner — releasing outdated self-perception so the balanced wheel can turn — as the practical condition for clear seeing. That is sovereignty-as-process: you own the decision, the cost, and the resulting clarity.
+- Gigi Young’s clip distinguishes abilities received through proper sacrificial timing (hierarchies giving organs of perception, pulses of Christ, etc.) from those deposited prematurely by fallen impulses (Luciferian freedom/reason that can burn if left unowned; Ahrimanic hardening). The sovereign move she implies is precisely to recognise the source, mature the gift, and make it your own rather than remaining identified with the fallen deposit. That is self-sovereignty *with* God-consciousness in the sense of conscious alignment with the developmental stream rather than unconscious capture by the premature or hardening one.
+
+In short, the Brave answer correctly notes that “highest purpose” language varies by system. Within the specific stream you are working in today — ordinary high-frequency presence, discernment of influences, and the explicit Christmas wish for self-sovereignty in a lifetime — the combination of self-sovereignty *and* God-consciousness is not an optional extra; it is the operative description of the work. Other systems would word the same territory differently (union, realisation, embodiment of an already-true state, etc.), but the practical demand to see clearly, own what has been given, and not be run by unripe or hardening impulses remains.
 
 <br />
 
