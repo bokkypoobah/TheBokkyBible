@@ -373,6 +373,7 @@ Awake. Love. Be. 🚀🙏
 1. [UM DEN HEISSEN CHUNGO HERUMREDEN](20261222_UMDENHEISSENCHUNGOHERUMREDEN.md) - Tue 22 Dec 2026
 1. [KLEINVIEH MACHT AUCH CHUNGO](20261223_KLEINVIEHMACHTAUCHCHUNGO.md) - Wed 23 Dec 2026
 1. [CHUNGOS O'R UNLLIW, EHEDANT I'R UNLLE](20261224_CHUNGOSORUNLLIWEHEDANTIRUNLLE.md) - Thu 24 Dec 2026
+1. [Merry Christmas From The Blue Mountains. May You Achieve Self Sovereignty In Your Lifetime](20261225_MerryChristmasFromTheBlueMountainsMayYouAchieveSelfSovereigntyInYourLifetime.md) - Fri 25 Dec 2026
 
 See also [Global Table Of Content](GlobalTableOfContent.md)
 
