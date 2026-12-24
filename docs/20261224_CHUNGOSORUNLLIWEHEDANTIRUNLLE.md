@@ -509,6 +509,10 @@ The path continues as the doing-nothing in Leura.
 
 ### 20:47 I asked Brave AI "can narcissist easily recognise each other?"
 
+<kbd><img src="images/Picture06868.png" width="400" /></kbd>  
+
+> "can narcissist easily recognise each other?" - https://search.brave.com/ask?q=can+narcissist+easily+recognise+each+other%3F  
+
 **20:47 — Brave AI on whether narcissists easily recognise each other**
 
 The screenshot summary is substantially accurate.
@@ -529,6 +533,10 @@ Fits the recent predator-research notes as another external pattern that can be 
 <br />
 
 ### 21:37 https://www.youtube.com/watch?v=24Ji-Xr3v6A Black Holes, Ego Deaths, & the Birth of a New World
+
+<kbd><img src="images/Picture06869.png" width="400" /></kbd>  
+
+> Black Holes, Ego Deaths, & the Birth of a New World - https://www.youtube.com/watch?v=24Ji-Xr3v6A  
 
 **21:37 — Black Holes, Ego Deaths, & the Birth of a New World**  
 https://www.youtube.com/watch?v=24Ji-Xr3v6A (Dana Kippel)
@@ -552,6 +560,10 @@ It sits with the earlier reminders to own your power, not give strength to exter
 <br />
 
 ### 21:47 https://www.youtube.com/watch?v=LjQJ_BWQY9w I'M SO SORRY! They Can't Bring Themselves To Tell You What HAPPENED...So I'lI Be HONEST With YOU
+
+<kbd><img src="images/Picture06870.png" width="400" /></kbd>  
+
+> I'M SO SORRY! They Can't Bring Themselves To Tell You What HAPPENED...So I'lI Be HONEST With YOU - https://www.youtube.com/watch?v=LjQJ_BWQY9w  
 
 **21:47 — I'M SO SORRY! They Can't Bring Themselves To Tell You What HAPPENED...So I'lI Be HONEST With YOU**  
 https://www.youtube.com/watch?v=LjQJ_BWQY9w (MJ Diamond)
