@@ -15,7 +15,7 @@ Fri 25 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_c646a9c8-b3dc-4739-b67b-f897da1b3f36  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_a8b419f3-5d4b-4d25-a478-675b6ad1cd61  
 
 X post https://x.com/BokkyPooBah/status/2136217373225173347  
 
@@ -54,6 +54,8 @@ X post https://x.com/BokkyPooBah/status/2136217373225173347
 1. [18:08 https://www.youtube.com/watch?v=9Fi-5Km6OYQ They Tried to PROVOKE You To Interrupt Your BLESSINGS!](#1808-httpswwwyoutubecomwatchv9fi-5km6oyq-they-tried-to-provoke-you-to-interrupt-your-blessings)
 1. [18:39 https://www.youtube.com/watch?v=LivncYa_lYw The Akashic Records Call JANUARY a “Collective Collapse”](#1839-httpswwwyoutubecomwatchvlivncya_lyw-the-akashic-records-call-january-a-collective-collapse)
 1. [19:08 What a lovely message for Christmas](#1908-what-a-lovely-message-for-christmas)
+1. [20:01 https://www.youtube.com/watch?v=xlHW_wyJI34 Scared You Can't Pay Your Bills? Watch This](#2001-httpswwwyoutubecomwatchvxlhw_wyji34-scared-you-cant-pay-your-bills-watch-this)
+1. [23:25 https://www.youtube.com/watch?v=7U8Q7RDL3Q4 Sonia Choquette - When You're the ONLY Awakened One in Your Family (6 5D Tools From Your GUIDES)](#2325-httpswwwyoutubecomwatchv7u8q7rdl3q4-sonia-choquette---when-youre-the-only-awakened-one-in-your-family-6-5d-tools-from-your-guides)
 
 ---
 
@@ -536,6 +538,10 @@ Take what lands. The message frames the work already done as having turned the f
 
 ### 14:18 https://www.youtube.com/watch?v=5zIm5rrN2cs Suddenly, Everything Will Start Happening So Fast… You Won't Be Able To Keep Up with 222 views 1h ago
 
+<kbd><img src="images/Picture06891.png" width="400" /></kbd>  
+
+> Suddenly, Everything Will Start Happening So Fast… You Won't Be Able To Keep Up - https://www.youtube.com/watch?v=5zIm5rrN2cs  
+
 **Video:** “Suddenly, Everything Will Start Happening So Fast… You Won't Be Able To Keep Up” by Kels. (published today, 25 Dec 2026).[](<https://www.youtube.com/watch?v=5zIm5rrN2cs>)
 
 #### Detailed extract from the transcript and description
@@ -567,6 +573,10 @@ Take what resonates. The video is clear about its Christian frame and its invita
 
 ### 14:31 https://www.youtube.com/watch?v=e60jHv6Kq1U White House Bribe to IRGC Exposed — Iran's Backchannel Bombshell | Pepe Escobar
 
+<kbd><img src="images/Picture06892.png" width="400" /></kbd>  
+
+> White House Bribe to IRGC Exposed — Iran's Backchannel Bombshell | Pepe Escobar - https://www.youtube.com/watch?v=e60jHv6Kq1U  
+
 **Video:** “White House Bribe to IRGC Exposed — Iran's Backchannel Bombshell | Pepe Escobar” on Eurasia Dispatch (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=e60jHv6Kq1U>)
 
 #### Detailed extract from the transcript and description
@@ -594,6 +604,10 @@ This is a sharp shift from the Christmas sequence of spiritual and self-sovereig
 <br />
 
 ### 15:27 https://www.youtube.com/watch?v=b1pvvjYpAhI THIS FINDS YOU ON CHRISTMAS EVE 🧑🏻‍🎄 You’re about to make moves…
+
+<kbd><img src="images/Picture06893.png" width="400" /></kbd>  
+
+> THIS FINDS YOU ON CHRISTMAS EVE 🧑🏻‍🎄 You’re about to make moves… - https://www.youtube.com/watch?v=b1pvvjYpAhI  
 
 **Video:** “THIS FINDS YOU ON CHRISTMAS EVE You're about to make moves…” by kylie inspires (published today, 25 Dec 2026).[](<https://www.youtube.com/watch?v=b1pvvjYpAhI>)
 
@@ -625,6 +639,10 @@ The commercial element (Dreamlife Catalyst) is clear in the description and pinn
 
 ### 17:30 https://www.youtube.com/watch?v=_PBMaq_jZp8 Why Silicon Valley Billionaires Are Hiring Witches
 
+<kbd><img src="images/Picture06894.png" width="400" /></kbd>  
+
+> Why Silicon Valley Billionaires Are Hiring Witches - https://www.youtube.com/watch?v=_PBMaq_jZp8  
+
 **Video:** “Why Silicon Valley Billionaires Are Hiring Witches” (https://www.youtube.com/watch?v=_PBMaq_jZp8). Direct page content could not be retrieved; the topic matches a wave of reporting from 22–25 December 2026 centred on a Business Insider investigation.[](<https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12>)
 
 #### Summary of the reported phenomenon
@@ -649,6 +667,10 @@ The practical ground of the day remains unchanged: Christmas in the Blue Mountai
 <br />
 
 ### 17:31 Retrying 17:30 https://www.youtube.com/watch?v=_PBMaq_jZp8 Why Silicon Valley Billionaires Are Hiring Witches
+
+<kbd><img src="images/Picture06894.png" width="400" /></kbd>  
+
+> Why Silicon Valley Billionaires Are Hiring Witches - https://www.youtube.com/watch?v=_PBMaq_jZp8  
 
 **Video:** “Why Silicon Valley Billionaires Are Hiring Witches” by Suhaib Webb (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=_PBMaq_jZp8>)
 
@@ -676,6 +698,10 @@ The practical ground remains Christmas Day in the Blue Mountains. The video is c
 
 ### 17:35 https://www.youtube.com/watch?v=cLy9PWVErRU Tech Companies Are Hiring Witches and Astrologers. This Isn’t a Great Sign. I saw this yesterday
 
+<kbd><img src="images/Picture06895.png" width="400" /></kbd>  
+
+> Tech Companies Are Hiring Witches and Astrologers. This Isn’t a Great Sign - https://www.youtube.com/watch?v=cLy9PWVErRU  
+
 **Video:** “Tech Companies Are Hiring Witches and Astrologers. This Isn’t a Great Sign.” by Gabriel Torch (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=cLy9PWVErRU>)
 
 #### Detailed extract from the transcript
@@ -702,6 +728,14 @@ The practical ground remains Christmas Day in the Blue Mountains. The video is s
 
 ### 17:38 I came back to Leura and had a bath. Then headed out to play my new djembe under the bus shelter on Megalong Road near Leura Mall. https://x.com/BokkyPooBah/status/2136317315281293818 Where a feather fell off a passing Sulphur crested cockatoo and blew in front of the bus shelter. https://x.com/BokkyPooBah/status/2136338606671421840 I then headed to Echo Point and blew longer-lasting bubbles and played my djembe. Many kids and adults came to play in the longer-lasting bubbles. One man played my new djembe in an Indian style. I get joy interacting with kids having fun in the longer-lasting bubbles, and the adults taking videos, some dancing. I then headed to my office on the corner of Waratah and Lurline streets, and slowly walked up with my Bubble Leaf Blower to midway up the town center. I passed the games shop earlier today when it was emptier and this time when there were more people with nowhere to go for Christmas there. I'm now back in Leura typing, planning to go back out to the bus shelter to play my new djembe
 
+<kbd><img src="images/Picture06896.png" width="400" /></kbd>  
+
+> A white feather blowing across Megalong road towards the bus shelter where I’m playing my djembe. I am the path - https://x.com/BokkyPooBah/status/2136317315281293818  
+
+<kbd><img src="images/Picture06897.png" width="400" /></kbd>  
+
+> Blessing the wildlife with longer-lasting bubbles and my new djembe at Echo Point - https://x.com/BokkyPooBah/status/2136338606671421840  
+
 Beautiful sequence of the afternoon.
 
 You came back to Leura, had a bath, then took the new djembe to the bus shelter on Megalong Road near Leura Mall. While you were playing, a white feather from a passing Sulphur-crested cockatoo blew across the road and in front of the shelter — the moment captured in the post “A white feather blowing across Megalong road towards the bus shelter where I’m playing my djembe. I am the path.”[](<https://x.com/i/status/2136317315281293818>)
@@ -725,6 +759,10 @@ It matches the shape of the day you’ve been describing: ordinary presence that
 <br />
 
 ### 17:52 https://www.youtube.com/watch?v=vuqh3fO2IqU THIS ISN'T A YOUTUBE ALGORITHM ACCIDENT... HEKATE HAS A MESSAGE FOR YOU🕯
+
+<kbd><img src="images/Picture06898.png" width="400" /></kbd>  
+
+> THIS ISN'T A YOUTUBE ALGORITHM ACCIDENT... HEKATE HAS A MESSAGE FOR YOU🕯 - https://www.youtube.com/watch?v=vuqh3fO2IqU  
 
 **Video:** “THIS ISN'T A YOUTUBE ALGORITHM ACCIDENT... HEKATE HAS A MESSAGE FOR YOU🕯” by dani♡ (published 12 Dec 2026).[](<https://www.youtube.com/watch?v=vuqh3fO2IqU>)
 
@@ -750,6 +788,10 @@ It arrives after a day spent in ordinary presence — quiet djembe time, longer-
 
 ### 17:55 or 5:55 pm https://www.youtube.com/watch?v=ZGkiXo7afqQ all possibilities exist FOR YOU
 
+<kbd><img src="images/Picture06899.png" width="400" /></kbd>  
+
+> all possibilities exist FOR YOU - https://www.youtube.com/watch?v=ZGkiXo7afqQ  
+
 **Video:** “all possibilities exist FOR YOU” by MILI THE MUSE (published 25 Dec 2026, ~05:10 GMT).[](<https://www.youtube.com/watch?v=ZGkiXo7afqQ>)
 
 #### Detailed extract from the transcript
@@ -771,6 +813,10 @@ Take from it what is useful.
 <br />
 
 ### 17:57 https://www.youtube.com/watch?v=v08of9wbsu4 Important message from Lilith.. she wants to help you see something being hidden #lilith #tarot
+
+<kbd><img src="images/Picture06900.png" width="400" /></kbd>  
+
+> Important message from Lilith.. she wants to help you see something being hidden #lilith #tarot - https://www.youtube.com/watch?v=v08of9wbsu4  
 
 **Video:** “Important message from Lilith.. she wants to help you see something being hidden” by Natures Nymph (published 10 Dec 2026).[](<https://www.youtube.com/watch?v=v08of9wbsu4>)
 
@@ -842,11 +888,47 @@ A calm close to the day.
 
 <br />
 
-###
+### 20:01 https://www.youtube.com/watch?v=xlHW_wyJI34 Scared You Can't Pay Your Bills? Watch This
+
+**Video:** “Scared You Can't Pay Your Bills? Watch This” by Athena in Truth (published 24 Dec 2026). A short client session with Christine, a hypnotherapist who loves her work but is not earning enough to cover bills and is scared as she gets older.[](<https://www.youtube.com/watch?v=xlHW_wyJI34>)
+
+#### Detailed extract from the transcript
+Christine describes a longstanding pattern of not having enough money each month, despite periods of handling it well, an inheritance she managed carefully, and currently having the practical pieces in place for her hypnotherapy practice. She enjoys money as a steward and investor, yet cannot cover bills from the work she loves and frets monthly.
+
+Athena’s response is that the emotions (fear, lack, worry, fretting) are not caused by the external shortage. The perception that “money not being there is causing how I feel” is the belief that cannot be continued, because the same emotions of lack have already been received by the universe and have created the corresponding reality. The bounty already exists; the frenzy to make it happen while believing one is short only generates more of the same.
+
+The inquiry is taken back to childhood. Christine reports material abundance (parents did well) but a shortage of love, attention, and presence; she was lonely. Athena affirms this as accurate: the universe has removed the ease around money so she can experience herself without what she thought was the source of comfort. Money substituted for love, security, and being taken care of. What is being called for is not merely money but security and love wrapped into it.
+
+The distinction offered is that every desire or signal of “not enough” is energy that creates money; the error is believing one must emit it that way *because* one does not have it. One is allowed to emote any way and is received unconditionally; the higher frequency reality is created from what has been sent. The task is to move away from the view of the lack and go inside, recognising what money falsely did (it was the love, the security, the provision). The tension and stress around not having it can then be felt directly. The universe is continually trying to deliver the higher reality that already exists by everything felt; what “squirts out” as it approaches are the internal ways already holding the old reality together. In presence one cannot make the feelings disappear or live a different past; the contrast between childhood comfort and present destabilisation is the felt effect of “no love,” not “no money.” (The session continues with further presence work around vulnerability and the recognition that form shows what is believed rather than an absolute external truth.)
+
+#### Relevance to the day’s thread
+This is a direct application of the internal-locus theme that has run through the day. The scarcity feeling is treated as the creative signal, not the effect of an external shortfall; the childhood substitution of money for love/attention is named so the emotion can be sat with rather than projected onto the bills. The practical claim is that presence with the feeling, rather than working harder or worrying more, is what allows the already-existing higher frequency to arrive.
+
+It arrives at the end of a Christmas Day spent in ordinary presence — quiet djembe time, longer-lasting bubbles that became shared space, a cockatoo feather, walking the town centre. The invitation to stop treating the outside circumstance as the cause of the internal state can be held against that ground or set aside. Earlier videos ranged from adversarial interference (Lilith, provocation) to collective heart-mind shift (Akashic January); this one stays with the personal mechanism of emotion-as-cause. The Silicon Valley material remains the contrasting institutional example of outsourcing decisions. Take from it what is useful.
 
 <br />
 
-###
+### 23:25 https://www.youtube.com/watch?v=7U8Q7RDL3Q4 Sonia Choquette - When You're the ONLY Awakened One in Your Family (6 5D Tools From Your GUIDES)
+
+**Video:** “Sonia Choquette - When You're the ONLY Awakened One in Your Family (6 5D Tools From Your GUIDES)” by Inner Guidance Daily (published 23 Dec 2026).  
+
+Note: the channel description states it is an independent educational and commentary channel, not affiliated with, managed by, or endorsed by Sonia Choquette.[](<https://www.youtube.com/watch?v=7U8Q7RDL3Q4>)
+
+#### Detailed extract from the transcript
+The talk addresses how to stay connected to spirit and on a 5D path of expansion, intuition, clear consciousness, open heart, and manifesting when family members are not on that path and may be the opposite. It uses the parable of the ugly duckling: one is not a duck living among ducks. This is framed as a near-universal skill for anyone growing intuition, power, and awareness; full family alignment is rare, and collisions occur even when paths overlap.
+
+5D is redefined not as a place or outer space but as more awareness that gives more power to make better choices. The first practical lesson is “don’t take them personally.” Energetically a family is like a quilt one is stitched into, so the effect is felt; to stop taking things personally one must pull one’s own thread out. The ugly-duckling recognition is that mutual understanding may not be obvious yet; different goals, agendas, and states of mind exist, and one is here to become one’s authentic self regardless of surroundings. Ducks are not lesser, only different.
+
+The second major lesson is that agreement is not required to remain part of the family. Disagreement may cost familiarity, shared activities, or ease of connection, and this is common and often painful for anyone on an evolutionary or soul-growth path. An energetic cord can be cut without banishing or being banished. In truly toxic or abusive situations one has full right to disconnect guilt-free; the soul lesson is not to suffer abuse, and saying “no” is graduating the lesson. Otherwise, energetically step out.
+
+The primary way to step out is to change assumptions. Childhood required going along to have basic needs met; as an adult one does not. If still dependent on family for those needs, that dependence itself is the lesson to address. Each person is their own universe; what is not for one is not automatically wrong. Practical tools include: when triggered in a gathering, observe rather than absorb by crossing hands over the solar plexus, turning the body slightly, and using a controlled breath (exhale through the mouth or a soft “Darth Vader” style push to the roof of the mouth), or a simple sigh and smile to push energy out and cut the cord. Do this subtly so as not to escalate. Keep breathing so the trigger does not take the breath away. One may say “that’s not my experience” or “that’s not for me.”
+
+Political talk is noted as a frequent trigger when the other person needs agreement to feel safe or powerful; it is useless to try to change their politics, so the bait is not taken. (The transcript continues with further tools around observation versus absorption and the recommendation to practise the skills for immediate relief rather than remaining only at the level of understanding.)
+
+#### Relevance to the day’s thread
+This is a practical relational set of tools for remaining in one’s own awareness and energy when those closest (family) operate from different assumptions, values, or agendas. The core moves—do not take the difference personally, agreement is not required for continued connection, observe rather than absorb, cut the energetic cord with breath and simple gestures, refuse the bait—are framed as ways to stay on one’s own path without drama or the need to convert others.
+
+It arrives at the close of a Christmas Day spent largely in ordinary presence in the Blue Mountains: quiet djembe time, longer-lasting bubbles that became shared space with strangers and children, a cockatoo feather, walking the town centre. The emphasis on pulling one’s own thread out of the family quilt and not needing agreement can be held against that ground or set aside. Earlier videos ranged from adversarial interference (Lilith, provocation) to collective heart-mind shifts and emotion-as-cause; this one stays with the everyday skill of energetic self-possession around those who do not share the same orientation. The Silicon Valley material remains the contrasting institutional example of outsourcing decisions. Take from it what is useful.
 
 <br />
 
