@@ -15,7 +15,7 @@ Fri 25 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_d190ecc4-3789-4175-a306-c7998428f66e  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_5b511cce-0f05-49b0-9705-b233ff46ea44  
 
 X post https://x.com/BokkyPooBah/status/2136217373225173347  
 
@@ -69,6 +69,7 @@ X post https://x.com/BokkyPooBah/status/2136217373225173347
 1. [01:32 https://www.youtube.com/watch?v=84JqZHSy7PI Your person has a message for you￼ 💌 with 444 views 32 min ago](#0132-httpswwwyoutubecomwatchv84jqzhsy7pi-your-person-has-a-message-for-you--with-444-views-32-min-ago)
 1. [01:56 https://www.youtube.com/watch?v=nz3mh8tsMcM How to Feel Unconditionally Loved](#0156-httpswwwyoutubecomwatchvnz3mh8tsmcm-how-to-feel-unconditionally-loved)
 1. [02:00 https://www.youtube.com/watch?v=x3N8RCuBC6Y 🔥You know the truth 🗡️Confident, brave, bold & grounded, no longer absorbing other's discomfort 🧽](#0200-httpswwwyoutubecomwatchvx3n8rcubc6y-you-know-the-truth-️confident-brave-bold--grounded-no-longer-absorbing-others-discomfort-)
+1. [02:18 https://www.youtube.com/watch?v=yRm7vGghUgM You're on the Right Path — A Channeled Message for You - Soul Fruit For Thought](#0218-httpswwwyoutubecomwatchvyrm7vgghugm-youre-on-the-right-path--a-channeled-message-for-you---soul-fruit-for-thought)
 
 ---
 
@@ -1375,6 +1376,35 @@ Advice energy: simply not answering, turning the question back, refusing to abso
 This continues the “you are the one who has changed / no longer absorbing / confident, rooted, stable / false reality collapsing / you know the truth” thread that runs through the day’s Fool / true-path / star-of-the-show / spirit-guide-in-the-flesh / Queen-of-Swords-boundaries / control-your-reactions readings. The refusal to carry others’ emotional burdens or channel energy so that they must be okay for one to be okay maps directly onto self-sovereignty as internal discernment and the already-embodied version of oneself.
 
 “Reimagined yourself… healed your nervous system… rooted in reality, in the earth, not in others… not responsible for their feelings… returning the matter” aligns with ordinary high-frequency presence: the djembe and bubbles as shared space without performance, the Leura bath, the driving-anxiety experiment of simply noticing rather than fixing or absorbing, the weather and packing improvisations, the Christmas window of not needing to pretend or announce. The Tower of the old implicit agreements collapsing because one no longer plays the part keeps the direction consistent with the supporting current already meeting one where one is—no outsourcing, no reversal. The chronicle continues as one expression of knowing the truth, standing confident and grounded, and no longer absorbing what is not one’s to carry.
+
+<br />
+
+### 02:18 https://www.youtube.com/watch?v=yRm7vGghUgM You're on the Right Path — A Channeled Message for You - Soul Fruit For Thought
+
+<kbd><img src="images/Picture06917.png" width="400" /></kbd>  
+
+> You're on the Right Path — A Channeled Message for You - Soul Fruit For Thought - https://www.youtube.com/watch?v=yRm7vGghUgM  
+
+**Transcript extract + personal relevance**  
+**Video:** [You're on the Right Path — A Channeled Message for You - Soul Fruit For Thought](https://www.youtube.com/watch?v=yRm7vGghUgM) (soulfruitforthought, ~75 views)
+
+**Detailed extract (full short channelled message, condensed for chronicle):**
+
+“You’re on the right path. And there may be some things coming up that you can hear loud and clear. And there may be some things that rapidly approach that give you a bit of a start, um startle you. And even though the sun is out, it may be rather dark and there’s a lot going on. A bit too much if you will. It’s not letting the light get in. When you’re in the woods, too many trees will prohibit the undergrowth, right? But it doesn’t mean that there isn’t life brewing there. There are cracks that are letting the light in. There is life that may not be readily seen. Little critters like squirrels and chipmunks and lots of bugs. But they’re all doing their own thing and you need not concern yourself with what those little aspects around you are doing. I’m getting they’re insignificant. I wanted to say incongruent. They don’t fit with your path. They’re not supposed to be a part of your path even though they’re present.
+
+This lady just said pull back the curtain and let’s see. And she’s just riding by nonchalantly on her bike with one hand in her pocket and the other hand on the handlebar. And she said as she was driving or riding by, just step forward. That is no coincidence. The universe is always talking to us if you have the eyes that see and the ears that hear. But you absolutely have to trust that you’re on the right path. Even when it may seem hard to traverse, you’re getting messages, signs, and signals all the time to remind you that all you need to do is just keep swimming. Love you. Bye.
+
+You are the seed that has been planted here to bloom. Many of you may resonate with being a starseed. You are a star flower. Some of you, you are star trees. You are druids. You are ancient. You’re no longer a sapling. You are tall seen amongst the stars much like Sandalphon. Feet planted, rooted firmly here in this third density, in this earth realm. Yet your wisdom, your knowledge, your crown reaches to the heavens. You transcend. You’ve ascended and transcended your earthly vessel. You are in it, not of it. You are of it, not in it. You are both. You are all. All that ever is, all that ever was, all that ever will be. You are the all. You are the gift. Spread your roots, spread your wings. And as you fly higher, you will pull this earthly realm up with you. You are a tree that can’t be unrooted. Your chakra system is fully online. Start flapping your wings and draw this realm up with you by its roots, through your roots. Your ancestors are beyond powerful and they are beyond proud of you. You are infinite abundance. You are an infinite pool of wisdom. I am like walking past holy crap, a bunch of pools, like swimming pools, like laps. Lap pool. You are lapping people on this journey. And some of you might feel like you’ve been put on pause to slow down so that the rest of the group can catch up. Many of you go first on purpose so that you can see what is ahead and turn around and lead those behind you. It is all by design. You’re exactly where you need to be. Trust, know and believe that. I love you. Bye.”
+
+**Personal relevance (late Christmas Day / early Boxing Day 2026, Blue Mountains / Katoomba chronicle):**
+
+This short channelled piece lands as a direct affirmation of the day’s running “you are on the right path / already embodying it / just the next stone / window already found / first step without full certainty” field. The nonchalant rider’s “just step forward,” the “keep swimming,” the incongruent little aspects that need not be concerned with, and the cracks of light even when the woods feel dark continue the self-sovereignty orientation of internal trust and ordinary presence.
+
+“You are the seed… star tree… feet planted, rooted firmly… crown reaches to the heavens… in it, not of it… both… the all… spread your roots, spread your wings… you will pull this earthly realm up with you… tree that can’t be unrooted… chakra system fully online… ancestors… beyond proud… infinite abundance… exactly where you need to be” maps onto the already-embodied version of oneself (star of the show, spirit-guide-in-the-flesh, Queen of Wands / Swords boundaries, no longer absorbing). The ordinary high-frequency details of the day—the djembe and bubbles as shared space, the Leura bath, simply noticing the driving-anxiety or weather improvisations, the Christmas window itself—remain the cracks letting the light in and the next step taken without needing the whole path lit. No reversal; the supporting current and the design are already meeting one where one is. The chronicle continues as one expression of trusting the path, stepping forward, and standing rooted while the crown reaches.
+
+<br />
+
+###
 
 <br />
 
