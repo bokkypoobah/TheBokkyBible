@@ -838,6 +838,10 @@ It arrives after a Christmas Day spent in ordinary presence — quiet djembe tim
 
 ### 18:08 https://www.youtube.com/watch?v=9Fi-5Km6OYQ They Tried to PROVOKE You To Interrupt Your BLESSINGS!
 
+<kbd><img src="images/Picture06901.png" width="400" /></kbd>  
+
+> They Tried to PROVOKE You To Interrupt Your BLESSINGS! - https://www.youtube.com/watch?v=9Fi-5Km6OYQ  
+
 **Video:** “They Tried to PROVOKE You To Interrupt Your BLESSINGS!” by Manifest Message (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=9Fi-5Km6OYQ>)
 
 #### Detailed extract from the transcript
@@ -857,6 +861,10 @@ It arrives after a Christmas Day spent in ordinary presence — quiet djembe tim
 <br />
 
 ### 18:39 https://www.youtube.com/watch?v=LivncYa_lYw The Akashic Records Call JANUARY a “Collective Collapse”
+
+<kbd><img src="images/Picture06902.png" width="400" /></kbd>  
+
+> The Akashic Records Call JANUARY a “Collective Collapse” - https://www.youtube.com/watch?v=LivncYa_lYw  
 
 **Video:** “The Akashic Records Call JANUARY a “Collective Collapse”” by Lisa Wetsel (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=LivncYa_lYw>)
 
@@ -890,6 +898,10 @@ A calm close to the day.
 
 ### 20:01 https://www.youtube.com/watch?v=xlHW_wyJI34 Scared You Can't Pay Your Bills? Watch This
 
+<kbd><img src="images/Picture06903.png" width="400" /></kbd>  
+
+> Scared You Can't Pay Your Bills? Watch This - https://www.youtube.com/watch?v=xlHW_wyJI34  
+
 **Video:** “Scared You Can't Pay Your Bills? Watch This” by Athena in Truth (published 24 Dec 2026). A short client session with Christine, a hypnotherapist who loves her work but is not earning enough to cover bills and is scared as she gets older.[](<https://www.youtube.com/watch?v=xlHW_wyJI34>)
 
 #### Detailed extract from the transcript
@@ -909,6 +921,10 @@ It arrives at the end of a Christmas Day spent in ordinary presence — quiet dj
 <br />
 
 ### 23:25 https://www.youtube.com/watch?v=7U8Q7RDL3Q4 Sonia Choquette - When You're the ONLY Awakened One in Your Family (6 5D Tools From Your GUIDES)
+
+<kbd><img src="images/Picture06904.png" width="400" /></kbd>  
+
+> Sonia Choquette - When You're the ONLY Awakened One in Your Family (6 5D Tools From Your GUIDES) - https://www.youtube.com/watch?v=7U8Q7RDL3Q4  
 
 **Video:** “Sonia Choquette - When You're the ONLY Awakened One in Your Family (6 5D Tools From Your GUIDES)” by Inner Guidance Daily (published 23 Dec 2026).  
 
