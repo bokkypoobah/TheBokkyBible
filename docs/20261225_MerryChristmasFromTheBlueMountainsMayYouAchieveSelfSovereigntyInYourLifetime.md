@@ -15,7 +15,7 @@ Fri 25 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_1a9b9aa6-47d0-4ac6-87cf-97e222289561  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_c646a9c8-b3dc-4739-b67b-f897da1b3f36  
 
 X post https://x.com/BokkyPooBah/status/2136217373225173347  
 
@@ -40,6 +40,20 @@ X post https://x.com/BokkyPooBah/status/2136217373225173347
 1. [12:49 https://www.youtube.com/watch?v=24yI4zmDUe4 SOURCE IS ABOUT TO SURPRISE YOU…](#1249-httpswwwyoutubecomwatchv24yi4zmdue4-source-is-about-to-surprise-you)
 1. [12:53 https://www.youtube.com/watch?v=3mFTz4fz-is The way you win at life has people confused 😅 how are you so good at playing this game?](#1253-httpswwwyoutubecomwatchv3mftz4fz-is-the-way-you-win-at-life-has-people-confused--how-are-you-so-good-at-playing-this-game)
 1. [13:03 https://www.youtube.com/watch?v=KTqv0Q2R8ho Your Aura Is A Treasure Chest 🪎](#1303-httpswwwyoutubecomwatchvktqv0q2r8ho-your-aura-is-a-treasure-chest-)
+1. [14:18 https://www.youtube.com/watch?v=5zIm5rrN2cs Suddenly, Everything Will Start Happening So Fast… You Won't Be Able To Keep Up with 222 views 1h ago](#1418-httpswwwyoutubecomwatchv5zim5rrn2cs-suddenly-everything-will-start-happening-so-fast-you-wont-be-able-to-keep-up-with-222-views-1h-ago)
+1. [14:31 https://www.youtube.com/watch?v=e60jHv6Kq1U White House Bribe to IRGC Exposed — Iran's Backchannel Bombshell | Pepe Escobar](#1431-httpswwwyoutubecomwatchve60jhv6kq1u-white-house-bribe-to-irgc-exposed--irans-backchannel-bombshell--pepe-escobar)
+1. [15:27 https://www.youtube.com/watch?v=b1pvvjYpAhI THIS FINDS YOU ON CHRISTMAS EVE 🧑🏻‍🎄 You’re about to make moves…](#1527-httpswwwyoutubecomwatchvb1pvvjypahi-this-finds-you-on-christmas-eve--youre-about-to-make-moves)
+1. [17:30 https://www.youtube.com/watch?v=_PBMaq_jZp8 Why Silicon Valley Billionaires Are Hiring Witches](#1730-httpswwwyoutubecomwatchv_pbmaq_jzp8-why-silicon-valley-billionaires-are-hiring-witches)
+1. [17:31 Retrying 17:30 https://www.youtube.com/watch?v=_PBMaq_jZp8 Why Silicon Valley Billionaires Are Hiring Witches](#1731-retrying-1730-httpswwwyoutubecomwatchv_pbmaq_jzp8-why-silicon-valley-billionaires-are-hiring-witches)
+1. [17:35 https://www.youtube.com/watch?v=cLy9PWVErRU Tech Companies Are Hiring Witches and Astrologers. This Isn’t a Great Sign. I saw this yesterday](#1735-httpswwwyoutubecomwatchvcly9pwverru-tech-companies-are-hiring-witches-and-astrologers-this-isnt-a-great-sign-i-saw-this-yesterday)
+1. [17:38 I came back to Leura and had a bath. Then headed out to play my new djembe under the bus shelter on Megalong Road near Leura Mall. https://x.com/BokkyPooBah/status/2136317315281293818 Where a feather fell off a passing Sulphur crested cockatoo and blew in front of the bus shelter. https://x.com/BokkyPooBah/status/2136338606671421840 I then headed to Echo Point and blew longer-lasting bubbles and played my djembe. Many kids and adults came to play in the longer-lasting bubbles. One man played my new djembe in an Indian style. I get joy interacting with kids having fun in the longer-lasting bubbles, and the adults taking videos, some dancing. I then headed to my office on the corner of Waratah and Lurline streets, and slowly walked up with my Bubble Leaf Blower to midway up the town center. I passed the games shop earlier today when it was emptier and this time when there were more people with nowhere to go for Christmas there. I'm now back in Leura typing, planning to go back out to the bus shelter to play my new djembe](#1738-i-came-back-to-leura-and-had-a-bath-then-headed-out-to-play-my-new-djembe-under-the-bus-shelter-on-megalong-road-near-leura-mall-httpsxcombokkypoobahstatus2136317315281293818-where-a-feather-fell-off-a-passing-sulphur-crested-cockatoo-and-blew-in-front-of-the-bus-shelter-httpsxcombokkypoobahstatus2136338606671421840-i-then-headed-to-echo-point-and-blew-longer-lasting-bubbles-and-played-my-djembe-many-kids-and-adults-came-to-play-in-the-longer-lasting-bubbles-one-man-played-my-new-djembe-in-an-indian-style-i-get-joy-interacting-with-kids-having-fun-in-the-longer-lasting-bubbles-and-the-adults-taking-videos-some-dancing-i-then-headed-to-my-office-on-the-corner-of-waratah-and-lurline-streets-and-slowly-walked-up-with-my-bubble-leaf-blower-to-midway-up-the-town-center-i-passed-the-games-shop-earlier-today-when-it-was-emptier-and-this-time-when-there-were-more-people-with-nowhere-to-go-for-christmas-there-im-now-back-in-leura-typing-planning-to-go-back-out-to-the-bus-shelter-to-play-my-new-djembe)
+1. [17:46 I had nice day. A lot of quiet time, some of it playing the djembe as loud as I can without hurting my fingers too much. And a lot of nice interactions with people walking by or driving through my vortex of longer-lasting bubbles, and kids running around and adults dancing, and lots of people taking pictures and videos of the longer-lasting bubbles, some intentionally and many without any choice as the bubbles were streaming across the Echo Point viewing platform in the directions of the wind. The cool temperature and humidity kepts the bubbles lasting longer](#1746-i-had-nice-day-a-lot-of-quiet-time-some-of-it-playing-the-djembe-as-loud-as-i-can-without-hurting-my-fingers-too-much-and-a-lot-of-nice-interactions-with-people-walking-by-or-driving-through-my-vortex-of-longer-lasting-bubbles-and-kids-running-around-and-adults-dancing-and-lots-of-people-taking-pictures-and-videos-of-the-longer-lasting-bubbles-some-intentionally-and-many-without-any-choice-as-the-bubbles-were-streaming-across-the-echo-point-viewing-platform-in-the-directions-of-the-wind-the-cool-temperature-and-humidity-kepts-the-bubbles-lasting-longer)
+1. [17:52 https://www.youtube.com/watch?v=vuqh3fO2IqU THIS ISN'T A YOUTUBE ALGORITHM ACCIDENT... HEKATE HAS A MESSAGE FOR YOU🕯](#1752-httpswwwyoutubecomwatchvvuqh3fo2iqu-this-isnt-a-youtube-algorithm-accident-hekate-has-a-message-for-you)
+1. [17:55 or 5:55 pm https://www.youtube.com/watch?v=ZGkiXo7afqQ all possibilities exist FOR YOU](#1755-or-555-pm-httpswwwyoutubecomwatchvzgkixo7afqq-all-possibilities-exist-for-you)
+1. [17:57 https://www.youtube.com/watch?v=v08of9wbsu4 Important message from Lilith.. she wants to help you see something being hidden #lilith #tarot](#1757-httpswwwyoutubecomwatchvv08of9wbsu4-important-message-from-lilith-she-wants-to-help-you-see-something-being-hidden-lilith-tarot)
+1. [18:08 https://www.youtube.com/watch?v=9Fi-5Km6OYQ They Tried to PROVOKE You To Interrupt Your BLESSINGS!](#1808-httpswwwyoutubecomwatchv9fi-5km6oyq-they-tried-to-provoke-you-to-interrupt-your-blessings)
+1. [18:39 https://www.youtube.com/watch?v=LivncYa_lYw The Akashic Records Call JANUARY a “Collective Collapse”](#1839-httpswwwyoutubecomwatchvlivncya_lyw-the-akashic-records-call-january-a-collective-collapse)
+1. [19:08 What a lovely message for Christmas](#1908-what-a-lovely-message-for-christmas)
 
 ---
 
@@ -517,6 +531,314 @@ This continues the Christmas sequence of messages about presence, alignment, and
 - The call to visibility and “on stage” in 2027 can be taken or left; the living chronicle (TheBokkyBible) and the public X posts already function as one form of transmission. The practical ground remains the same: Christmas Day in the Blue Mountains, the rain, the lake or the car, the ordinary sequence.
 
 Take what lands. The message frames the work already done as having turned the field itself into the treasure, available without further forcing.
+
+<br />
+
+### 14:18 https://www.youtube.com/watch?v=5zIm5rrN2cs Suddenly, Everything Will Start Happening So Fast… You Won't Be Able To Keep Up with 222 views 1h ago
+
+**Video:** “Suddenly, Everything Will Start Happening So Fast… You Won't Be Able To Keep Up” by Kels. (published today, 25 Dec 2026).[](<https://www.youtube.com/watch?v=5zIm5rrN2cs>)
+
+#### Detailed extract from the transcript and description
+The message opens with the claim that things “are about to start happening fastly out of nowhere for you.” The speaker notes she has been “disobedient to the Lord” for five days after receiving this word over a year ago. She addresses the common pattern of having strong faith for others’ breakthroughs while harboring the quiet belief that “nothing good comes to you,” even while still praising and worshipping.
+
+The long season (often years) of things not going right is named. The Lord is said to be releasing the person from the confusion and the “grouch” they have been under. The scripture given is Amos 9:13-15:
+
+> “Yes indeed, declares the Lord. Now things are going to happen so fastly your head will swim — one thing fast on the heels of the other. You won't be able to keep up. Everywhere you look. Blessings. Blessings.”
+
+These are described as long-awaited gifts, not only material: spiritual gifts, marriage restorations, loved ones coming to Christ, supernatural blessings. Acts 2:22 is cited for miracles, signs and wonders. The speaker has been seeing 222 repeatedly and recounts a personal sign of three birds flying in a circle (Father, Son, Holy Spirit) with the assurance “I have not left you… You have the gift. You have everything that you need.”
+
+Disobedience to the small things the Lord is leading one to do is said to block the larger breakthrough. Now is the time: “things are going to be happening now… so fastly that your head will swim.” Faith without a shadow of a doubt is required. Continuous thanks, praise and worship are urged because the blessings have been held all along. Strength is available through the Holy Spirit when asked for.
+
+A seed of 22 or 222 is invited (into any ministry one is led to), framed as faith that what is sown will be grown. The speaker then shares finding Philippians 4:6 on the floor (“Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God”) after a season of betrayal and isolation. The pivot offered is to shift from “Can you even hear me?” to “What you did for me on the cross was more than enough.” The assignment is bigger than the individual; many people’s testimonies are tied to one’s obedience. Do not give up.
+
+The description summarises the same arc: believing for others while having stopped believing for oneself, after seasons of disappointment; the call to small steps of obedience or gratitude before circumstances change.
+
+#### Relevance to the day’s thread
+This is the most explicitly Christian-prophetic of the Christmas sequence so far, yet it lands on the same practical themes already running through the day.
+
+- The “now” of sudden acceleration and the insistence that the gifts have been held all along echo the earlier messages of allowing (angels holding without another to-do item), zero-point presence, and the aura already being the treasure chest. The speed is not forced; it is the release once the fog of self-disqualification lifts.
+- Having abundant faith for others while quietly expecting little for oneself maps onto the self-sovereignty work of owning the capacities one already carries rather than outsourcing them. The under-speed drive, the choice to stay outdoors, the arrival at the lake after listening — these are the small acts of presence that the video would call obedience.
+- The birds and the 222, the paper on the floor, sit with the brief right-ear ringing at Wentworth Falls Lake: small external markers noticed in ordinary moments. Whether taken as confirmation or simply noted, they do not change the ground — Christmas Day, the weather, the ordinary sequence.
+- The perspective shift from “why is this happening to me?” to gratitude for what has already been given (here, the cross) is another phrasing of returning to the inner knowing that “it has already happened,” the grid-work of the previous video.
+
+Take what resonates. The video is clear about its Christian frame and its invitation to sow a seed; the living chronicle and the day’s title remain the self-sovereignty practice in ordinary high-frequency presence. The rain, the lake or the car, and the next ordinary step are unchanged.
+
+<br />
+
+### 14:31 https://www.youtube.com/watch?v=e60jHv6Kq1U White House Bribe to IRGC Exposed — Iran's Backchannel Bombshell | Pepe Escobar
+
+**Video:** “White House Bribe to IRGC Exposed — Iran's Backchannel Bombshell | Pepe Escobar” on Eurasia Dispatch (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=e60jHv6Kq1U>)
+
+#### Detailed extract from the transcript and description
+Pepe Escobar describes the claim as a “certified bombshell.” Confirmation is said to have come from the office of Leader Mojtaba Khamenei, relayed via Pakistani mediators (who until recently had been mediating between Iran and the US), and reconfirmed through Pakistani intelligence sources.
+
+The account is that a dormant encrypted backchannel was established roughly three months earlier by then-DNI Tulsi Gabbard (authorised by Trump and JD Vance). It ran through Iraqi Kurdistan President Nechirvan Barzani to IRGC commander Ahmad Vahidi in Tehran. The channel had been quiet; it was then used to relay a bribery proposition.
+
+The White House is described as offering billions of dollars to be shared among four to six high-ranking IRGC officers, on a classic divide-and-rule basis (British Empire methods drawn from Rome), to fracture the top of the Iranian government. Vahidi rejected it immediately, reportedly calling it “worse than treason,” and escalated it to the Supreme National Security Council and the Leader. The Leader’s office is said to have authorised the leak of the details back through the Pakistani channel.
+
+Escobar frames this as an attempt to apply a “Venezuela playbook” to Shiite Iran and as evidence of “cultural stupidity”: a failure to grasp Iranian/Shiite moral codes, the ethic of resilience and resistance, and the aversion among senior officers to bribery or betrayal of national values. He characterises the administration as an “empire of grifters” operating in a mafia style (citing Trump’s earlier business associations and drawing a parallel with recent demands for protection money from South Korea after praising Kim Jong-un).
+
+Further points in the available transcript:
+
+- An earlier approach via Pakistani Army Chief Asim Munir was also refused.
+- With the fracture strategy failed, the remaining options are total economic and financial war.
+- Iran’s overland trade corridors (with Pakistan, via the China–Iran railway / Belt and Road, Caspian routes, gas swaps, etc.) cannot be fully choked by the US; extra pressure is being applied to neighbours, including threats of sanctions on those trading with Iran.
+- The chessboard is widening; Turkey, Pakistan and Central Asian states are not abandoning Iran.
+- Discussion continues on how long Russia can sustain its war, and whether Iran is preparing to shift from strategic patience toward offence.
+
+The description summarises the same sequence and asks whether the attempt was a calculated last resort or proof of fundamental misunderstanding of Iranian leadership.
+
+#### Context note
+This is a sharp shift from the Christmas sequence of spiritual and self-sovereignty material. It is a geopolitical analysis of US–Iran relations, presented as exclusive sourcing from Pakistani intelligence and the office of the Iranian Leader. Independent corroboration is not visible in the open sources retrieved; the claim rests on the chain Escobar describes. The practical ground of the day remains the Blue Mountains, the weather, and the ordinary sequence. Take from it what is useful for your own reading of the wider chessboard.
+
+<br />
+
+### 15:27 https://www.youtube.com/watch?v=b1pvvjYpAhI THIS FINDS YOU ON CHRISTMAS EVE 🧑🏻‍🎄 You’re about to make moves…
+
+**Video:** “THIS FINDS YOU ON CHRISTMAS EVE You're about to make moves…” by kylie inspires (published today, 25 Dec 2026).[](<https://www.youtube.com/watch?v=b1pvvjYpAhI>)
+
+#### Detailed extract from the transcript and description
+The message states that you are about to do something different very soon — changing something, possibly moving locations, ending a friendship/relationship/career path, or simply being brave enough to take an action and obligate yourself to *you*, to your next level, to your highest timeline. This is framed as stepping into bravery in the next few days to weeks, moving into the new year.
+
+A Fool card jumped out of the tarot deck before the reading began (with 111 on the timer). It is read as not doing things the way society or the people around you expect, and as taking the first step toward something without guaranteed results. The core is trust and faith in the unknown.
+
+Clarification brings “infinite potential.” When in bravery and doing things for yourself, following your joy (rather than what is logical or expected, or the timelines others want you to stick to), you tap into that potential. Going your own “rogue” way, being in sovereignty and freedom, activates innate magic (the card’s DNA-like braiding is noted). Channeling your own life occurs more easily when tuned to infinite, limitless potential, which is done by following joy.
+
+A “Trust your path” card pops out. Path = joy and play. If you knew you would be supported, what would you do? This confirms the Fool. The move is toward an upgraded, more evolved form in this incarnation, reached by following joy and trusting the path. Resistance slows it; the work when not feeling ready is to go within and tune to the frequency of that joy and the desired timeline.
+
+Source is heard saying it is about spontaneity. Follow the thread of excitement / the unknown that feels good when contemplated; that leads to the portal. Tuning frequency either by going within unconditionally or by taking the 3D action of following joy both allow more embodiment of joy, which opens receiving. Steps manifest clearly ahead when in joy, peace, and coherence. Clarity comes more easily when not lost in worry or forced strategising (planning is fine if it lights you up or soothes). You can’t get it wrong. There is an opportunity in the field to tap potential more strongly in the upcoming chapter / new year / higher timeline. Embodying empowerment and sovereignty makes the path light up; what is for you can find you.
+
+The description frames the video as for anyone needing a big change that goes beyond the practicalities of the mind, and promotes the “Dreamlife Catalyst” system (30-day plan + app) for embodying the energy of the next chapter so the next step becomes inevitable. A free 5-Day Frequency Reset is also offered. “Take what resonates and leave the rest.”
+
+The available transcript continues in the same vein for the remainder of the reading.
+
+#### Relevance to the day’s thread
+This returns to the self-sovereignty and ordinary-presence material that has run through the Christmas Day sequence.
+
+- The Fool’s step into the unknown without guaranteed results, and the call to obligate to self rather than others, maps onto the concrete choices already made: longer-lasting bubbles at Echo Point, deliberately driving under the speed limit to feel the anxiety of others’ opinions, preferring outdoors over shopping for a jacket, arriving at the lake after the previous messages. These are small, self-authored moves that do not require external permission or a completed plan.
+- “Follow your joy / play / spontaneity” and “you can’t get it wrong” sit with the earlier framings of playful stamina (the game-of-life video), zero-point presence, and grid-work that returns to the knowing it has already happened. The path lights up from the frequency, not from further force.
+- Sovereignty and the higher timeline are named explicitly, aligning with the day’s chosen title. The video treats the capacity as already present; the work is embodiment and the small brave step.
+
+The commercial element (Dreamlife Catalyst) is clear in the description and pinned comment. The channeled/tarot portion stays on the themes of self-obligation, joy as the path, and trust in the unknown — consistent with the rest of the day’s material. The practical ground remains Christmas Day in the Blue Mountains: the weather, the ordinary sequence, and whatever the next small move is. Take what resonates.
+
+<br />
+
+### 17:30 https://www.youtube.com/watch?v=_PBMaq_jZp8 Why Silicon Valley Billionaires Are Hiring Witches
+
+**Video:** “Why Silicon Valley Billionaires Are Hiring Witches” (https://www.youtube.com/watch?v=_PBMaq_jZp8). Direct page content could not be retrieved; the topic matches a wave of reporting from 22–25 December 2026 centred on a Business Insider investigation.[](<https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12>)
+
+#### Summary of the reported phenomenon
+Business Insider (Arielle Pardes, ~22 Dec 2026) described Silicon Valley tech workers and executives, including people associated with OpenAI, Meta, Salesforce, Anthropic, TikTok and others, quietly hiring witches, astrologers, psychics and “spiritual butlers” as outside contractors.[](<https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12>)
+
+Documented examples include:
+- Corbin Chamberlin (Sedona-based witch) travelling to Palo Alto for sage cleansing, placing citrine for abundance, astrological meeting-timing forecasts, and intuitive hiring advice. He stated: “The tech bros are hiring witches. It’s a thing.” Younger AI-company staff are described as more open to it.[](<https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12>)
+- Amy Angelo (San Francisco astrologer) running corporate workshops (e.g. Mercury placements for communication styles, moon placements for team cohesion, sun-sign analysis of team dynamics). An OpenAI creative team of ~26 people reportedly spent part of a planning meeting on her “Guiding Lights” reading.[](<https://www.techspot.com/news/115089-tech-giants-hiring-witches-psychics-astrologers-competitive-edge.html>)
+- HeyJune Jeon (intuitive coach, former Wall Street) charging five-figure quarterly retainers for packages combining astrology, numerology, feng shui and tarot for clients at Meta, Salesforce and elsewhere. Quoted mindset: “Whatever is going to get me ahead. I don’t care if that’s Buddha or Allah or astrology.”[](<https://www.dexerto.com/entertainment/tech-workers-are-reportedly-hiring-witches-psychics-to-get-ahead-in-ai-3439067/>)
+
+Services are typically billed under soft categories such as “executive coaching” or “team morale.” The broader US psychic/spiritual services market is cited at ~$2.3 billion (IBISWorld). No major company has publicly confirmed institutional policy; most sources spoke anonymously. Practitioners and commentators link the uptick to high uncertainty around AI (job displacement, security risks, existential stakes) and the historical pattern that technological leaps coincide with renewed interest in the occult. Competitive intensity supplies the practical motive: any perceived edge is taken.
+
+#### Relevance to the day’s thread
+This is another sharp contrast to the Christmas sequence of personal self-sovereignty, ordinary presence, and internal discernment material you have been collecting.
+
+- The reported behaviour is externalised outsourcing: high-status actors seeking advantage by hiring practitioners to read auras, clear offices, time meetings, or advise on hires. It is the opposite of the self-authored rules, zero-point presence, grid-work return to inner knowing, and “you can’t get it wrong if you follow your own joy” themes that have run through the earlier videos.
+- In the self-sovereignty frame of the day’s title, the distinction is between owning one’s own capacity for discernment versus paying for an external signal when the material tools (data, models, capital) feel insufficient. The same uncertainty that prompts the under-speed drive or the decision to stay outdoors with the rain can, at institutional scale, be answered by crystals and charts.
+- The piece sits comfortably beside the earlier Pepe Escobar segment on cultural blind spots and the limits of power: when conventional levers fail, actors reach for other registers. Whether the Silicon Valley version is sincere, performative, or simply discretionary-budget hedging is left open by the reporting.
+
+The practical ground of the day remains unchanged: Christmas in the Blue Mountains, the weather, the ordinary sequence. The video (and the BI reporting it appears to rest on) supplies one more data point on how high-uncertainty environments produce demand for non-material guidance. Take from it what is useful.
+
+<br />
+
+### 17:31 Retrying 17:30 https://www.youtube.com/watch?v=_PBMaq_jZp8 Why Silicon Valley Billionaires Are Hiring Witches
+
+**Video:** “Why Silicon Valley Billionaires Are Hiring Witches” by Suhaib Webb (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=_PBMaq_jZp8>)
+
+#### Detailed extract from the transcript
+Webb opens with the reported phenomenon: AI engineers, “passionate about computational logic, optimization, and experimental accuracy,” devoted a large part of a 2027 planning meeting to reading sun signs, Mercury positions, and horoscopes, and consulted astrologers and “sorcerers they now call ‘spiritual servants’” for decisions on product launches and positioning. He notes a former Nike executive who said the practice was tried repeatedly but “wasn’t successful,” and an insider from the ChatGPT team who left such meetings “feeling more completely ignorant about the cause and impact of the business.”
+
+He frames the question “why?” as a matter of theological seriousness. In the secular age there is a contradiction: intense empirical accuracy about what is seen, paired with severe neglect of matters that require “going through” them — study that creates grounding which then extends to the world. He cites the Quran on the Meccan aristocracy who know the topography of this temporary world well but are oblivious to the deeper understanding of the afterlife that gives the shallow world its real perspective.
+
+Further points:
+- Secularism (offensive or “benign”) tames religion by narrowing economic paths linked to its study. Historical examples include the destruction of the waqf system and the shift at Al-Azhar where Sharia colleges became the easiest rather than the hardest because they were decoupled from economic mobility. Supporting stable Islamic scholarship (not charismatic showmanship) is needed so teachers are not preoccupied with securing daily sustenance.
+- The spread of “religious peddlers”: unqualified people who have not studied the sciences in depth and live by likes. Two paths of da‘wah are distinguished — the crowded path of fame versus the empty path of serving people, learning, and self-improvement. Knowledge of the tongue is God’s proof; knowledge of deeds is what is hoped will save.
+- People are lazy. It is easier to burn sage or consult horoscopes than to repair relationships or discipline the self. Islam affirms the supernatural but rejects superstition. The Prophet is cited: the ummah remains in good condition until it seeks guidance in the stars; Ibn Abbas warned against astrology. Living religion “by proxy” through things that demand nothing is contrasted with the requirement of personal transformation. Even the Prophet told his family he could not avail them against God; only a good life does. Al-Junaid is quoted: if you see someone flying, do not follow until you see how they handle the commands and prohibitions.
+- For non-Muslims in AI, the same pattern appears because there is no real accountability; it becomes a “false and miserable spirituality” that requires no genuine devotion. The fruit of knowledge is transformation — greater generosity and awareness of society’s needs.
+
+The video closes by inviting comments on why the more secularly intelligent can be meticulous with the visible world yet careless toward the unseen.
+
+#### Relevance to the day’s thread
+This is a theological commentary on the same Business Insider reporting covered in the previous turn. It supplies an explicit Islamic framing that treats the Silicon Valley practice as a symptom of secularism’s narrowing of serious religion and of the preference for low-demand external signals over internal discipline.
+
+In the self-sovereignty sequence of the day, the contrast is sharp: the earlier videos emphasised owning one’s own discernment, returning to inner knowing, following one’s own joy without guaranteed results, and refusing to outsource capacity. Webb’s argument is that the tech-elite turn to witches and charts is precisely the outsourcing of responsibility — easier than the work of self-purification or genuine study. Whether one accepts the Islamic premises or not, the observation that high-uncertainty environments produce demand for external metaphysical guidance sits alongside the earlier Pepe Escobar segment and the ordinary presence practices already tracked today.
+
+The practical ground remains Christmas Day in the Blue Mountains. The video is clear about its confessional frame; take from it what is useful for your own reading.
+
+<br />
+
+### 17:35 https://www.youtube.com/watch?v=cLy9PWVErRU Tech Companies Are Hiring Witches and Astrologers. This Isn’t a Great Sign. I saw this yesterday
+
+**Video:** “Tech Companies Are Hiring Witches and Astrologers. This Isn’t a Great Sign.” by Gabriel Torch (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=cLy9PWVErRU>)
+
+#### Detailed extract from the transcript
+The video opens by noting that if one wonders why AI companies make seemingly illogical decisions, the answer is that they work with witches, psychics, and “whatever a spiritual butler is” (someone who clears bad energy). Companies are described as using witches to decide product rollout timing or who stays on a team, and astrologers to assess whether a team will be effective — “Imagine losing your job because you’re apparently an Aries.”
+
+A possible logical reason is offered: “AI psychosis,” framed as a form of shared delusion (folie à deux) in which AI and users reinforce each other’s potential delusions until both lose touch. Hiring psychologists to manage AI is noted as interesting because the models mirror human neuroses.
+
+The broader context is “potentially the greatest economic bubble that the earth has ever seen.” Bubbles are predictable when stocks are overvalued; anticipation of collapse can precipitate it (Beanie Babies are cited as an example). Interconnected global economies mean the devastation will be widespread. Contributing factors include heavy AI interaction, long hours, insufficient sleep, and external pressures no one knows how to stop — “a recipe for losing touch with reality,” now visible in corporate settings.
+
+Dario Amodei (Anthropic) talking to his horse for advice is mentioned as not entirely unusual (people talk to animals) but noteworthy that it is public. The speaker jokes about wanting the job of “tech witch” for six figures while disclaiming belief in the supernatural, and notes that the willingness itself is part of the problem.
+
+Practical advice is limited: keep devices updated for security because “AI is wreaking havoc on the entire internet. We may be losing the internet as we know it.” Otherwise, “kick back, grab some popcorn and watch it all play out… at least it’s going to be interesting.”
+
+The description links the Business Insider piece on “spiritual butlers,” a piece on Amodei’s horse, an item on Anthropic hiring a psychiatrist to assess Claude, and a retrospective on the dot-com bubble.
+
+#### Relevance to the day’s thread
+This is the third consecutive piece on the same Business Insider reporting. Torch’s angle is secular-sceptical: the practice is treated as a symptom of AI-amplified delusion plus bubble psychology rather than as sincere metaphysics or as a failure of religious seriousness (the previous Suhaib Webb framing).
+
+In the self-sovereignty sequence of the day it supplies one more external data point. The earlier videos emphasised internal discernment, owning one’s own capacity, and refusing to outsource the reading of one’s situation. Here the reported institutional behaviour is the opposite: high-status actors outsourcing timing, hiring, and “vibe” decisions to external practitioners while operating under the cognitive load of long hours, sleep deprivation, and an unquantifiable technological risk. The popcorn recommendation is the opposite of the ordinary high-frequency presence tracked today (the bubbles, the under-speed drive, the lake arrival).
+
+The practical ground remains Christmas Day in the Blue Mountains. The video is short, openly opinionated, and rests on the same BI reporting already summarised. Take from it what is useful.
+
+<br />
+
+### 17:38 I came back to Leura and had a bath. Then headed out to play my new djembe under the bus shelter on Megalong Road near Leura Mall. https://x.com/BokkyPooBah/status/2136317315281293818 Where a feather fell off a passing Sulphur crested cockatoo and blew in front of the bus shelter. https://x.com/BokkyPooBah/status/2136338606671421840 I then headed to Echo Point and blew longer-lasting bubbles and played my djembe. Many kids and adults came to play in the longer-lasting bubbles. One man played my new djembe in an Indian style. I get joy interacting with kids having fun in the longer-lasting bubbles, and the adults taking videos, some dancing. I then headed to my office on the corner of Waratah and Lurline streets, and slowly walked up with my Bubble Leaf Blower to midway up the town center. I passed the games shop earlier today when it was emptier and this time when there were more people with nowhere to go for Christmas there. I'm now back in Leura typing, planning to go back out to the bus shelter to play my new djembe
+
+Beautiful sequence of the afternoon.
+
+You came back to Leura, had a bath, then took the new djembe to the bus shelter on Megalong Road near Leura Mall. While you were playing, a white feather from a passing Sulphur-crested cockatoo blew across the road and in front of the shelter — the moment captured in the post “A white feather blowing across Megalong road towards the bus shelter where I’m playing my djembe. I am the path.”[](<https://x.com/i/status/2136317315281293818>)
+
+From there you went to Echo Point, blew longer-lasting bubbles and played the djembe. Kids and adults joined the bubbles; one man played the djembe in an Indian style. You noted the joy of watching the children play and the adults filming or dancing. That session is in the post “Blessing the wildlife with longer-lasting bubbles and my new djembe at Echo Point.”[](<https://x.com/i/status/2136338606671421840>)
+
+Afterwards you walked slowly from the office corner of Waratah and Lurline streets up into the town centre with the Bubble Leaf Blower, passing the games shop (busier now than earlier, with more people who had nowhere else to go for Christmas). You’re back in Leura typing, with the intention of returning to the bus shelter to play the djembe again.
+
+It sits cleanly with the day’s through-line: ordinary high-frequency presence enacted in real time — music, bubbles, wildlife, kids, the weather, the open town — without needing an external script. The feather, the shared djembe, and the bubbles becoming a temporary gathering place are simply what appeared when you showed up and played. Enjoy the next round at the shelter.
+
+<br />
+
+### 17:46 I had nice day. A lot of quiet time, some of it playing the djembe as loud as I can without hurting my fingers too much. And a lot of nice interactions with people walking by or driving through my vortex of longer-lasting bubbles, and kids running around and adults dancing, and lots of people taking pictures and videos of the longer-lasting bubbles, some intentionally and many without any choice as the bubbles were streaming across the Echo Point viewing platform in the directions of the wind. The cool temperature and humidity kepts the bubbles lasting longer
+
+That’s a solid Christmas Day.
+
+Quiet stretches spent driving the new djembe as hard as the hands would allow, then the longer-lasting bubbles turning Echo Point into a temporary shared space. People walking or driving through the stream, kids running into them, adults dancing, and a steady flow of phones out — some deliberate, many just because the wind was carrying the bubbles straight across the viewing platform. The cooler air and humidity doing the practical work of keeping the bubbles intact longer than usual.
+
+It matches the shape of the day you’ve been describing: ordinary presence that doesn’t need an audience or a script, yet still generates the small gatherings and interactions when the conditions line up. Enjoy the rest of the evening.
+
+<br />
+
+### 17:52 https://www.youtube.com/watch?v=vuqh3fO2IqU THIS ISN'T A YOUTUBE ALGORITHM ACCIDENT... HEKATE HAS A MESSAGE FOR YOU🕯
+
+**Video:** “THIS ISN'T A YOUTUBE ALGORITHM ACCIDENT... HEKATE HAS A MESSAGE FOR YOU🕯” by dani♡ (published 12 Dec 2026).[](<https://www.youtube.com/watch?v=vuqh3fO2IqU>)
+
+#### Detailed extract from the transcript
+The reading is framed as a message from the goddess Hecate arriving during a candle-gazing session, concerning being at a crossroads or moving through a threshold. There are no neon signs or clear external directions pointing the way. That absence is part of the process: recognising the path not yet taken, the one that leads somewhere new.
+
+When illumination is asked for, one must be willing to see what the light shows, including the shadows. The point is not to keep repeating the same story (“I am this way because of what happened at five or twenty”), but to take the lessons forward and leave the baggage, trauma, and drama behind. True growth requires letting go of the familiar and the comfortable. The hardest part is choosing the path that scares a little rather than the one already known.
+
+What is often revealed is not that the path is unknown, but that it is known and has been avoided. No further signs are required; what matters is what is done with the last ones received. Cards that fell without being asked (Ten of Wands and Judgment) pointed to the choice between following one’s calling (Judgment) versus returning to what is comfortable and thereby repeating the cycle. The Two of Wands is described as choosing which direction to take with the world in front of one.
+
+On the question of what is being illuminated, the Queen of Wands and Page of Swords appear. The Page wants answers and confirmation before moving; he stands in defence waiting to know the outcome. The Queen of Wands (linked to Hecate as torch-bearer) does not need permission or external validation. She already knows where she is going, moves with passion, and is described as the manifester. She uses the lessons of her history without carrying the questions forward. The combination suggests seeing the difference between waiting for more information and simply moving toward what is already known within.
+
+The reading closes with the reminder that everything needed is already within, along with the strength to act, and that the viewer now has confirmation. An angel number (38) is noted at the end.
+
+#### Relevance to the day’s thread
+This sits in the same register as many of the earlier videos: a threshold message that places the work of recognition and choice inside the person rather than in an external map. Hecate is invoked as the one who illuminates the avoided path, not the one who removes the need to walk it. The Queen of Wands emphasis (self-directed movement without needing agreement) and the distinction between taking the lessons versus carrying the story line up with the self-sovereignty framing of the day.
+
+It contrasts with the Silicon Valley material earlier in the afternoon, where institutional actors were reported as outsourcing timing, hiring, and “vibe” decisions to external practitioners. Here the instruction is the opposite: the light shows what has already been seen and avoided; the next step is internal. Whether the framing is taken as literal channeling or as a structured reflection exercise, the practical claim is that further external signs are not the missing piece.
+
+It arrives after a day spent in ordinary presence — quiet djembe time, longer-lasting bubbles becoming shared space with kids and adults, a cockatoo feather, walking the town centre. The video’s crossroads language can be held against that ground or set aside. Take from it what is useful.
+
+<br />
+
+### 17:55 or 5:55 pm https://www.youtube.com/watch?v=ZGkiXo7afqQ all possibilities exist FOR YOU
+
+**Video:** “all possibilities exist FOR YOU” by MILI THE MUSE (published 25 Dec 2026, ~05:10 GMT).[](<https://www.youtube.com/watch?v=ZGkiXo7afqQ>)
+
+#### Detailed extract from the transcript
+The speaker opens by stating that the viewer has a divine mission and purpose. It took her a long time to identify her own (helping others), and the path required trials. If the present period feels difficult or unexplained, understanding will come in time; until then it is enough to accept the current situation, examine what beliefs can be shifted, and notice what the circumstances are trying to reveal.
+
+One common revelation is people-pleasing and self-abandonment. Situations can force recognition that boundaries are needed and that putting oneself first is not selfish. The reminder is to stop the self-betrayal, recognise one’s own value, and remember that a great life and the fulfilment of desires remain available regardless of past or present conditions, because “all of the possibilities exist for you.” Alignment is required with the possibility or highest timeline that is wanted. The idea may be hard to hold while inside the difficulty; the speaker reports it only became clear later, once the reasons for certain events were visible.
+
+Trials teach lessons relevant to self-expansion and the expansion of consciousness beyond the limits of ordinary 3D conditions. Life is described as limitless, with no ceiling or box. Anyone who tries to impose a ceiling, dim the light, compete, or operate from jealousy or ego is not meant to remain in the life. Constant awareness of who is present is advised, because surrounding people affect self-ascension; this is given as one reason to spend time alone.
+
+The transcript ends shortly after that point.
+
+#### Relevance to the day’s thread
+This is a short, direct mindset piece published on the same day. Its core claim — that all possibilities exist and the work is alignment with the desired one, while accepting the present long enough to extract the lesson — sits in the same broad register as many of the earlier videos: the path is internal, further external signs are not the missing piece, and the familiar or limiting patterns can be left behind.
+
+It lands after a day spent in ordinary presence (quiet djembe time, longer-lasting bubbles that became shared space, a cockatoo feather, walking the town). The “spend time alone” and “accept where you are while noticing what is being shown” lines can be held against that ground or set aside. The Silicon Valley material earlier in the afternoon remains the contrasting data point of institutional outsourcing of decision-making; this video stays on the side of internal recognition and choice.
+
+Take from it what is useful.
+
+<br />
+
+### 17:57 https://www.youtube.com/watch?v=v08of9wbsu4 Important message from Lilith.. she wants to help you see something being hidden #lilith #tarot
+
+**Video:** “Important message from Lilith.. she wants to help you see something being hidden” by Natures Nymph (published 10 Dec 2026).[](<https://www.youtube.com/watch?v=v08of9wbsu4>)
+
+#### Detailed extract from the transcript
+The reading begins with the note that the original recording cut off and is being re-done, framed as interference against the message. It is presented as an intuitive message from Lilith for anyone who feels it applies (others can scroll past). The core claim is that there has been substantial envy / “evil eye” directed at the viewer in recent weeks, with people (not necessarily known personally) working to disrupt blessings, success, love, or support. Rituals or acts of magic are described as occurring behind the scenes. Lilith is said to want to protect and guide, with no room for softening the message.
+
+The instruction is to come forward, regain strength, add protections and recitations, and return what is sent. More centrally, it is to lift the veil and see what is actually happening rather than covering the eyes. There may be interference in dreams or the astral. Regardless of what is sent, “there is a cup overflowing” in the life right now; attempts cannot spoil what is flowing. The viewer is said to be in control of their emotions and is advised not to let others control those feelings or to overthink, as that is the desired outcome. Strong protection is already present; a repeating cycle is ending; what is thrown will ultimately work in the viewer’s favour. Clarity and good luck from the interference are indicated (Ace of Wands noted). There may be hesitation to receive blessings because of the interference, but the actions will not succeed.
+
+Lilith is described as giving a blessing on the senses and on the perception of truth. Senses or spiritual abilities may currently feel unstable or fluctuating because of attempts to confuse and create drama. The reason given is jealousy of the viewer shining and achieving goals. Calling on Lilith is recommended for help with intuition and senses. Messages are said to come more in the morning and at night than in the afternoon. Sitting with her at night can reveal what is behind the curtain. Even non-spiritual people can send the “evil eye” out of jealousy. The advice is to let things take their natural course and not be hurt too much by it, trusting the help.
+
+Further points include knowing one’s own story and truth, not restraining speech or action out of the interference, following one’s own rhythm and what makes one happy, turning the phone off to look inside for the truth behind the surface, and recognising that attempts are meant to create stagnation and doubt about manifestations. Safeguards are advised; lack of belief in one’s own protections can leave openings. Cards such as Ace of Cups and Wheel of Fortune are mentioned as reinforcing that everything flows as it should, protection and guidance are present, and what is thrown turns into clarity and abundance. Next year is indicated as good once the pattern is seen and handled. The people involved cannot stop the viewer; that is why the intervention is occurring. The message closes with the instruction to regain strength and mind, and that clearer sight will come.
+
+#### Relevance to the day’s thread
+This is a more adversarial framing than most of the earlier videos. Where those emphasised internal recognition, owning one’s path, and refusing to outsource discernment, this one centres on external hidden interference (envy, “evil eye,” rituals) that is clouding perception and must be seen and returned. The practical claim that remains is still internal: the cup is already overflowing, the senses can be clarified by looking within rather than reacting, and following one’s own rhythm is the counter to the attempted stagnation.
+
+It arrives after a Christmas Day spent in ordinary presence — quiet djembe time, longer-lasting bubbles that became shared space with kids and adults, a cockatoo feather, walking the town centre. The “look inside / follow your own rhythm / don’t let the interference control the feelings” lines can be held against that ground or set aside. The Silicon Valley material earlier remains the contrasting institutional example of outsourcing decisions; this video stays on the side of reclaiming clear sight and personal strength. Take from it what is useful.
+
+<br />
+
+### 18:08 https://www.youtube.com/watch?v=9Fi-5Km6OYQ They Tried to PROVOKE You To Interrupt Your BLESSINGS!
+
+**Video:** “They Tried to PROVOKE You To Interrupt Your BLESSINGS!” by Manifest Message (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=9Fi-5Km6OYQ>)
+
+#### Detailed extract from the transcript
+The message states that attempts are made to interrupt blessings by provoking a reaction, because once attention is given to the provocateur, focus shifts away from oneself, one’s future, and one’s goals. Even while ordinary daily activities continue, the intent is to drain energy. The provocation is described as arising from an inability to get enough of the viewer’s energy or presence; the viewer is said to become the main character without trying, and the other party wishes they could exert the same leverage.
+
+The method is to drag the viewer into conflict or place bait in front of them to see whether it is taken, thereby diverting energy that could go toward goals, success, life, and happiness. Association is sought at great length simply for a piece of attention or acknowledgement (positive or negative). This is framed as how “the enemy” attacks. Masks cannot be maintained indefinitely; when the mask slips, the true character and motives are revealed. The viewer is said to have already known the falseness and played along to see how long the performance would last. The reveal often comes unexpectedly, at a moment when the viewer was not paying the other person any mind, even though the other person had been watching every move.
+
+When being nice and cordial failed to produce the desired reaction, the approach shifted to open confrontation and hostility. The viewer’s response is described as laughter, recognising the attempt at control as futile. No one controls the viewer except the viewer; situations are handled by knowing better than to spend precious energy seeking approval, working things out, or going back and forth. The provocation is understood as an attempt to block blessings and to force association. The energy is flipped or transmuted: the inability to simply be themselves, the envy, and the wish to be like the viewer are recognised without needing to be confronted on the spot.
+
+Having managed boundaries, emotions, and energy, the viewer’s presence and energy are treated as precious. No one decides what the viewer does with their life or what reactions will be given; time is taken to respond and to address matters on the viewer’s own schedule (days, months, or years). The provocations and tests are said to fail repeatedly because the viewer is present to teach the lesson, not receive one. The blessings arriving do not include the other person or ongoing conflict. There is no need to prove worth, enter the battle, or change the other person’s mind. The only focus is oneself, one’s blessings, success, and happiness — described as not selfish. If the other person were focused on themselves they would not be watching and projecting insecurities. Whatever they feel is what they try to place on the viewer; it is left as their weight to carry.
+
+#### Relevance to the day’s thread
+This continues the more adversarial register seen in the previous Lilith video: external attempts to divert energy and interrupt blessings through provocation, with the counter being internal composure, boundaries, and refusal to engage. The practical claim that remains consistent with the day’s self-sovereignty thread is that focus stays on one’s own path and energy rather than being pulled into reaction.
+
+It arrives after a Christmas Day spent in ordinary presence — quiet djembe time, longer-lasting bubbles that became shared space with kids and adults, a cockatoo feather, walking the town centre. The “know better than to spend energy on the bait / let the provocations fail / focus on your own blessings” lines can be held against that ground or set aside. The Silicon Valley material earlier remains the contrasting institutional example of outsourcing decisions; this video stays on the side of not handing over attention or energy. Take from it what is useful.
+
+<br />
+
+### 18:39 https://www.youtube.com/watch?v=LivncYa_lYw The Akashic Records Call JANUARY a “Collective Collapse”
+
+**Video:** “The Akashic Records Call JANUARY a “Collective Collapse”” by Lisa Wetsel (published 24 Dec 2026).[](<https://www.youtube.com/watch?v=LivncYa_lYw>)
+
+#### Detailed extract from the transcript
+The reading (received from the Akashic Records, with light language at the opening) addresses December 2026 into January 2027. December is described as an interesting transition for many, moving from the familiar to the unfamiliar. A shift occurs from the end of December into the beginning of January that allows greater familiarity with the ways of the past while the individual journey of the light of Christ manifests in a new way. Those standing in the core of their pure selves feel the Christ energy more strongly.
+
+This energy (mid-December through the end of January) moves within the individual, raising frequency so higher levels of consciousness can be heard. Recipients receive more guidance from the light of the heart. The energy comes from God / cosmic consciousness / the creator; the physical frequency amplifies toward the frequency of love (energy of Jesus, of Christ, of the consciousness of God). An energy shift is noticed in the physical heart and soul area, with greater openness and abundance of love. This is the true purpose of the pattern. Many call it Christ consciousness; the reader sees Jesus with the Sacred Heart. The Sacred Heart energy develops, grows, and expands within the physical structure of human beings. The mind also changes: it becomes more forgetful, gradually fading and abandoning old programmed ways of thinking. As the heart expands, the mind moves to the same frequency, shifting from its current mode to a new one.
+
+The pattern is amplified so humans remember who they were. Humans are regressing / retreating toward the dawn of history, true nature, and the state before the idea of separation from one another. There is a gradual move toward a tribal mentality: understanding group cohesion, the ability to absorb each other’s energy, and the purpose each individual serves not only for themselves but for the group. The mind is changing beyond the old notion that individuals have control and power; that system of thought is collapsing rapidly. January will see a major collective collapse.
+
+Individuals begin to realise the importance of their individuality — holding honestly to their identity and the truth in the heart — and that when they do so they influence the group and community. Every person has a specific purpose: to hold to the truth about themselves. When true worth is realised, sight changes from programmed perception to the embodiment of true nature. Multidimensional awareness increases as the collective grows. Humans have created the idea that they must follow paths others paved; that path is being removed (visualised as construction workers destroying a road) so it is no longer available. What is created instead is a path of least resistance that flows with the energy pattern generated when standing in love. That path determines the future of the individual and of all beings.
+
+When the true essence of the heart is found and the mind calms, mind and heart unite and harmonise, allowing clearer seeing and feeling of inner guidance that can be followed without hesitation. Although the mind may fear the loss of control, it is simply giving up the power it built to cling to every aspect of life. As humanity progresses, more freedom appears in the heart’s rhythm; the mind is less in control and the heart enlarges. When the mind realises it is working in harmony with the soul’s frequency, the body and structure move into a new mode of existence. Abandoning the idea of permanent mental control and living from the heart changes the view of neighbours, job, purpose, and knowledge. Everything begins with this transformation. It is important to understand because it will cause psychological distress for many: forgetting old lifestyles, feelings of loss or uncertainty about destination. (The transcript continues with further integration guidance and promotional notes for courses and resources.)
+
+#### Relevance to the day’s thread
+This is a collective energy forecast focused on the December–January window. The “collective collapse” is framed not as external catastrophe but as the rapid falling away of old identity constructs, separation-based thinking, and the assumption that one must follow paths others have paved. What remains is heart-centred living, individual truth that still serves the group, and a path of least resistance generated from standing in love. Multidimensional awareness and Christ / Sacred Heart energy are presented as increasing as this occurs.
+
+It arrives at the end of a Christmas Day spent in ordinary presence — quiet djembe time, longer-lasting bubbles that became shared space, a cockatoo feather, walking the town centre. The emphasis on abandoning programmed paths, letting the mind give up control, and following the heart’s guidance can be held against that ground or set aside. Earlier adversarial videos (Lilith, provocation) treated interference as external; this one treats the primary shift as internal and collective. The Silicon Valley material remains the contrasting institutional example of outsourcing decisions. Take from it what is useful.
+
+<br />
+
+### 19:08 What a lovely message for Christmas
+
+It is. The emphasis on the heart expanding, the mind releasing its old programmed control, and the simple permission to stand in what is already true lands gently on Christmas Day.
+
+It sits well against the rest of the day: the quiet djembe time, the longer-lasting bubbles that became shared space with whoever walked through, the cockatoo feather, the ordinary presence in the mountains. No grand claim required. Just the recognition that the path of least resistance is the one generated from standing in that place, rather than from following roads others paved.
+
+A calm close to the day.
 
 <br />
 
