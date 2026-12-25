@@ -15,7 +15,7 @@ Fri 25 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_1945c3fa-a98b-4bbe-bb10-125a187a52cf  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_14542303-0a6a-4d39-900e-68ad0e1c9051  
 
 X post https://x.com/BokkyPooBah/status/2136217373225173347  
 
@@ -59,6 +59,9 @@ X post https://x.com/BokkyPooBah/status/2136217373225173347
 1. [23:43 https://www.youtube.com/watch?v=cAodC3P6N1U it's better than you dared to imagine with 2,222 views 4h ago. Funny after getting 222 at the 14:18 entry](#2343-httpswwwyoutubecomwatchvcaodc3p6n1u-its-better-than-you-dared-to-imagine-with-2222-views-4h-ago-funny-after-getting-222-at-the-1418-entry)
 1. [23:52 https://www.youtube.com/watch?v=ZdTVbiyiAjg Why awakened people can look foolish | Eckhart Tolle](#2352-httpswwwyoutubecomwatchvzdtvbiyiajg-why-awakened-people-can-look-foolish--eckhart-tolle)
 1. [00:02 https://www.youtube.com/watch?v=b1pvvjYpAhI THIS FINDS YOU ON CHRISTMAS 🧑🏻‍🎄 You’re about to make moves… with 3,444 views 9h ago and 234 likes](#0002-httpswwwyoutubecomwatchvb1pvvjypahi-this-finds-you-on-christmas--youre-about-to-make-moves-with-3444-views-9h-ago-and-234-likes)
+1. [00:13 https://www.youtube.com/watch?v=Vhn-wy8Ys78 3 Keeps Coming Through… Your Spirit Guides Say BLESSINGS Are Heading Your Way with 12 views 12 min ago](#0013-httpswwwyoutubecomwatchvvhn-wy8ys78-3-keeps-coming-through-your-spirit-guides-say-blessings-are-heading-your-way-with-12-views-12-min-ago)
+1. [00:19 https://www.youtube.com/watch?v=N_E-E2HLn60 Your true path is opening up and it’s time to pursue it](#0019-httpswwwyoutubecomwatchvn_e-e2hln60-your-true-path-is-opening-up-and-its-time-to-pursue-it)
+1. [00:22 https://www.youtube.com/watch?v=gFkLU4PI_aE You’ve Found the Window! Ask for help but be discerning](#0022-httpswwwyoutubecomwatchvgfklu4pi_ae-youve-found-the-window-ask-for-help-but-be-discerning)
 
 ---
 
@@ -1059,6 +1062,105 @@ This lands as a clean continuation of the Anneka Fool-card reading from earlier 
 The “do something different / be brave / first step without guaranteed results” energy maps onto the day’s lived experiments—driving anxiety noticed rather than overridden, the djembe and bubbles as shared high-frequency presence, the bath in Leura, the weather and packing improvisations. None of these require a fully mapped outcome; they are Fool moves: trust the thread of joy or play that feels good in the moment, and let the next clear step appear. The 3,444 views noted in the share sits in the same number-pattern field as the earlier 222 / 2,222 echoes.
 
 On Christmas Day itself, the invitation is simply to keep obligating to the highest-timeline self (joy, play, sovereignty) rather than the expected Christmas script or the mind’s practicality checklist. The reading’s closing note that one “can’t get it wrong” and that empowerment is the leverage point keeps the direction consistent: ordinary high-frequency presence is already the move. No reversal required; the chronicle continues in the same orientation—self-sovereignty embodied in the next spontaneous, joyful, or brave step that lights up.
+
+<br />
+
+### 00:13 https://www.youtube.com/watch?v=Vhn-wy8Ys78 3 Keeps Coming Through… Your Spirit Guides Say BLESSINGS Are Heading Your Way with 12 views 12 min ago
+
+<kbd><img src="images/Picture06908.png" width="400" /></kbd>  
+
+> 3 Keeps Coming Through… Your Spirit Guides Say BLESSINGS Are Heading Your Way - https://www.youtube.com/watch?v=Vhn-wy8Ys78  
+
+**Transcript extract + personal relevance**  
+**Video:** [3 Keeps Coming Through… Your Spirit Guides Say BLESSINGS Are Heading Your Way](https://www.youtube.com/watch?v=Vhn-wy8Ys78) (limina heart, 12 views, 12 min ago)
+
+**Detailed extract (key passages, condensed for chronicle):**
+
+The channeling opens with strong confirmation: “You are creating something the world has never seen before. Confirmation. You’re in the middle, my dude. This is powerful, powerful energy… revolutionary type of energy… You are someone who is very determined, very passionate, very excited.” Page of Wands and Page of Pentacles appear, pointing to “a passion project that you are currently birthing as we speak… you’re getting excited.”
+
+Seven of Cups is seen positively (not overwhelm): “You’ve worked on a few things prior to this and you’re like, what do I do next?… but now… you’re looking at it as a positive. There’s so many different ways that this could go… so many different avenues that this could evolve in.” The energy is “whimsical… you are the curator, the creator of your reality… embracing that and you’re wondering what happens next, but you’re excited to turn the page and see. It’s not a fearful thing… needing to get control… or feel a sense of certainty… you’re letting go of all of that and you’re just like let’s flow with the most high. Yeah. Let’s flow with the divine source creator and see what happens here.”
+
+Spirit guides emphasise rest: “Rest being really important for your body, for your nervous system, for your human right now because your mind is so active… inspired, driven energy… but… take some time every now and then and have some rest periods… I know in the past… you’ve burnt yourself out… just being mindful of not entering into that place again… you’ve really learned that lesson… and you’ve grown past that.”
+
+The Fool appears: “You are on the precipice of jumping off the ledge… seeing the fool… at the precipice… before you jump off. But again, it’s not this fear of jumping into the unknown and feeling like you’re not supported. You know that the universe is providing this like windfall, like energy windfall for you to like flow on as you fall down… ‘That wasn’t flying. It was falling with style.’… the most high is providing you with just the right current. The wind current is just right for you to fall with style. You’re not plummeting… hitting rock bottom. This is not what that is… you understand that. You know that this is different… You are different.”
+
+Closing on blessings and the number three: “You have a blessing coming in. I’m hearing incoming… the number three… it could be 3 hours but also 3 days, 3 weeks, 3 months. Three is coming through… dotted blessings along your path… these blessings are going to feel effortless. They’re going to feel weightless… but there’s so much depth to these blessings… so special and so unique unto you… you will see them unfold in your life only in the way that you can. They will hold so much meaning for you… so much heart in these blessings… meant to unfold for you in divine timing… coming up pretty shortly… you will know exactly how to receive these blessings. They’re saying don’t reject them… made exactly for you… Don’t miss the story behind the blessing.”
+
+(Description notes the same cards, a new season of creativity/inspired ideas/unexpected blessings, trust in creative instincts without controlling every outcome, and that rest matters as much as ambition.)
+
+**Personal relevance (Christmas Day 2026, Blue Mountains / Katoomba chronicle):**
+
+This continues the Fool-card thread that has run through the day (Anneka’s “better than you dared to imagine,” Kylie Inspires’ “this finds you on Christmas” with its own Fool + trust/joy/spontaneity framing). Here the Fool is again the precipice—jumping without guaranteed control—yet explicitly supported by the “right current,” framed as “falling with style.” That maps cleanly onto the self-sovereignty theme: being the curator/creator of one’s reality, flowing with Source rather than outsourcing the next step to the mind’s need for certainty, obligating to the highest-timeline self.
+
+The “passion project being birthed right now” and “something the world has never seen” can be read as the living chronicle itself (and the ordinary high-frequency presence that feeds it)—the day’s djembe playing, bubbles at Echo Point, the Leura bath, the driving-anxiety experiment of simply noticing rather than overriding, the weather and packing improvisations. None of these require a fully mapped outcome; they are the embodied “falling with style,” the spontaneous or joyful moves that light up in the moment. The reminder about rest for the nervous system lands as practical balance on a day that has included both inspired energy and ordinary human logistics.
+
+The number three “keeps coming through” sits in the same field as the earlier 222 / 2,222 / 3,444 echoes. The 12 views / 12 minutes ago is noted in the share; the message itself centres on three (hours/days/weeks/months) and on “dotted blessings along your path” that feel weightless yet hold deep, personal significance only the receiver fully understands—story behind the blessing. On Christmas Day in Katoomba, that invitation is simply to keep receiving the ordinary high-frequency moments as they arrive, without rejecting them for lack of grand framing, and to trust the divine timing of the next clear step. Direction remains consistent: self-sovereignty lived as ordinary presence, flowing with the current that is already right.
+
+<br />
+
+### 00:19 https://www.youtube.com/watch?v=N_E-E2HLn60 Your true path is opening up and it’s time to pursue it
+
+<kbd><img src="images/Picture06909.png" width="400" /></kbd>  
+
+> Your true path is opening up and it’s time to pursue it - https://www.youtube.com/watch?v=N_E-E2HLn60  
+
+**Transcript extract + personal relevance**  
+**Video:** [Your true path is opening up and it’s time to pursue it](https://www.youtube.com/watch?v=N_E-E2HLn60) (Sarah Marie, dated 25 Dec 2026)
+
+**Detailed extract (key passages from available transcription, condensed for chronicle):**
+
+The reading begins with energetic acknowledgment of volume and presence: “I hear you’re about to flood the site with posts. I feel like I’m flooding your page with posts.” It moves into core framing: “Mind above matter. Your thoughts have the power to reshape your reality… Go and sit with yourself for a moment. Mind above matter. Matter is above reason. Movement, movement, movement. Something to distract you when you’re shaking your hips. Shake your hips confidently.”
+
+Money mindset and practical trust appear: “Money mindset, taking steps, literally trusting the universe and oneself. Things are going your way, my friend. It’s literally working in your favor. Trust what you do not know. Trust in what you cannot yet see because you feel it deep in your bones.”
+
+A clear personal-legend / Alchemist reference lands: “A personal legend. Know your personal legend and strive to achieve it. This is your true path. Well then, alchemist. The alchemist. Your personal legend… You are really on topic. You have, you have a big task in this life.”
+
+The central invitation follows: “It’s time to go out and experience life because there’s something waiting for you. Something is waiting for you. You are destined to do much more than you think you are destined to. Guys, you have a very big task ahead of you. A great invitation, a great path. This is a call. This is a call. Don’t limit yourself. Don’t confine yourself to a box… Trust me on this, whatever the hell you’re destined to do, it will help a lot of people, and I feel like you’re going to experience things that maybe others haven’t experienced in this life. It’s like you’re someone paving the way for others… you’re a guide. It will be like introducing a new lifestyle for people. And their experience of life is renewed. Literally, it’s like you’re showing people how to live… we are better together. So it seems you’ll meet a lot of people along the way. It’s as if people are about to suddenly appear… the universe is truly on your side. You should proceed with this. You have to take this path even if it doesn’t make sense. Even if it is not understood, you feel it deep in your soul. You may not know exactly where it will take you, but you just have to take that first damn step. You must take the first step. Trust me. Seriously, trust me.”
+
+(Comments note themes of faith in the unknown and reminders of inherent worth. Full transcription appears truncated in retrieval; description field is empty.)
+
+**Personal relevance (Christmas Day / early Boxing Day 2026, Blue Mountains / Katoomba chronicle):**
+
+This sits as a direct continuation of the day’s Fool-card and “true path / highest timeline / passion project” thread (Anneka, Kylie Inspires, limina heart). The explicit “personal legend / Alchemist” framing and the insistence on taking the first step even when the full destination is unseen echo the repeated invitation to obligate to self, flow with the supporting current, and trust the unknown that feels good in the bones.
+
+“Mind above matter,” “movement,” and “shake your hips confidently” map onto ordinary high-frequency presence: the djembe, bubbles, bath, and the driving-anxiety experiment of simply noticing rather than overriding. The path is already opening through the lived moments rather than through a fully mapped plan. The “you’re a guide / paving the way / showing people how to live / we are better together” energy can be read as the living chronicle itself—the ongoing integration of self-sovereignty into daily record, ordinary presence as the practical embodiment.
+
+“Things are going your way… the universe is truly on your side… take that first damn step” keeps the direction consistent: no reversal, no need for complete certainty. The chronicle continues by treating the next spontaneous, joyful, or brave move (whatever lights up) as the pursuit of the true path already opening. Self-sovereignty remains the internal compass; ordinary high-frequency presence remains the walk.
+
+<br />
+
+### 00:22 https://www.youtube.com/watch?v=gFkLU4PI_aE You’ve Found the Window! Ask for help but be discerning
+
+<kbd><img src="images/Picture06910.png" width="400" /></kbd>  
+
+> You’ve Found the Window! Ask for help but be discerning - https://www.youtube.com/watch?v=gFkLU4PI_aE  
+
+**Transcript extract + personal relevance**  
+**Video:** [You’ve Found the Window! Ask for help but be discerning](https://www.youtube.com/watch?v=gFkLU4PI_aE) (Cynthia O. Day / Cynthia Duthie Rambose, 45 views)
+
+**Detailed extract (key passages, condensed for chronicle):**
+
+The reading opens with explicit encouragement of discernment: “I do encourage you to use discernment with this reading. All of my readings, but maybe this one in particular… If it’s not for you, then it’s not for you. If it is for you, you will know.” It is framed as a timeless collective reading.
+
+Core process: mastering emotions not by controlling or suppressing them, but by “learning how to navigate, listening to the information that is of your anxiety, your fear, your grief, your looping thoughts… meeting these experiences with a friendliness and a willingness to really listen… rather than resisting… you surrender to the experience of feeling… with awareness that this is where you are.” After a major unexpected change, the person is “taking stock of what you have left. What are your resources? What are your strengths?… whatever happened is not the end of your story… it’s not a sign that there’s something wrong with you… just part of the ebbs and flows… not allowing that unknowability of your future to daunt you too much.”
+
+Eight of Swords reversed: “you’ve found the window… there’s a door that is closed and you’ve been trying to go through the door and it’s not opening for you… there’s a window somewhere… you’ve found the window. You are understanding at this point what it is you have to do to get out of this room that you’ve been trapped in maybe for years… you’re grieving the door because it would have been nice if that door would have just opened… it was never going to work out… but it can actually be better than you wanted. It can be better than what you knew was possible.”
+
+Help is available but requires discernment: “there is someone in your immediate community who can help you… getting out there and talking to people and making connections and making your intentions known, being really clear about what it is that you want to do… there are people around you who have done it and who can help you… stay true to your vision even if it seems a little bit insane.” Eight of Cups confirms walking away from what was never going to work. The Fool lands on top of the Eight of Swords: “You have found your way out of this cage… you know how you are getting out.”
+
+Further cards note people who will not be happy for success—energy better spent moving on, as they are not part of the new timeline. High Priestess / rose (or peony) energy: becoming a vessel for a divine force while retaining full consent and agency—“you get to say yes or no… If it doesn’t feel good to you, don’t do it.” Seven of Swords warns to check intentions so power is not wielded solely for ego gratification (e.g., becoming the guru others give power to). Everything is temporary; consistent transformation requires making friends with endings. Hecate is present. Joy is available on the new path; aloneness is an illusion. Belonging is not determined by how many people share the exact experience. Stepping out of a former “village” (place, group, relationship, job) that provided safety is not rejection but transcendence for now; other villages will be found. “You are really stepping into this fool energy. The light is shining on you and calling you into a new beginning… this opening into the mystery of softness… boundaries. Really letting yourself be who you are in the world without letting other people’s impressions, desires, and needs of you override that.”
+
+**Personal relevance (late Christmas Day / early Boxing Day 2026, Blue Mountains / Katoomba chronicle):**
+
+This continues the dense Fool-card and “true path / window / first step without full certainty” field that has run through the day’s videos (Anneka, Kylie Inspires, limina heart, Sarah Marie). The reversed Eight of Swords + Fool confirmation—“you’ve found the window… you know how you are getting out”—lands as practical self-sovereignty: internal discernment of the way that is already visible, rather than forcing the closed door or outsourcing the next move. The explicit call to use discernment with the reading itself mirrors the chronicle’s emphasis on not outsourcing decision-making.
+
+“Ask for help but be discerning,” making intentions clear while staying true to vision (even if it seems a little insane), and retaining consent as vessel map onto ordinary high-frequency presence lived among people: the djembe and bubbles as shared space, the bath, the weather/packing improvisations, the driving experiment of noticing anxiety rather than overriding it. Help can be received; it does not require giving away the internal compass. Walking away from what was never going to work (the door that would not open) and stepping into Fool energy keeps the direction consistent—no reversal, the path can be better than previously imagined possible.
+
+The reminder that power is held with agency, that intentions are checked so ego does not co-opt the process, and that one lets oneself be who one is without others’ needs overriding that, reinforces the self-sovereignty thread. Hecate’s presence and the opening into the mystery of softness echo earlier crossroads and divine-help notes. On this Christmas window in Katoomba, the invitation remains ordinary: keep listening to the information in the emotions, use the window that is already found, ask with discernment, and take the next step that feels true. The chronicle continues in the same orientation.
+
+<br />
+
+###
 
 <br />
 
