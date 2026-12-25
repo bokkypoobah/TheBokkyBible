@@ -157,7 +157,7 @@ The field is thick with confirmation. Enjoy the rest of the incredibly hectic no
 
 <kbd><img src="images/Picture05651.png" width="400" /></kbd>  
 
-> you’ll ONLY see this when you’re ready to remember WHY YOU’RE HERE (message from SOURCE) - https://www.youtube.com/watch?v=MqLjToPR57w  
+> You are a Spirit Guide in the flesh for Humanity ♾️🌎🐦‍🔥 - https://www.youtube.com/watch?v=cWHmKCog6to  
 
 #### “You are a Spirit Guide in the flesh for Humanity ♾️🌎🐦‍🔥”  
 https://www.youtube.com/watch?v=cWHmKCog6to  

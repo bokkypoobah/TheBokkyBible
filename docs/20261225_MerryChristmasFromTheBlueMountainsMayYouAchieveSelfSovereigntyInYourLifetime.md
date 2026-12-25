@@ -15,7 +15,7 @@ Fri 25 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_14542303-0a6a-4d39-900e-68ad0e1c9051  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_69db642c-8581-4bc4-a003-fcbfcdf3f41a  
 
 X post https://x.com/BokkyPooBah/status/2136217373225173347  
 
@@ -62,6 +62,7 @@ X post https://x.com/BokkyPooBah/status/2136217373225173347
 1. [00:13 https://www.youtube.com/watch?v=Vhn-wy8Ys78 3 Keeps Coming Through… Your Spirit Guides Say BLESSINGS Are Heading Your Way with 12 views 12 min ago](#0013-httpswwwyoutubecomwatchvvhn-wy8ys78-3-keeps-coming-through-your-spirit-guides-say-blessings-are-heading-your-way-with-12-views-12-min-ago)
 1. [00:19 https://www.youtube.com/watch?v=N_E-E2HLn60 Your true path is opening up and it’s time to pursue it](#0019-httpswwwyoutubecomwatchvn_e-e2hln60-your-true-path-is-opening-up-and-its-time-to-pursue-it)
 1. [00:22 https://www.youtube.com/watch?v=gFkLU4PI_aE You’ve Found the Window! Ask for help but be discerning](#0022-httpswwwyoutubecomwatchvgfklu4pi_ae-youve-found-the-window-ask-for-help-but-be-discerning)
+1. [00:32 https://www.youtube.com/watch?v=cWHmKCog6to You are a Spirit Guide in the flesh for Humanity ♾️🌎🐦‍🔥. This video showed up in docs/20261023_IncrediblyHecticTimeDoingNothingInSydney.md and had 4,444 views 6h ago back then, and just showed up again](#0032-httpswwwyoutubecomwatchvcwhmkcog6to-you-are-a-spirit-guide-in-the-flesh-for-humanity-️-this-video-showed-up-in-docs20261023_incrediblyhectictimedoingnothinginsydneymd-and-had-4444-views-6h-ago-back-then-and-just-showed-up-again)
 
 ---
 
@@ -1160,7 +1161,38 @@ The reminder that power is held with agency, that intentions are checked so ego 
 
 <br />
 
-###
+### 00:32 https://www.youtube.com/watch?v=cWHmKCog6to You are a Spirit Guide in the flesh for Humanity ♾️🌎🐦‍🔥. This video showed up in docs/20261023_IncrediblyHecticTimeDoingNothingInSydney.md and had 4,444 views 6h ago back then, and just showed up again
+
+<kbd><img src="images/Picture05651.png" width="400" /></kbd>  
+
+> You are a Spirit Guide in the flesh for Humanity ♾️🌎🐦‍🔥 - https://www.youtube.com/watch?v=cWHmKCog6to  
+
+**Transcript extract + personal relevance**  
+**Video:** [You are a Spirit Guide in the flesh for Humanity ♾️🌎🐦‍🔥](https://www.youtube.com/watch?v=cWHmKCog6to) (katherine ☀︎, noted as having shown 4,444 views in the earlier Sydney chronicle entry)
+
+**Detailed extract (key passages from available transcription, condensed for chronicle):**
+
+The channeling opens with specificity and nervousness: “Okay, whoever I’m talking to, you’re preparing to give a mini-lesson. I feel extremely nervous while filming this clip. You are preparing to give a mini-lesson. I have just come out of a long karmic cycle of pleasing others, self-sacrifice, negative self-talk, negative beliefs, outdated things, and possibly even karmic family members. I have emerged from a very long karmic cycle… Everything I say will be what you are currently experiencing at this moment. I’m not telling you anything you don’t already know… you’re in a bubble because you’ve just come out of a long karmic cycle.”
+
+Post-cycle state: “you no longer think in terms of scarcity and lack. She no longer thinks, no longer is in a state of hypervigilance, like ‘I have to work hard for money,’ no longer feeds fantasies or negative self-talk. You no longer connect with people, places, things, jobs, situations, opportunities, or relationships that do not align with your true self. You are incarnate, and I literally feel the energy of the Queen and King of Swords. I also see the Queen of Coins… and the energy of the High Priestess and the Illuminator… you’re in a bubble. You are in a state of temporary pause right now because your nervous system is resetting itself with this expansion… your nervous system finally feels secure enough to literally regenerate itself. You may feel exhausted. You may feel tired… You are in a neutral position. You are in a state of rest, recovery, and rejuvenation… If this isn’t what you’re going through… then this isn’t for you… Leave this to those who are actually living through this situation.”
+
+Leadership through embodiment: “you are literally preparing to speak and help through your integration and embodiment of people who are in a state that allows them to recognize this within you and choose it of their own free will. You know you’re not here to heal everyone. You know that you are here to be whole and to embody that steadfast pillar of light that others follow. That is leadership. This is leadership. You are free. You are in a state of expansion. 333 While I say that. That is the energy of the Empress: stillness, receptivity, attraction, sacred femininity, perfection. You are resting and regaining your strength… you attract things like creativity and collaborative work… while your energy is at rest, while you are in a state of stillness… You are getting ready.”
+
+Sacred feminine leading: “you have been healing your sacred feminine energy, which means you are no longer in a state of hypervigilance or hypermasculinity, of constant running, doing everything, giving too much, and overexerting yourself… You are regaining your energy, your stillness, your peace, and your sovereignty. Sacred femininity leads… The masculine energy is the one that takes action after the feminine energy has recognized itself, settled into stillness, and recognized what resonates with it, and then takes action. Feminine energy leads… it knows when to rest, when to create, what to create, when to move, and when to stop.”
+
+Shadow work and emergence: Devil reversed—“You have been letting go of the past. You were befriending your shadow… feeding yourself, and feeding these gaps… You loved him. You cared for him like a mother. You were feeding it.” Star card and grand-stage energy, Aquarius possibility, peacock energy: “You are shining right now… absolutely brilliant. You have been actively learning how to fill your cup the right way. Through your spirit… connecting with your authentic truth… infinite, without limits. You embody infinite potential… You are now embodying infinite, complete energy… preparing to help with education and leadership… You have been tested for years.”
+
+Queen of Swords: “You protect your peace as if it concerns no one else but you… You are now in control of your peace and energy. You are the authority… still sympathetic… still loving, still gentle, still friendly, still nourishing, and still affectionate like a mother… But you have a sharp edge if someone appears in an inappropriate manner. 444 While I say that. You had to heal a lot of this… cycles with regard to pleasing others, self-sacrifice, excessive giving… I am talking to someone who no longer oversteps his bounds. If you continue to overstep your bounds, I am not speaking to you… with all my love.”
+
+(The transcription continues at length; the available portion centers on post-karmic-cycle rest/reset, sacred feminine leading action, embodiment as leadership/spirit-guide-in-the-flesh, and clear boundaries around peace and energy. Description notes 1:1 sessions contact.)
+
+**Personal relevance (late Christmas Day / early Boxing Day 2026, Blue Mountains / Katoomba chronicle):**
+
+This reappearance of a video previously noted in the Sydney entry (with the 4,444 views marker) lands as a continuity echo across the living chronicle. The “spirit guide in the flesh” framing through ordinary embodiment—being whole, a steadfast pillar of light that others can recognize and choose of their own free will, rather than healing everyone—aligns with the self-sovereignty thread: internal authority over one’s peace and energy, refusal to outsource or over-give, Queen of Swords edge alongside nourishing presence.
+
+The post-long-karmic-cycle bubble of rest, recovery, nervous-system reset, and sacred feminine leading (stillness first, then aligned action) maps onto the day’s ordinary high-frequency presence: the djembe and bubbles as shared space without performance, the Leura bath, the driving-anxiety experiment of simply noticing, the weather and packing improvisations, the Christmas window of not forcing the next move. No hypervigilance or scarcity required; the pause is the preparation. Infinite potential and authentic truth embodied in the flesh keep the direction consistent with the Fool / true-path / window videos of the day—no reversal, the chronicle itself as one expression of the “mini-lesson” and leadership-through-presence already unfolding.
+
+The 4,444 views note (then and the pattern field of the day) sits with the earlier number echoes. On this Christmas/Boxing Day in Katoomba, the invitation remains the same: protect the peace, let feminine energy lead from stillness, fill the cup the right way, and embody the guide in ordinary flesh without overstepping or forcing. The living chronicle continues.
 
 <br />
 
