@@ -19,7 +19,7 @@ Sun 27 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_957e289c-c061-4ea8-bee4-c27a6cab73c6  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b79bf42b-21f7-48ab-9c69-4c4ca3394655  
 
 X post https://x.com/BokkyPooBah/status/2136943020067148194  
 
@@ -41,6 +41,7 @@ X post https://x.com/BokkyPooBah/status/2136943020067148194
 1. [09:33 https://www.youtube.com/watch?v=pXTSzg_XueI Is Your THROAT CHAKRA Blocking Your Spiritual Gifts?](#0933-httpswwwyoutubecomwatchvpxtszg_xuei-is-your-throat-chakra-blocking-your-spiritual-gifts)
 1. [09:39 https://www.youtube.com/watch?v=-05dDhynrQg Your Spirit Team Wants You to Hear This Now 💎](#0939-httpswwwyoutubecomwatchv-05ddhynrqg-your-spirit-team-wants-you-to-hear-this-now-)
 1. [09:46 https://www.youtube.com/watch?v=d6dMmnImj5M What's Happening With the Blue Light in Higher Dimensions?](#0946-httpswwwyoutubecomwatchvd6dmmnimj5m-whats-happening-with-the-blue-light-in-higher-dimensions)
+1. [10:19 https://www.youtube.com/watch?v=sqYx3ByC_X8 She Remembers Her Life on Another Planet… Part of Her Is STILL There | Arkayla](#1019-httpswwwyoutubecomwatchvsqyx3byc_x8-she-remembers-her-life-on-another-planet-part-of-her-is-still-there--arkayla)
 
 ---
 
@@ -408,6 +409,50 @@ The other example given by the blue-star beings was similar to the echolocation 
 
 #### Relevance to you
 This continues the frequency, pure-presence, and multidimensional awareness thread. Where earlier messages emphasised holding a clean frequency so recognition, healing, or breakthroughs can occur, melting into well-being so a favorable timeline unfolds, inherent worthiness, clearing the throat so heart frequency flows as clear sound, and spirit-team support for reciprocal relationships and gifts, this one describes an observed blue-light diagnostic activity from higher dimensions (radiant spheres, descending waves, echolocation-like scanning) that is surveying collective consciousness and communication between dimensions. It aligns with the ordinary high-frequency embodiment work and the non-force stance of the Chungo series: the expansion of multidimensional awareness and intuitive sensitivity is already underway as 2027 approaches, and the invitation is to stay grounded, remain curious, and allow spiritual development to unfold naturally rather than force it. The note that we may be slightly ahead of the curve, despite surface appearances, also echoes the confirmation that one is already sufficient and that favorable unfoldings arrive by allowing rather than rearranging. The closing emphasis in the description — that this expansion is not about becoming less human and more spiritual, but about becoming more fully human while discovering more of who we’ve always been — matches the “you against you / better than yesterday” and ordinary presence orientation running through the chronicle.
+
+<br />
+
+### 10:19 https://www.youtube.com/watch?v=sqYx3ByC_X8 She Remembers Her Life on Another Planet… Part of Her Is STILL There | Arkayla
+
+<kbd><img src="images/Picture06950.png" width="400" /></kbd>  
+
+> She Remembers Her Life on Another Planet… Part of Her Is STILL There | Arkayla - https://www.youtube.com/watch?v=sqYx3ByC_X8  
+
+**10:19 — https://www.youtube.com/watch?v=sqYx3ByC_X8**  
+**She Remembers Her Life on Another Planet… Part of Her Is STILL There | Arkayla**  
+Channel: Emilio Ortiz (Just Tap In podcast). Transcript available (long interview).
+
+#### Detailed extract
+Guest Arkayla (Pleiadian channeler, shamanic healer, alchemist) discusses simultaneously existing as a human and an extraterrestrial being. She describes life in an advanced Pleiadian civilization, telepathic communication, her soul agreement before incarnating on Earth, and astral journeys into some of humanity’s darkest places alongside ascended masters. The conversation covers whether extraterrestrial beings are already among us, why humanity cannot perceive them, multidimensional awareness, parallel realities, New Earth timelines, fifth-dimensional consciousness, spiritual alchemy, the nature of time, and why humanity may eventually no longer need channelers. The next frontier of contact may be about awakening the ability to perceive them rather than them arriving.
+
+Origin of the connection: 2018. By then past lives were already coming through; she was doing a lot of shamanic healing and her focus was already in multidimensional space (after a long corporate period and a big shift). She had opened the doorway within herself and had an insatiable curiosity about her place in the universe, what she really is, and what this is all about. She was starting to access astral travel with a mentoring lady. In her first led journey the Pleiadians came straight through with a beautiful loving presence. They reminded her that before she incarnated she gathered with them and expressed the wish to be a voice on their behalf in the world at this time, and asked if she still wanted to do that.
+
+Post-journey she decided she didn’t want to. She had a lot of self-doubt, self-judgment, and shame, and didn’t want to be “the weird one that talked to aliens.” She pushed it away but could always feel them (access through the right side of her head). Through a series of hard times when she asked for help they would come in again saying “we’re here”; she would push them away and think she was crazy. At one point she turned around and said: if you’re who you say you are, and if I’m not going crazy, bring me a sign in the next 12 hours — an iris (she was in Australia). She was angry with God/life. Later that day she met her husband for lunch, opened her computer early, and found an email from a woman who had had a Reiki session with her five years earlier. The email was long and positive; at the very end the woman said she didn’t know if Arkayla remembered, but at the end of the Reiki session all she had said was “I see you surrounded by irises.” Arkayla burst into tears. That opened the door a little. She wouldn’t completely allow them to channel through her at first; they started letting her see the infusion between them.
+
+(The full interview continues with details of living two incarnations at once, life on a Pleiadian planet with five suns, soul contract, telepathy and fifth-dimensional consciousness, training with shamans and ascended masters, awakening past-life memories, mechanics of karma, astral journeys with Hathor and Serapis Bey, transmuting darkness across Earth’s energy grid, spiritual initiations, navigating multiple dimensions, the Pleiadian art of alchemy, a live channeling, what humanity has forgotten about itself, the true nature of time, reclaiming the power of love, the new timeline forming, why darkness is surfacing, what you tune into becoming your reality, the next evolutionary leap, entering the fifth dimension, why Pleiadians are no longer perceived in physical form here, transforming grief through alchemy, and why channeling may soon become obsolete as humanity awakens direct perception.)
+
+#### Relevance to you
+This continues the multidimensional awareness and pure-presence thread. Where earlier messages emphasised holding a clean frequency so recognition or breakthroughs can occur, melting into well-being, inherent worthiness, clearing the throat so heart frequency flows as clear sound, spirit-team support, and observed blue-light diagnostic activity from higher dimensions, this one describes an experience of simultaneously existing as human and Pleiadian — part of her still “there” — with a pre-incarnation agreement to be a voice, and the gradual opening to that infusion after initial resistance and self-doubt. It aligns with the ordinary high-frequency embodiment work and the non-force stance of the Chungo series: the new world is being built right here through increasing conscious awareness of the light field we already are, rather than through external arrival or force. The note that channeling may become obsolete as humanity awakens direct perception also echoes the earlier emphasis on expanding multidimensional sensitivity and becoming more fully human while discovering more of who we’ve always been. The iris sign as confirmation after anger and doubt matches the pattern of wishes being heard and answered through allowing rather than controlling.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
