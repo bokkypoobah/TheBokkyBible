@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Sat 26 Dec 2026
-> Prev: [Fri 25 Dec 2026](20261225_MerryChristmasFromTheBlueMountainsMayYouAchieveSelfSovereigntyInYourLifetime.md) Next: []()
+> Prev: [Fri 25 Dec 2026](20261225_MerryChristmasFromTheBlueMountainsMayYouAchieveSelfSovereigntyInYourLifetime.md) Next: [Sun 27 Dec 2026](20261227_MONICHUNGOPAALTAKAUNIS.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
