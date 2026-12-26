@@ -19,7 +19,7 @@ Sun 27 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_636b2ec3-b3e8-4b18-8480-17ef09f5ccdc  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_9c4e1211-a768-4486-9ffc-852be47fe873  
 
 X post https://x.com/BokkyPooBah/status/2136943020067148194  
 
@@ -38,6 +38,8 @@ X post https://x.com/BokkyPooBah/status/2136943020067148194
 1. [09:04 https://www.youtube.com/watch?v=a_BCe_EMmmg These Words From Stillness Might Be for You](#0904-httpswwwyoutubecomwatchva_bce_emmmg-these-words-from-stillness-might-be-for-you)
 1. [09:12 https://www.youtube.com/watch?v=lNyboYDl0MU You’re being called to MELT into a highly favorable timeline…✨](#0912-httpswwwyoutubecomwatchvlnyboydl0mu-youre-being-called-to-melt-into-a-highly-favorable-timeline)
 1. [09:25 https://www.youtube.com/watch?v=X4RLTg7jrRw the universe will keep sending you this message until you get it](#0925-httpswwwyoutubecomwatchvx4rltg7jrrw-the-universe-will-keep-sending-you-this-message-until-you-get-it)
+1. [09:33 https://www.youtube.com/watch?v=pXTSzg_XueI Is Your THROAT CHAKRA Blocking Your Spiritual Gifts?](#0933-httpswwwyoutubecomwatchvpxtszg_xuei-is-your-throat-chakra-blocking-your-spiritual-gifts)
+1. [09:39 https://www.youtube.com/watch?v=-05dDhynrQg Your Spirit Team Wants You to Hear This Now 💎](#0939-httpswwwyoutubecomwatchv-05ddhynrqg-your-spirit-team-wants-you-to-hear-this-now-)
 
 ---
 
@@ -316,11 +318,59 @@ This continues the self-sovereignty and pure-presence thread. Where earlier mess
 
 <br />
 
-###
+### 09:33 https://www.youtube.com/watch?v=pXTSzg_XueI Is Your THROAT CHAKRA Blocking Your Spiritual Gifts?
+
+<kbd><img src="images/Picture06947.png" width="400" /></kbd>  
+
+> Is Your THROAT CHAKRA Blocking Your Spiritual Gifts? - https://www.youtube.com/watch?v=pXTSzg_XueI  
+
+**09:33 — https://www.youtube.com/watch?v=pXTSzg_XueI**  
+**Is Your THROAT CHAKRA Blocking Your Spiritual Gifts?**  
+Channel: Lisa Wetsel - Akashic Records Consultant. Transcript available.
+
+#### Detailed extract
+They are showing the throat chakra. When the throat is unbalanced or there is disharmony — such as holding back your voice and not speaking in a way that makes you feel free to express yourself — the flow is blocked. The speaker describes a recurring image of a hand placed over her face as a child: “Be quiet. Be quiet. I don’t want to hear what you’re saying.” Words that start to come out have to be swallowed back down. All the times you were interrupted, couldn’t finish what you needed to say, or someone didn’t want to know about your feelings or emotions leave energy stuck.
+
+She references common family patterns of not expressing feelings, and the classic parental line “You’d better stop crying or I’ll give you something to cry about.” Crying was an emotional experience that needed expression, yet speech was cut short instead of being allowed to process what was happening. For men especially, messages like “Take it, be strong. Stop acting like a child.” The result is repression and the sensation of everything being stuck in the throat.
+
+The voice is the aspect that represents the clearest connection between singing and saying God’s words. When the voice is shut off or blocked, the frequency that represents God’s signal from the heart is closed off and tightened, so that words and speech do not come out in their clearest form. The held energy makes the chakra unstable and needs cleansing.
+
+She shares that years earlier at a spiritual fair, two different tarot readers (at opposite ends of the room) independently told her the same thing: she had clearing to do around her heart and throat, and once she did, new spiritual gifts would begin to come through. That is exactly what happened. While clearing the throat over roughly a year and a half, she felt guides cleaning the area, swelling blades, and rearranging her jaw and teeth — all opening the throat. She has been practicing Light Language for about two years. With Light Language you cannot control the words; it flows. To allow the sound to come through in its most spontaneous nature you must relinquish control. If she tries to consciously recreate the sounds, she cannot — her mouth and tongue don’t move the right way, and there is nervousness because she was trained in precise, controlled speech (including speech therapy as a child). The throat becomes so constricted that sounds and energy do not flow freely. When the chakra is polluted, there is not complete freedom to produce the noise, sounds, and energy emanating from you, including the sound that is the voice of God.
+
+#### Relevance to you
+This continues the voice-and-frequency thread that has run through the morning. Where earlier messages emphasised the activating, healing, calming, or breakthrough-producing effect of a genuine voice and pure presence, the need to hold a clean frequency so recognition can occur, and the melting into well-being so a favorable timeline can unfold, this one specifically names the throat chakra as the conduit through which the heart’s frequency becomes audible sound — and how childhood silencing, interruption, and emotional suppression can constrict that conduit, blocking both ordinary free expression and spontaneous spiritual gifts (such as Light Language). It aligns with the ordinary high-frequency circuits (voice in conversation, djembe, park presence), the clean-boundary and self-sovereignty work, and the non-force stance of the Chungo series: the freest and most potent sound arises when control is released and the energy is allowed to flow rather than being swallowed or performed. The connection between heart frequency and spoken word also echoes the “you are a holy temple” and “light others’ fires by being yourself” motifs, with the practical note that clearing held energy in the throat restores the clear channel.
 
 <br />
 
-###
+### 09:39 https://www.youtube.com/watch?v=-05dDhynrQg Your Spirit Team Wants You to Hear This Now 💎
+
+<kbd><img src="images/Picture06948.png" width="400" /></kbd>  
+
+> Your Spirit Team Wants You to Hear This Now 💎 - https://www.youtube.com/watch?v=-05dDhynrQg  
+
+**09:39 — https://www.youtube.com/watch?v=-05dDhynrQg**  
+**Your Spirit Team Wants You to Hear This Now 💎**  
+Channel: Sofia 🦉. Transcript available.
+
+#### Detailed extract
+Welcome message: your spiritual team wants to connect and share something important. There is a sense of direct heart-to-heart connection. They want to share love, clarity of vision, and something you can feel inside but haven’t fully defined. Abundance is flowing, with generous giving and bonds coming together.
+
+You have gone through a process of cleansing and liberation regarding relationships. Many relationships left or were cleansed because you tuned to a different frequency. You are now in harmony with people who give to you as much as you give to them — a different energy. Some people naturally distanced because you no longer felt in tune or able to communicate with them. New people who truly appreciate you are coming. This completes the circle around childhood patterns where you didn’t feel good enough, so you over-gave and energy went out without much returning across all types of relationships. Your spiritual team has been helping you heal that.
+
+Pearl card under the duck: beauty on the horizon after a difficult period. Holy Well card: renewal, self-care, and giving from a place full of abundance — giving yourself time and attention again. Message for today: you are in harmony. It is time to take care of yourself. Relax, take a walk. Do not feel pressured to take care of others (work or personal). You are safe to give yourself time now; this will support your ability to give more later.
+
+Wishing Well card: unexpected gifts are coming. You may be waiting for something or need something (certain relationships, resources flowing), and are not sure where or how they will arrive. This can create the feeling that you should do something. Spirit says it is okay — this is an unexpected gift. You placed your wish in the well; it was heard. We hear you. This is confirmation. Your wish has been heard; we are responding. You can relax. The best thing is to fill your glass and renew your energy, especially these abundant relationships. Wonderful energy here: people of real value enter your life — a friend who really cares and whom you care for in return; perhaps a new neighbor. Positive energies of people entering.
+
+Page of Swords and Nine of Currencies: for some this is about financial matters, wealth, sources of income. Page of Swords means the message is about to arrive (hand reaching for the arrow) — email or message related to work. Nine of Currencies speaks of luxury, ability to buy the clothes you want, travel, a certain lifestyle. You may feel where you are now but would like more freedom; you have made the intention and effort, and this confirms the unexpected gift is on its way. Feeling that you are not doing anything now, but it happens because you have done a lot before. Now is the time to relax and let things come. Confirmation of what you already sense.
+
+Six of Currencies: you are generous, at the service of others (Star card). You follow the directions of Spirit. Nine of Cups: you follow what you feel like doing. You are generous, helping people, supporting the spirit of the world as directed. You bring a lot of hope. You have the ability to follow your dreams, trust spirit guidance, and be provided for because of it. Upgrade from six to nine currencies: from enough to manage expenses and live well, to ready to rise, live more luxuriously, buy more of what you want, travel if it appeals. You have taken the time and provided the service; you deserved it.
+
+Recurring message about the self-esteem wound you have been healing with your spiritual team’s help: whether you are doing enough, whether you are sufficient. For some reason you didn’t feel that you were. You need confirmation in different ways that you are. You are doing enough. You are sufficient. You have earned what you are now and everything coming to you.
+
+Emperor and King of Swords: with this increase in wealth (wishing well), more responsibility in communication. Could mean a promotion, business growth, or a more responsible position in community or as a parent. King of Swords: you have authority. What you say gets done and implemented. You are organizing, arranging things, teams, people, management. Embrace it and start practicing it. Talent for bringing people together harmoniously. This type of emperor is a leader you don’t really feel is leading you in an authoritarian way (“do this now because I said so”); it helps you find your inner authority and lead from it, while still being the authority you turn to for questioning and organizing. He wants you to feel you have your own sense of power. Powerful for relationships and team building. Feeling you want to build a team (support team around home or in career). It forms in a beautiful way where you feel empowered and others feel empowered too. People are very grateful to work with you / alongside you / as their manager. Mutual exchange. This is rare — usually people work only for money and do what is asked because they will be paid. You are not on that frequency. Even though there is money, there is still a sense of human exchange and respect. Shown with Legacy of Light (card seven).
+
+#### Relevance to you
+This continues the self-sovereignty, pure-presence, and non-force thread. Where earlier messages emphasised holding a clean frequency so recognition and breakthroughs can occur, melting into well-being so a favorable timeline unfolds, inherent worthiness already present, and clearing the throat so heart frequency can flow as clear sound, this one frames the spirit team as actively supporting the shift into reciprocal, appreciative relationships and unexpected gifts after the cleansing of over-giving patterns. It aligns with the clean-boundary work, the ordinary high-frequency circuits, and the Chungo series’ preference for substantial mutual presence over one-way performance. The emphasis on self-care, relaxing, and letting wishes already placed in the well be answered by allowing rather than forcing also echoes the melting and stillness messages: the favorable unfolding (abundance, new people of real value, authority that empowers others) arrives when you fill your own glass and trust that the team has heard. The confirmation that you are already doing enough and are sufficient matches the worthiness message received just prior.
 
 <br />
 
