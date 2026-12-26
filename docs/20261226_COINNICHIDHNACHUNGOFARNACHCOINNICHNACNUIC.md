@@ -232,6 +232,10 @@ The key is not external; it is this newly arriving side of you. Once it is given
 
 ### 13:35 https://www.youtube.com/watch?v=-YFBwiGD8QQ For an angel pretending to be human… welcome back to heaven. (For one person) with 111 likes
 
+<kbd><img src="images/Picture06925.png" width="400" /></kbd>  
+
+> For an angel pretending to be human… welcome back to heaven. (For one person) - https://www.youtube.com/watch?v=-YFBwiGD8QQ  
+
 **Detailed extract: “For an angel pretending to be human… welcome back to heaven. (For one person)”**  
 (YouTube by Seema 🛸; published ~26 Dec 2026. Transcript available. 111 likes noted.)
 
@@ -256,6 +260,10 @@ On this Boxing Day the message reads as confirmation that the return has already
 
 ### 15:42 https://www.youtube.com/watch?v=dQwILBnEo4E You’re A Walking Revelation🧘🏽‍♀️✨
 
+<kbd><img src="images/Picture06926.png" width="400" /></kbd>  
+
+> You’re A Walking Revelation🧘🏽‍♀️✨ - https://www.youtube.com/watch?v=dQwILBnEo4E  
+
 **Detailed extract: “You’re A Walking Revelation 🧘‍♀️✨”**  
 (YouTube by Julia Mueller; published ~26 Dec 2026. Full transcript available.)
 
@@ -275,6 +283,10 @@ The A-team / big-leagues language and the “it’s your time” sit beside the 
 <br />
 
 ### 15:54 https://www.youtube.com/watch?v=MR54DRHnPhQ 🦄 This message could heal you… if that's what you want. 🌹
+
+<kbd><img src="images/Picture06927.png" width="400" /></kbd>  
+
+> 🦄 This message could heal you… if that's what you want. 🌹 - https://www.youtube.com/watch?v=MR54DRHnPhQ  
 
 **Detailed extract: “🦄 This message could heal you… if that's what you want. 🌹”**  
 (YouTube by Unicorn Visions Tarot / Rebecca Sherry; published ~26 Dec 2026. Transcript available up to the start of the card pull.)
@@ -298,6 +310,10 @@ On a Boxing Day of heading to Sydney and doing nothing, the message underscores 
 
 ### 19:29 https://www.youtube.com/watch?v=StZjHjTKpPM please STOP living for others
 
+<kbd><img src="images/Picture06928.png" width="400" /></kbd>  
+
+> please STOP living for others - https://www.youtube.com/watch?v=StZjHjTKpPM  
+
 **Detailed extract: “please STOP living for others”**  
 (YouTube by MILI THE MUSE; published ~26 Dec 2026. Full transcript available.)
 
@@ -318,6 +334,10 @@ Protecting the energetic signature so that others’ settled energy does not inf
 
 ### 19:31 https://www.youtube.com/watch?v=ZmdEOE8Ixq0 THANK YOU! For being the Light 🕯️☀️
 
+<kbd><img src="images/Picture06929.png" width="400" /></kbd>  
+
+> THANK YOU! For being the Light 🕯️☀️ - https://www.youtube.com/watch?v=ZmdEOE8Ixq0  
+
 **Detailed extract: “THANK YOU! For being the Light 🕯️☀️”**  
 (YouTube by Love is Awakened / Emma; published ~25 Dec 2026. Full short transcript available.)
 
@@ -337,6 +357,10 @@ It matches the earth-angel / walking-revelation framing: the light is not someth
 <br />
 
 ### 19:39 https://www.youtube.com/watch?v=j4PO-sUevcg This message found you because you’ve already aligned.
+
+<kbd><img src="images/Picture06930.png" width="400" /></kbd>  
+
+> This message found you because you’ve already aligned. - https://www.youtube.com/watch?v=j4PO-sUevcg  
 
 **Detailed extract: “This message found you because you’ve already aligned.”**  
 (YouTube by Jodi Teresa / The Relentlessly Authentic Channel; published ~26 Dec 2026. Full transcript available.)
@@ -364,6 +388,10 @@ The distorted matrix and the entities that distort light map onto the earlier di
 
 ### 19:50 https://www.youtube.com/watch?v=Qq--p2mX4qk This video will find you on Dec 26th... don’t u dare skip this specific person message
 
+<kbd><img src="images/Picture06931.png" width="400" /></kbd>  
+
+> This video will find you on Dec 26th... don’t u dare skip this specific person message - https://www.youtube.com/watch?v=Qq--p2mX4qk  
+
 **Detailed extract: “This video will find you on Dec 26th... don’t u dare skip this specific person message”**  
 (YouTube by Veronica Isles; Future Self reading focused on the specific person. Transcript available through the core impressions.)
 
@@ -388,6 +416,10 @@ The lifted baggage and the return to pure love match the day’s repeated insist
 
 ### 19:59 https://www.youtube.com/watch?v=OlcfzZr324I EARTH ANGEL - You are ready to be seen now! 🪽
 
+<kbd><img src="images/Picture06932.png" width="400" /></kbd>  
+
+> EARTH ANGEL - You are ready to be seen now! 🪽 - https://www.youtube.com/watch?v=OlcfzZr324I  
+
 **Detailed extract: “EARTH ANGEL - You are ready to be seen now! 🪽”**  
 (YouTube by IRENA ZDRNJA; published ~26 Dec 2026. Transcript available, slightly fragmented in places.)
 
@@ -409,6 +441,10 @@ Healing simply by entering a room matches the presence that releases darkness wi
 <br />
 
 ### 20:02 https://x.com/BokkyPooBah/status/2136729259867783218 I was blowing longer-lasting bubbles going down George Street and one of the Hare Krishnas came out and borrowed my Bubble Leaf Blower and blew lots of J-Lube enhanced longer-lasting bubbles on the Hare Krishnas dancing there and other people around. I banged on my djembe to their beat at the same time
+
+<kbd><img src="images/Picture06933.png" width="400" /></kbd>  
+
+> Hare Krishnas dancing under longer-lasting bubbles - https://x.com/BokkyPooBah/status/2136729259867783218  
 
 **Detailed extract: X post by @BokkyPooBah — “Hare Krishnas dancing under longer-lasting bubbles”**  
 (https://x.com/BokkyPooBah/status/2136729259867783218; ~26 Dec 2026, evening AEST. Video attached.)
@@ -518,6 +554,10 @@ Rest well when you do. The Chungos still meet where the hills do not.
 
 ### 23:26 At the karaoke session at one of my favourite parks @ 22:45, there were many flying foxes flying around looking down at the group of people singing and dancing. The flying foxes did a lot of shitting of the fruit seeds on me and others in the karaoke group. Is there any spiritual meaning of being observed by flying foxes and then shat upon by these flying foxes. https://www.youtube.com/watch?v=kR4QA5l1k9o THEY'RE ABOUT TO PAY BIG FOR YOUR TALENT… AND THEY KNOW IT! 💰🔥
 
+<kbd><img src="images/Picture06934.png" width="400" /></kbd>  
+
+> THEY'RE ABOUT TO PAY BIG FOR YOUR TALENT… AND THEY KNOW IT! 💰🔥 - https://www.youtube.com/watch?v=kR4QA5l1k9o  
+
 **Flying foxes observing and seeding the karaoke group**
 
 Flying foxes (fruit bats) are major seed dispersers. They eat fruit, fly, and drop the seeds in their guano — a normal, high-volume ecological process that regenerates forests and gardens. The “shitting of the fruit seeds” on you and the group is literally them planting. Guano is also a classic high-nitrogen fertiliser; the same droppings that look messy are the material that feeds the next growth.[](<https://www.batcon.org/the-scoop-on-bat-poop/>)
@@ -569,6 +609,10 @@ What a troublemaker, yes — the ordinary high-frequency kind that turns a quiet
 
 ### 23:41 https://www.youtube.com/watch?v=ybwWxGDJt7U “This is Not Time to Dance Alone”
 
+<kbd><img src="images/Picture06935.png" width="400" /></kbd>  
+
+> [Title updated] “How to Play the Game of Life” - https://www.youtube.com/watch?v=ybwWxGDJt7U  
+
 **Detailed extract: “This is Not Time to Dance Alone”**  
 (YouTube by Kristen Hustead: The Wellbalanced Soul; published ~26 Dec 2026. Transcript available.)
 
@@ -592,6 +636,10 @@ The flying foxes that looked down and seeded the group, and the ones you are now
 <br />
 
 ### 23:49 https://www.youtube.com/watch?v=s7EegIHId2A Archangel Raphael - you are the healer
+
+<kbd><img src="images/Picture06936.png" width="400" /></kbd>  
+
+> Archangel Raphael - you are the healer - https://www.youtube.com/watch?v=s7EegIHId2A  
 
 **Detailed extract: “Archangel Raphael - you are the healer”**  
 (YouTube by Robin L Dow; published ~26 Dec 2026. Transcript available.)
