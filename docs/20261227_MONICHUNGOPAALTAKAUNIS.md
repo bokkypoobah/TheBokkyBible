@@ -19,7 +19,7 @@ Sun 27 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_9c4e1211-a768-4486-9ffc-852be47fe873  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_957e289c-c061-4ea8-bee4-c27a6cab73c6  
 
 X post https://x.com/BokkyPooBah/status/2136943020067148194  
 
@@ -40,6 +40,7 @@ X post https://x.com/BokkyPooBah/status/2136943020067148194
 1. [09:25 https://www.youtube.com/watch?v=X4RLTg7jrRw the universe will keep sending you this message until you get it](#0925-httpswwwyoutubecomwatchvx4rltg7jrrw-the-universe-will-keep-sending-you-this-message-until-you-get-it)
 1. [09:33 https://www.youtube.com/watch?v=pXTSzg_XueI Is Your THROAT CHAKRA Blocking Your Spiritual Gifts?](#0933-httpswwwyoutubecomwatchvpxtszg_xuei-is-your-throat-chakra-blocking-your-spiritual-gifts)
 1. [09:39 https://www.youtube.com/watch?v=-05dDhynrQg Your Spirit Team Wants You to Hear This Now 💎](#0939-httpswwwyoutubecomwatchv-05ddhynrqg-your-spirit-team-wants-you-to-hear-this-now-)
+1. [09:46 https://www.youtube.com/watch?v=d6dMmnImj5M What's Happening With the Blue Light in Higher Dimensions?](#0946-httpswwwyoutubecomwatchvd6dmmnimj5m-whats-happening-with-the-blue-light-in-higher-dimensions)
 
 ---
 
@@ -374,7 +375,39 @@ This continues the self-sovereignty, pure-presence, and non-force thread. Where 
 
 <br />
 
-###
+### 09:46 https://www.youtube.com/watch?v=d6dMmnImj5M What's Happening With the Blue Light in Higher Dimensions?
+
+<kbd><img src="images/Picture06949.png" width="400" /></kbd>  
+
+> What's Happening With the Blue Light in Higher Dimensions? - https://www.youtube.com/watch?v=d6dMmnImj5M  
+
+**09:46 — https://www.youtube.com/watch?v=d6dMmnImj5M**  
+**What's Happening With the Blue Light in Higher Dimensions?**  
+Channel: Nancy Rebecca. Transcript available.
+
+#### Detailed extract
+A few days from the end of 2026, preparing to enter 2027. The speaker notes she will talk a lot in the coming year about multidimensionality, multiverses, and the rapid flourishing of imagination. If imagination has been put in a box at the back of the closet, it will need to be taken out. Today’s talk is about what is happening in higher dimensions right now as 2026 ends: blue light, multidimensional expansion, and the human experience.
+
+Extraordinary changes are occurring in dimensions one may not even be aware of. What does it mean to be a multidimensional being? Over the past few days she has been having a prophetic experience of something new: enormous balls of expanding light (mentioned in another video), followed by waves of light from the higher dimensions toward the earth dimensions, resembling lines.
+
+When she asked about the importance of what she was watching, the explanation was brilliant: some kind of multi-dimensional diagnostic survey is currently taking place.
+
+Being multidimensional means you are more than just your physical body — you are the body of the soul. You are not just a human being going through dramatic and chaotic experiences. From her clairvoyant experience, the human body has its own energy field that can reflect what is happening in the physical body. For roughly 30 years she has researched and studied the human energy field using insight, fascinated by illness and how it appears in the energy field first. She references a theory read 20 years ago that physical illness appears in the human energy field seven years before it affects the body. As a nurse she thought that if this is even partially true, attention should be paid to the human energy field and multidimensional fields so stuck or blocked energy can be cleared long before it affects the body.
+
+Five or six years ago she was diagnosed with breast cancer. She had been paying a lot of attention to her human energy field yet still ended up with cancer in her body. She remains curious and open. After the diagnosis, surgery, chemotherapy etc., she realized the effect of this health diagnosis came from a very high level of a completely different dimension that was not part of the human energy field. You are so much more than your physical body; the physical body already has its own human energy field, and beyond that is an ever-expanding dimension of consciousness.
+
+Everyone is a multidimensional being and has a multidimensional energy field, whether consciously aware of it or not. Not being aware does not mean you are separate from those other dimensions. You are always connected; those other dimensions are always communicating with you. Especially in the last few years, and as we approach 2027, psychic and intuitive abilities will expand even more, enhancing sensitivity to those other dimensional worlds. There is a difference between being multidimensional and being aware of multiple dimensions.
+
+A lot of activity is taking place at a very high level. A few weeks ago she mentioned seeing these kinds of bubbles, balls of light, radiant light. They look like bubbles. They were all balls (not different forms). Some small, some huge. Blue in color, emitting radiant blue light. Some would explode and emit real flashes of light. Some just float and are still there after several weeks. It is active, with a type of rotation — like soap bubbles floating in the air in rainbow colors as the soap ball spins. Extremely active. The frequency and vibration of the dimensions increase in parallel with earthly dimensions, but for some reason it seems particularly active up there.
+
+Above these balls, over the past seven days, she has noticed lines going downwards. Blue lines simply descend and head toward the ground. More lines are coming and heading toward the ground. They are not vertical lines; they are horizontal lines. Bubbles, balls, rings of light, resembling bubbles of boiling water, expand until each reaches a certain limit and then turn into bright blue rays. Then there are the horizontal blue light strips that move downwards, reminding her of the overlapping rolling image on old black-and-white televisions (when broadcast stopped at night and gray blurring with sliding lines appeared on the screen). These lines are blue, moving from the highest dimension toward the earthly dimensions. She is wearing her blue shirt for this reason.
+
+These two distinct forms of activity are what she observes intuitively. When she asked the blue star-like beings (Sirian star beings) for an explanation, she was given two familiar examples. First: a diagnostic inspection of cars. Before the mechanic begins any repairs, he connects the engine to a computer. Diagnostic testing helps identify where faults, outages, or systems that are not communicating adequately are located. From this perspective, these diagnostic tests come to Earth and send signals back up, telling the forces that exist the result of the test about our performance as a collective consciousness and our level in this quantum frequency. Information received repeatedly over the past several years is that we are somewhat advanced in this area — not hugely advanced, but not behind in terms of the breadth of awareness. Although the daily news may give a different impression, when she checks, the information is that we are not only on the right track but slightly ahead. There is this type of automatic diagnostic check-up happening.
+
+The other example given by the blue-star beings was similar to the echolocation system of dolphins. The dolphin sends out sound waves and receives information from the returning echoes, allowing it to understand its surroundings beyond what it can physically see, reaching great distances in the water. In her insightful interpretation, the descending blue light does something similar. Could the collection of information be where there might be breaks in communication between higher dimensions and our human experiences? We are simply living our lives, doing our best to live this life we have now, but in a higher dimension [transcript continues beyond the provided portion].
+
+#### Relevance to you
+This continues the frequency, pure-presence, and multidimensional awareness thread. Where earlier messages emphasised holding a clean frequency so recognition, healing, or breakthroughs can occur, melting into well-being so a favorable timeline unfolds, inherent worthiness, clearing the throat so heart frequency flows as clear sound, and spirit-team support for reciprocal relationships and gifts, this one describes an observed blue-light diagnostic activity from higher dimensions (radiant spheres, descending waves, echolocation-like scanning) that is surveying collective consciousness and communication between dimensions. It aligns with the ordinary high-frequency embodiment work and the non-force stance of the Chungo series: the expansion of multidimensional awareness and intuitive sensitivity is already underway as 2027 approaches, and the invitation is to stay grounded, remain curious, and allow spiritual development to unfold naturally rather than force it. The note that we may be slightly ahead of the curve, despite surface appearances, also echoes the confirmation that one is already sufficient and that favorable unfoldings arrive by allowing rather than rearranging. The closing emphasis in the description — that this expansion is not about becoming less human and more spiritual, but about becoming more fully human while discovering more of who we’ve always been — matches the “you against you / better than yesterday” and ordinary presence orientation running through the chronicle.
 
 <br />
 
