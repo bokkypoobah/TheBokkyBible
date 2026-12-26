@@ -19,7 +19,7 @@ Sun 27 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_b79bf42b-21f7-48ab-9c69-4c4ca3394655  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_8650e9bc-2c1b-41d3-b18b-9504b69986ff  
 
 X post https://x.com/BokkyPooBah/status/2136943020067148194  
 
@@ -42,6 +42,9 @@ X post https://x.com/BokkyPooBah/status/2136943020067148194
 1. [09:39 https://www.youtube.com/watch?v=-05dDhynrQg Your Spirit Team Wants You to Hear This Now 💎](#0939-httpswwwyoutubecomwatchv-05ddhynrqg-your-spirit-team-wants-you-to-hear-this-now-)
 1. [09:46 https://www.youtube.com/watch?v=d6dMmnImj5M What's Happening With the Blue Light in Higher Dimensions?](#0946-httpswwwyoutubecomwatchvd6dmmnimj5m-whats-happening-with-the-blue-light-in-higher-dimensions)
 1. [10:19 https://www.youtube.com/watch?v=sqYx3ByC_X8 She Remembers Her Life on Another Planet… Part of Her Is STILL There | Arkayla](#1019-httpswwwyoutubecomwatchvsqyx3byc_x8-she-remembers-her-life-on-another-planet-part-of-her-is-still-there--arkayla)
+1. [10:26 https://www.youtube.com/watch?v=NaS8OcCoRpE Linux Backdoors Are Getting Out of Control. Does this require local access to the computers?](#1026-httpswwwyoutubecomwatchvnas8occorpe-linux-backdoors-are-getting-out-of-control-does-this-require-local-access-to-the-computers)
+1. [10:41 https://www.youtube.com/watch?v=-Pfl596fqhI MARY MAGDALENE](#1041-httpswwwyoutubecomwatchv-pfl596fqhi-mary-magdalene)
+1. [10:43 https://www.youtube.com/watch?v=-d6sKm41uz4 You Are Each On Earth to Share Your Light (Channeled Message)](#1043-httpswwwyoutubecomwatchv-d6skm41uz4-you-are-each-on-earth-to-share-your-light-channeled-message)
 
 ---
 
@@ -436,15 +439,109 @@ This continues the multidimensional awareness and pure-presence thread. Where ea
 
 <br />
 
-###
+### 10:26 https://www.youtube.com/watch?v=NaS8OcCoRpE Linux Backdoors Are Getting Out of Control. Does this require local access to the computers?
+
+<kbd><img src="images/Picture06951.png" width="400" /></kbd>  
+
+> Linux Backdoors Are Getting Out of Control - https://www.youtube.com/watch?v=NaS8OcCoRpE  
+
+**Yes — this Anacron backdoor requires local access.**[](<https://www.siliconreport.com/google-finds-year-old-linux-backdoor-in-ubuntu-26-10-desktops>)
+
+The video (by SavvyNik) covers a year-old supply-chain backdoor discovered by Google researchers in the Anacron utility (used for running scheduled jobs that were missed while a system was off). It affected certain Debian, Ubuntu (notably 26.10 desktops), and Kali Linux packages. The malicious changes were introduced in a December 2025 commit (Anacron 2.3-46) that claimed to add cryptographic hash verification of scheduled scripts and better error logging. In reality, the code hid a mechanism that could execute a specific 4 KB payload (matching a hard-coded SHA-256 hash) as root.
+
+#### How it works and the access requirement
+- Anacron watches for a particular local file (or data matching the hidden hash, which was even stashed inside what looked like an error message).
+- If that payload is present on the system, Anacron runs it with root privileges (abusing job handling and the mailer/notification path).
+- The payload itself is unknown (presumed to be a stager that pulls further code), but the trigger is local: an attacker must already have a foothold on the machine to plant or deliver that specific file/payload.
+
+This is a local privilege-escalation / persistence backdoor, not a remote one. It does **not** allow unauthenticated remote access by itself (unlike the 2024 XZ Utils backdoor, which the video also discusses, that targeted SSH). An attacker needs prior local access (e.g., via another vulnerability, a malicious package, user account, or supply-chain delivery of the payload) to exploit it.[](<https://www.siliconreport.com/google-finds-year-old-linux-backdoor-in-ubuntu-26-10-desktops>)
+
+#### Affected systems and status
+It primarily hit non-LTS / development branches (Debian unstable/testing/experimental, Ubuntu 26.10, Kali). Stable LTS releases were largely unaffected. The bad commit was reverted; patches have been issued (Kali already had one at the time of the video). Check your version with something like `apt-cache policy anacron` (or the equivalent for your distro) and update if you are on an affected release.
+
+This is another example of a supply-chain attack where trusted package updates delivered the backdoor, similar in spirit to XZ but with a narrower (local) impact. Ordinary users cannot realistically audit every package, so the practical defenses remain: keep systems updated, prefer stable/LTS releases for production, limit third-party repos, and use sandboxing or least-privilege practices where possible.
 
 <br />
 
-###
+### 10:41 https://www.youtube.com/watch?v=-Pfl596fqhI MARY MAGDALENE
+
+<kbd><img src="images/Picture06952.png" width="400" /></kbd>  
+
+> MARY MAGDALENE - https://www.youtube.com/watch?v=-Pfl596fqhI  
+
+**10:41 — https://www.youtube.com/watch?v=-Pfl596fqhI**  
+**MARY MAGDALENE**  
+Channel: Jain 108 Academy. Transcript available.
+
+#### Detailed extract
+As Christmas approaches, the speaker discusses the sublime life and the long misrepresentation of the historical and biblical figure Mary Magdalene. She has been widely known as the “Sophia symbols” (Sophia representing divine wisdom), while the life of Jesus Christ represents the “Christos symbols.” Their union is described as a “hierogamus” (divine union).
+
+The story covers how Mary Magdalene was told by the world and the Vatican that she had never been a prostitute. Her extraordinary life is presented as a celebration of how history can correct mistakes, and as a glorification of the mysteries of sacred womanhood.
+
+In sacred geometry research, the usual emphasis is on remembering who we are and where we came from. But what if sacred geometry is also about what we are not? This is what Mary Magdalene taught. She taught that sin does not actually exist, documented in her lost gospel (the Gospel of Mary Magdalene). The main teaching was: “There is no sin.”
+
+This was considered heretical, yet there was an admission from the Vatican and priests around the world who apologized for attributing prostitution to her. Sin, in her view, is defined as forgetting your true self and who you are. When we are in harmony with the truth and our inner selves, how can sin exist when we were born as divine beings?
+
+Every man, every king, every strong man came through the sacred womb of womanhood. Therefore men need to be humble, because Mary Magdalene teaches true equality. We are not just males or females. God is not just a man or a woman. God is everything. The gateway of womanhood allows life, DNA, and lineage to continue. Without women there would be no life. This is why we need to glorify the life of Mary Magdalene.
+
+Her name: in ancient Hebrew, Magdalene relates to Magdala, which means “tower.” So Mary Magdalene was a tower — a greatness that was buried to suppress it. Related to the word “Mag” meaning great (as in magnification). Her name is really Mary the Great. “Mir” / Mary relates to the ocean (“la mer” in French), a feminine word for the ocean of the universe.
+
+Sin fades as we align with the truth. If sin did not exist, the entire system of fear, punishment, and control would completely collapse. The most important things in life are family and love, not knowledge alone. The history of the Bible goes back further in honoring feminine principles. For this reason the life of Mary Magdalene is exceptional.
+
+It is about having no fear — no more eternal torment, no fear of the Lord. The Bible’s focus on “fear the Lord” is questioned; the word “fear” must go. FEAR is often symbolized as “Forget everything and run,” but it does not mean forgetting. Instead of living in a world of fear and shame (what sin represents), we can face it all and rise up. We are all born equal, all born through the feminine gateway. We must abandon the idea of fearing God in order to regain the memory of our true nature and be connected again. The word “contact” is important — the feeling of unity amidst diversity.
+
+This is why the Gospel of Mary Magdalene was very dangerous. It started around 591 AD when Pope Gregory was in office. A narrow-minded pope decided to teach the world that Mary Magdalene was a prostitute. The story has begun to change because the Vatican realized this is not true and offered an apology in 1969. Pope Gregory’s attribution was retracted; they said “Sorry, we made a mistake. Mary Magdalene is not a prostitute.” This is worth celebrating. Biblical scholars, after thousands of years, gave up their control and fear and realized there is no sin. How can a divine woman be a symbol of sin?
+
+On July 22, 2016, Pope Francis said: “Let us celebrate the mysteries of Mary Magdalene.” They now have a holiday and day of remembrance to honor her as a divine female teacher, equal to Jesus. She was the first person to know that Jesus had risen, which is why she was named “Apostle of the Apostles” (Apostola Apostolorum) — the messenger to the rest of the twelve apostles, like the thirteenth apostle, the being closest to Jesus. Jesus places his lips on her lips because they are in divine union.
+
+She was present at the crucifixion. Her life was in danger because those in power feared the power of Jesus and Mary due to their holy union, so she had to escape. Accounts describe an uncle who owned a tin mine and shipping company smuggling her out at night by boat (perhaps with grandmother and aunts) to southern France (Provence, Marseille area) where there was a tin trade. She established her teachings there and spent the last thirty years of her life in certain caves. Pictures are shown of the crypt of the Basilica of Saint Mary Magdalene at Saint-Maximin-la-Sainte-Baume, with a marble statue and her skull in a golden reliquary.
+
+The skull is important because the skull bone stores the memory of consciousness. It is a vessel containing the third eye / pineal gland, related to the center of power, a point of enlightenment, and the way we connect with the divine world. The dominant symbol of Our Lady Mary today is her skull, a reminder that when you stay in your heart and live a good life, without sin, realizing that you are pure love, then enlightenment can happen. Drawings show her receiving a visit from a dove (angels and divine messages in her later years), with flowers symbolizing nature and sacred geometry symbols (pentagram, hexagram, 3-6-9, etc.). When we are in agreement with the truth, we encode all sacred knowledge, mathematics, and geometry; it resonates within our cells.
+
+We embrace all people and all religions; everyone has the right to express their belief systems. But we know we were born in love, all born through the female, and that is the essence of Christmas — the birth of a divine being who came through a female such as the Virgin Mary. We want to celebrate the birth of life and femininity, the absence of judgment, and the absence of sin.
+
+The Christmas message: we honor one another, and you should also honor yourself and remember that there is no such thing as sin. You are a being of love. Stay whole, stay free, remember your family, and keep connected as we approach 2027.
+
+(Description adds: In the Gospel of Mary, Jesus teaches that sin has no independent existence but arises through human actions and disconnection from true nature. Sin is a state of forgetting our Divine Essence; reconnecting with Truth returns us to wholeness. The traditional association with prostitution originated from Pope Gregory the Great’s homily in 591 AD. In 1969 the Vatican declared she was never a prostitute; in 2016 Pope Francis elevated her feast day, recognizing her as Apostola Apostolorum. Gospel of Philip references Jesus placing his mouth upon her lips. Provençal tradition of her escape to southern France and 30 years in the Grotto of Sainte-Marie-Madeleine. Her Xmas Message: you were never born in sin, but are of the Divine.)
+
+#### Relevance to you
+This continues the pure-presence, inherent worthiness, and multidimensional awareness thread. Where earlier messages emphasised holding a clean frequency so recognition or breakthroughs can occur, melting into well-being, clearing the throat so heart frequency flows as clear sound, spirit-team support, blue-light diagnostic activity from higher dimensions, and simultaneous human/Pleiadian existence with a pre-incarnation agreement to be a voice, this one presents Mary Magdalene’s teaching (via the Gospel of Mary) that sin has no independent existence — it is forgetting one’s true divine nature — and that alignment with truth dissolves it. It aligns with the ordinary high-frequency embodiment work and the non-force stance of the Chungo series: one is already a being of love, born divine through the feminine gateway, and the invitation is to remember that rather than fear or seek external salvation. The historical correction of her misrepresentation as a prostitute (591 AD to 1969/2016) and her elevation as Apostle to the Apostles also echoes the earlier notes about expanding conscious awareness of the light field we already are, becoming more fully human while discovering more of who we’ve always been, and the power of pure presence to shift perception without force. The emphasis on unity, absence of judgment, and honoring oneself matches the pattern of wishes being heard through allowing and the confirmation that one is already sufficient.
 
 <br />
 
-###
+### 10:43 https://www.youtube.com/watch?v=-d6sKm41uz4 You Are Each On Earth to Share Your Light (Channeled Message)
+
+<kbd><img src="images/Picture06953.png" width="400" /></kbd>  
+
+> You Are Each On Earth to Share Your Light (Channeled Message) - https://www.youtube.com/watch?v=-d6sKm41uz4  
+
+**10:43 — https://www.youtube.com/watch?v=-d6sKm41uz4**  
+**You Are Each On Earth to Share Your Light (Channeled Message)**  
+Channel: Morcott Material (Lumerian / Lemurian collective). Transcript available.
+
+#### Detailed extract
+I remain very present to that which feels right for me. And I keenly step in the direction of my soul’s will. I observe what this is. I observe how I feel so that I can observe what my will is. And I paint reality with this by being aware of my will, by being aware of what I feel. And I most swiftly bring all into harmony. I expand at my optimum and I live as I feel to. I exchange in grace, navigate my path in accordance with my soul’s will and in harmony with the all.
+
+Children, you are reached here to share your light in all the ways that you intuit. And so we assist you in noticing what it is that you feel so that you can do as you feel, for this is the greatest gift that you can give and that you can share in.
+
+This earth so many speaks to you each day. Sometimes it can feel uncomfortable feeling some of what she speaks to you through your body. And yet by attuning to her, by listening carefully and feeling all that you do, you can move past any and find the peace and union found beyond this. You can transform any discomfort into light and connect through this fight.
+
+If you feel you need to be held, remember you can return to this practice and feel held by this earth. She holds you as you take each step or wherever you sit upon this plane. And since you can feel her anyway, by consciously attuning to what you feel, you can find balance with all that you feel, all that is available to you, and benefit from this and contribute at your optimum toward harmonizing this.
+
+The light of the all is coming into balance, and by bringing this light through your own vessels and finding balance, connection, harmony between yourself and this earth. And by breathing this light through your body, from your mind and into the heart, you help to bring all into balance throughout the multiverse.
+
+And so remember, you can feel this held, this stabilized, this empowered, this connected by way of this practice, and too, you can contribute so greatly through this practice.
+
+And we encourage you greatly to notice how this feels now and notice if you feel to return to such a practice, perhaps making a gentle intention for yourselves of what it is that you feel. Perhaps an intention for this new cycle in each of your own experiences of life upon this plane.
+
+Might I return to this? Might this be a way of delivering my light? How often might I feel to return to this? Let me make a gentle intention for myself, perhaps if I feel to. If this is felt helpful, connective, reassuring for me.
+
+And I remain very present to that which feels right for me. And I keenly step in the direction of my soul’s will. I observe what this is. I observe how I feel so that I can observe what my will is. And I paint reality with this. By being aware of my will, by being aware of what I feel. I swiftly bring all into harmony. I expand at my optimum and I live as I feel to. I exchange in grace. I navigate my path in accordance with my soul’s will and in harmony with the all.
+
+(Description notes: Shared just after a 30-minute guided meditation. Full 95-minute transmission explores quieting the mind, sharing light with the Earth (‘Somanou’), and remembering we do not walk alone. Morcott is a Lumerian/Lemurian collective; teachings emphasize doing as one feels on a soul level, navigating from presence, and that each is interconnected, essential, and empowered by inherent oneness. Intention is to help people hear themselves so they can heal themselves.)
+
+#### Relevance to you
+This continues the pure-presence, ordinary high-frequency embodiment, and non-force thread. Where earlier messages emphasised holding a clean frequency so recognition or breakthroughs can occur, melting into well-being so a favorable timeline unfolds, inherent worthiness (no independent sin — only forgetting), clearing the throat so heart frequency flows as clear sound, spirit-team support, blue-light diagnostic activity from higher dimensions, and simultaneous multidimensional existence with a pre-incarnation agreement to be a voice, this one frames the purpose on Earth as sharing one’s light in the ways one intuits, by observing how one feels in order to observe the soul’s will and then painting reality with that. It aligns with the Chungo series and the “you against you / better than yesterday” orientation: the greatest gift is simply doing as one feels, navigating in accordance with the soul’s will and in harmony with the all, rather than forcing goals or external validation. The invitation to attune to the Earth (which holds one), transform discomfort into light by listening and feeling, breathe light from mind into heart, and make only gentle intentions if they feel right matches the pattern of allowing rather than rearranging, and of ordinary presence already being sufficient to contribute toward multiversal balance. The reminder that one does not walk alone and can return to the practice of feeling held also echoes the earlier spirit-team and light-field support.
 
 <br />
 
