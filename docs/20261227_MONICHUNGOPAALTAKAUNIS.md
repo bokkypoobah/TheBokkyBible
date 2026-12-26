@@ -19,7 +19,7 @@ Sun 27 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_d7abc66c-9599-4fe9-8e02-1de758d2e541  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_636b2ec3-b3e8-4b18-8480-17ef09f5ccdc  
 
 X post https://x.com/BokkyPooBah/status/2136943020067148194  
 
@@ -37,6 +37,7 @@ X post https://x.com/BokkyPooBah/status/2136943020067148194
 1. [09:01 https://www.youtube.com/watch?v=3wNhhthiMtc People Are Having BREAKTHROUGHS Because of You… And You Don't Even Realize It with 7.8K views 9 h ago (789)](#0901-httpswwwyoutubecomwatchv3wnhhthimtc-people-are-having-breakthroughs-because-of-you-and-you-dont-even-realize-it-with-78k-views-9-h-ago-789)
 1. [09:04 https://www.youtube.com/watch?v=a_BCe_EMmmg These Words From Stillness Might Be for You](#0904-httpswwwyoutubecomwatchva_bce_emmmg-these-words-from-stillness-might-be-for-you)
 1. [09:12 https://www.youtube.com/watch?v=lNyboYDl0MU You’re being called to MELT into a highly favorable timeline…✨](#0912-httpswwwyoutubecomwatchvlnyboydl0mu-youre-being-called-to-melt-into-a-highly-favorable-timeline)
+1. [09:25 https://www.youtube.com/watch?v=X4RLTg7jrRw the universe will keep sending you this message until you get it](#0925-httpswwwyoutubecomwatchvx4rltg7jrrw-the-universe-will-keep-sending-you-this-message-until-you-get-it)
 
 ---
 
@@ -284,6 +285,42 @@ The message is: learn how to melt and relax, learn how to allow things to happen
 
 #### Relevance to you
 This continues and softens the pure-presence / non-force thread from the morning. Where earlier messages emphasised holding a clean frequency so recognition, healing, or breakthroughs can occur, and the stillness message pointed to peace that does not require outer conditions to change, this one specifically names the gesture of melting — dropping resistance and relaxing into your own well-being and energy field so a more favorable timeline can unfold by allowing rather than forcing. It aligns with the ordinary high-frequency embodiment work, the clean-boundary and “better than yesterday” orientation, and the Chungo series’ preference for playful substance over effortful performance. The emphasis on ease, lightness, and cosmic consciousness working in your favor also echoes the non-manipulative approach that has been consistent across the chronicle: the favorable timeline is entered by melting into what is already available in the present field, not by rearranging circumstances first.
+
+<br />
+
+### 09:25 https://www.youtube.com/watch?v=X4RLTg7jrRw the universe will keep sending you this message until you get it
+
+<kbd><img src="images/Picture06946.png" width="400" /></kbd>  
+
+> the universe will keep sending you this message until you get it - https://www.youtube.com/watch?v=X4RLTg7jrRw  
+
+**09:25 — https://www.youtube.com/watch?v=X4RLTg7jrRw**  
+**the universe will keep sending you this message until you get it**  
+Channel: Star Cor. Transcript available.
+
+#### Detailed extract
+It feels like someone is watching you. You are being examined, monitored, under study. Not in a strange or suspicious way, but simply that you are visible — you are being seen. There is a part of you that is dying, being freed, and fading away by allowing yourself to be seen.
+
+There is a story about the need for a purpose or meaning, and the constant need to become a better version of yourself in order to be worthy. No. You were always worthy. You were born worthy. You are here because you are you. From the place you come from as spirit/self, there is no concept of deserving or not deserving — no dualistic notion of entitlement. You deserve it.
+
+It is as if the soul will not rest until it has received this message in its entirety — in every cell of your body, every atom of your being, and every part of your consciousness. It has been working inside you, in your heart: the things you contemplate, the questions you have, the answers you have found within yourself. It feels like an ongoing process. You have gone through a lot of processing in this intervening space, but it is also a threshold you are about to break through and emerge from.
+
+Your beliefs were holding you back. The stories limited your abilities, but you could see them. You were facing it. You have been divinely and strategically placed in a corner with yourself so that you can enter your heart and discover the truth about what it means to be your own worth. It overflows into every other part of your life. It changes everything. It is a pivotal moment.
+
+This message is for you, the person in question. It has been with the channeler for days; she hadn’t even wanted to record it before, but it is perfect and will find exactly the person it is meant for, at a very specific moment where you can receive it in every cell. The person who started this message is not the same person who ends it, because you listen with your heart, your heart understands it, the truth becomes clearer, and the dots begin to connect. During these minutes the dots in your brain connect and your heart continues to open and flourish, just like your life.
+
+Rainbows may be of interest. There is a shimmering light and a complete light spectrum, a horizon that represents the entire light spectrum. It is as if you see in all colors — you see in entirely new colors, and the full spectrum is now available to you after you have begun to appreciate yourself. This leads to continued expansion of your scope and the scope of your life. Your life changes because of this self-esteem, and you live a life full of color and vitality. You are a beautiful plant and tree, and a wonderful being, whoever you are.
+
+#### Relevance to you
+This continues the self-sovereignty and pure-presence thread. Where earlier messages emphasised holding a clean frequency so others can recognise or receive breakthroughs, melting into well-being so a favorable timeline can unfold, and the stillness that does not require outer conditions to change, this one specifically addresses the core of inherent worthiness: the soul insisting on the message that you are already worthy, already enough, until it is received in every cell. It aligns with the “you against you / better than yesterday,” clean-boundary, and ordinary high-frequency embodiment work — the expansion and full-spectrum visibility arise from recognising the worth that was always present, not from becoming a different version first. The “being seen / under study” motif also echoes the non-force stance of the Chungo series and the quiet circuits: the effect happens through allowing yourself to be visible as you are.
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
