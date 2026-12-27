@@ -1006,6 +1006,10 @@ This is a standard collective “divine masculine / twin-flame style” reading 
 
 ### 18:07 https://www.youtube.com/watch?v=obgVWT4uWVs South Park Brutally Roasted Meghan Markle on Live TV. So funny :-)))
 
+<kbd><img src="images/Picture06966.png" width="400" /></kbd>  
+
+> South Park Brutally Roasted Meghan Markle on Live TV - https://www.youtube.com/watch?v=obgVWT4uWVs  
+
 **Extract / summary**
 
 Channel: Chloe Chatter. Title: “South Park Brutally Roasted Meghan Markle on Live TV”. Posted around 25–26 December 2026. It is a commentary compilation covering the 2023 *South Park* episode “The Worldwide Privacy Tour” (and brief nods to other cartoons such as *Family Guy*) that satirised Harry and Meghan.
@@ -1023,6 +1027,10 @@ You flagged it as funny, so it registers simply as a light, ordinary entertainme
 <br />
 
 ### 18:27 https://www.youtube.com/watch?v=24FxQO-payI Atlantis and 2027!
+
+<kbd><img src="images/Picture06967.png" width="400" /></kbd>  
+
+> Atlantis and 2027! - https://www.youtube.com/watch?v=24FxQO-payI  
 
 **Detailed extract (from the available transcript)**
 
@@ -1132,6 +1140,10 @@ No further requirement is added.
 
 ### 19:36 https://www.youtube.com/watch?v=lTXRmFOTmsI your purpose is to be a f**king VIBE
 
+<kbd><img src="images/Picture06968.png" width="400" /></kbd>  
+
+> your purpose is to be a f**king VIBE - https://www.youtube.com/watch?v=lTXRmFOTmsI  
+
 **Detailed extract (from the available transcript)**
 
 Channel: Anneka. Title: “your purpose is to be a f**king VIBE”. Posted 27 December 2026.
@@ -1152,6 +1164,10 @@ This sits directly with the day’s running thread of ordinary high-frequency pr
 
 ### 20:30 https://www.youtube.com/watch?v=Kwo5WE3c8AQ You are a reminder of their regrets and what they could have done right
 
+<kbd><img src="images/Picture06969.png" width="400" /></kbd>  
+
+> You are a reminder of their regrets and what they could have done right - https://www.youtube.com/watch?v=Kwo5WE3c8AQ  
+
 **Detailed extract (from the available transcript and description)**
 
 Channel: Birhan Assefa. Title: “You are a reminder of their regrets and what they could have done right”. Posted 27 December 2026.
@@ -1169,6 +1185,10 @@ This maps directly onto the day’s logged mirror quality with narcissistic type
 <br />
 
 ### 20:39 https://www.youtube.com/watch?v=WbRHO8bZCRA Your alien guides want you to pay attention to this
+
+<kbd><img src="images/Picture06970.png" width="400" /></kbd>  
+
+> Your alien guides want you to pay attention to this - https://www.youtube.com/watch?v=WbRHO8bZCRA  
 
 **Detailed extract (from the available transcript)**
 
