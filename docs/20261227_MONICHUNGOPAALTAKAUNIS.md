@@ -1210,6 +1210,10 @@ This sits with the day’s emphasis on energy boundaries and not absorbing other
 
 ### 00:25 https://www.youtube.com/watch?v=Q_W9t2hwvFk You've Turned Your PAIN Into POWER… Now Spirit Is Leading You Into PEACE
 
+<kbd><img src="images/Picture06971.png" width="400" /></kbd>  
+
+> You've Turned Your PAIN Into POWER… Now Spirit Is Leading You Into PEACE - https://www.youtube.com/watch?v=Q_W9t2hwvFk  
+
 **Detailed extract (from the available transcript)**
 
 Channel: limina heart. Title: “You've Turned Your PAIN Into POWER… Now Spirit Is Leading You Into PEACE”. Posted 27 December 2026. Channeled message.
@@ -1229,6 +1233,10 @@ This continues the day’s sequence on ordinary high-frequency presence after th
 <br />
 
 ### 00:50 https://www.youtube.com/watch?v=sI0y6Kur1aY The Fact You Didn't Turn Evil Is Insane with 555 views 1h ago
+
+<kbd><img src="images/Picture06972.png" width="400" /></kbd>  
+
+> The Fact You Didn't Turn Evil Is Insane - https://www.youtube.com/watch?v=sI0y6Kur1aY  
 
 **Detailed extract (from the available transcript)**
 
@@ -1272,6 +1280,10 @@ This sits directly with the day’s running themes of clean boundaries and non-h
 <br />
 
 ### 01:18 https://www.youtube.com/watch?v=pvamNgNCarY Success for you multidimensional being looks like THIS; you’re on a HIGHER PATH 🐝🐢✨ with 234 views 1h ago
+
+<kbd><img src="images/Picture06973.png" width="400" /></kbd>  
+
+> Success for you multidimensional being looks like THIS; you’re on a HIGHER PATH 🐝🐢✨ - https://www.youtube.com/watch?v=pvamNgNCarY  
 
 **Detailed extract (from the available transcript)**
 
