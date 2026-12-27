@@ -376,6 +376,7 @@ Awake. Love. Be. 🚀🙏
 1. [Merry Christmas From The Blue Mountains. May You Achieve Self Sovereignty In Your Lifetime](20261225_MerryChristmasFromTheBlueMountainsMayYouAchieveSelfSovereigntyInYourLifetime.md) - Fri 25 Dec 2026
 1. [COINNICHIDH NA CHUNGO FAR NACH COINNICH NA CNUIC](20261226_COINNICHIDHNACHUNGOFARNACHCOINNICHNACNUIC.md) - Sat 26 Dec 2026
 1. [MONI CHUNGO PÄÄLTÄ KAUNIS](20261227_MONICHUNGOPAALTAKAUNIS.md) - Sun 27 Dec 2026
+1. [ICH VERSTEHE NUR CHUNGOHOF](20261228_ICHVERSTEHENURCHUNGOHOF.md) - Mon 28 Dec 2026
 
 See also [Global Table Of Content](GlobalTableOfContent.md)
 
