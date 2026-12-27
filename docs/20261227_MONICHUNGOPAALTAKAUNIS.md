@@ -19,7 +19,7 @@ Sun 27 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_8650e9bc-2c1b-41d3-b18b-9504b69986ff  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_9bea9e83-d9af-4d97-a1cb-9ff25a1afbc1  
 
 X post https://x.com/BokkyPooBah/status/2136943020067148194  
 
@@ -45,6 +45,8 @@ X post https://x.com/BokkyPooBah/status/2136943020067148194
 1. [10:26 https://www.youtube.com/watch?v=NaS8OcCoRpE Linux Backdoors Are Getting Out of Control. Does this require local access to the computers?](#1026-httpswwwyoutubecomwatchvnas8occorpe-linux-backdoors-are-getting-out-of-control-does-this-require-local-access-to-the-computers)
 1. [10:41 https://www.youtube.com/watch?v=-Pfl596fqhI MARY MAGDALENE](#1041-httpswwwyoutubecomwatchv-pfl596fqhi-mary-magdalene)
 1. [10:43 https://www.youtube.com/watch?v=-d6sKm41uz4 You Are Each On Earth to Share Your Light (Channeled Message)](#1043-httpswwwyoutubecomwatchv-d6skm41uz4-you-are-each-on-earth-to-share-your-light-channeled-message)
+1. [14:28 https://www.youtube.com/watch?v=j5gCBapNH-I You Will Impact MANY💯 Higher Leadership is Calling](#1428-httpswwwyoutubecomwatchvj5gcbapnh-i-you-will-impact-many-higher-leadership-is-calling)
+1. [14:50 https://x.com/BokkyPooBah/status/2137000994370462168 I have just picked up a red JBL Charge 6 speaker for AUD 199 and a JBL EasySing Mic Mini Duo for AUD 269, tested them and now have the items charging. I accidentally picked up a JBL EasySing AI Karaoke Mics Full Size (Pair) yesterday while in a rush 15 minutes before the shop closed as I had to take a train to the shop in this suburb that has the item in stock according to their online site. I took the train there again today and picked up the correct item today and paying the difference (although they did not apply a AUD 54 sale discount, so I paid the full price). I'm not going to worry about chasing up the sale discount. This Charge 6 + EasySing Mic Mini Due setup is perfect for my park karaoke sessions when I don't want to take my heavier bike to lug around my JBL BandBox Trio. The Charge 6 weighs 960g. The EasySing mics 37g each + USB-C dongle 25g + charging case 225g = 324g total. The Charge 6 + mics will add ~1.3 kgs to my backpack. I have not worked out how to mount the Charge 6 to the front of my Turkish green electric Brompton chariot so I will continue using my Wonderboom 4. My new package sounds quite nice and can be loud. The mics each have a volume control and a few levels of AI vocal removal from tracks played via Bluetooth](#1450-httpsxcombokkypoobahstatus2137000994370462168-i-have-just-picked-up-a-red-jbl-charge-6-speaker-for-aud-199-and-a-jbl-easysing-mic-mini-duo-for-aud-269-tested-them-and-now-have-the-items-charging-i-accidentally-picked-up-a-jbl-easysing-ai-karaoke-mics-full-size-pair-yesterday-while-in-a-rush-15-minutes-before-the-shop-closed-as-i-had-to-take-a-train-to-the-shop-in-this-suburb-that-has-the-item-in-stock-according-to-their-online-site-i-took-the-train-there-again-today-and-picked-up-the-correct-item-today-and-paying-the-difference-although-they-did-not-apply-a-aud-54-sale-discount-so-i-paid-the-full-price-im-not-going-to-worry-about-chasing-up-the-sale-discount-this-charge-6--easysing-mic-mini-due-setup-is-perfect-for-my-park-karaoke-sessions-when-i-dont-want-to-take-my-heavier-bike-to-lug-around-my-jbl-bandbox-trio-the-charge-6-weighs-960g-the-easysing-mics-37g-each--usb-c-dongle-25g--charging-case-225g--324g-total-the-charge-6--mics-will-add-13-kgs-to-my-backpack-i-have-not-worked-out-how-to-mount-the-charge-6-to-the-front-of-my-turkish-green-electric-brompton-chariot-so-i-will-continue-using-my-wonderboom-4-my-new-package-sounds-quite-nice-and-can-be-loud-the-mics-each-have-a-volume-control-and-a-few-levels-of-ai-vocal-removal-from-tracks-played-via-bluetooth)
 
 ---
 
@@ -542,6 +544,90 @@ And I remain very present to that which feels right for me. And I keenly step in
 
 #### Relevance to you
 This continues the pure-presence, ordinary high-frequency embodiment, and non-force thread. Where earlier messages emphasised holding a clean frequency so recognition or breakthroughs can occur, melting into well-being so a favorable timeline unfolds, inherent worthiness (no independent sin — only forgetting), clearing the throat so heart frequency flows as clear sound, spirit-team support, blue-light diagnostic activity from higher dimensions, and simultaneous multidimensional existence with a pre-incarnation agreement to be a voice, this one frames the purpose on Earth as sharing one’s light in the ways one intuits, by observing how one feels in order to observe the soul’s will and then painting reality with that. It aligns with the Chungo series and the “you against you / better than yesterday” orientation: the greatest gift is simply doing as one feels, navigating in accordance with the soul’s will and in harmony with the all, rather than forcing goals or external validation. The invitation to attune to the Earth (which holds one), transform discomfort into light by listening and feeling, breathe light from mind into heart, and make only gentle intentions if they feel right matches the pattern of allowing rather than rearranging, and of ordinary presence already being sufficient to contribute toward multiversal balance. The reminder that one does not walk alone and can return to the practice of feeling held also echoes the earlier spirit-team and light-field support.
+
+<br />
+
+### 14:28 https://www.youtube.com/watch?v=j5gCBapNH-I You Will Impact MANY💯 Higher Leadership is Calling
+
+<kbd><img src="images/Picture06954.png" width="400" /></kbd>  
+
+> You Will Impact MANY💯 Higher Leadership is Calling - https://www.youtube.com/watch?v=j5gCBapNH-I  
+
+**14:28 — https://www.youtube.com/watch?v=j5gCBapNH-I**  
+**You Will Impact MANY💯 Higher Leadership is Calling**  
+Channel: limina heart. Transcript available (partial; message continues beyond the extracted portion).
+
+#### Detailed extract
+I am speaking to powerful—not powerful, empowered leaders is what your guides just corrected me. They said no, no, no, not powerful, empowered leaders, which is you. And I feel that this message is really, really special because you're encountering like an uplevel in your spiritual gifts and your intuition. You could be someone who doesn't necessarily identify as being someone who's intuitive or who has these abilities, but I am hearing that you will be given more of this because you do have it, even if you don't want to admit it. They're also letting me know that you'll be given more of this, like more stewardship, more people to steward over, to shepherd over. A lot of you could be in school. You have really big dreams of what you want to get out of your career, but it's like you don't see this as a career; you see this as a mission in your life. For others of you, you are current business owners. For still others, I'm seeing platforms—you have some sort of platform or standing where you already reach a lot of people, or a lot of people look up to you, even if you don't know this.
+
+This is something that people admire about you: your ability to be empowered without having this dominating sense of power that you're putting on to other people. You don't make other people feel less than. You make other people see the hidden potential within them. And so that in turn, by empowering other people, it helps them see the greatness in you, and it builds this trust and this relationship between you and these people that you lead or that you influence that could not have been built otherwise.
+
+Yes. And so this is a really, really powerful message for those of you who are in resonance with this because you are the next wave of leaders moving into the future. And it's super important because I feel like what your guides are wanting to bring through is that you are bringing through a new paradigm, like a new way of thinking when it comes to leading other people, when it comes to what that looks like. And in the past, a lot of fear has been yielded against other people, a lot of anger, a lot of these really low dense feelings and vibrations that other people will leverage in order to gain power over others. And it's like you don't see it as that. It's not a power over, it's a power with, it's a power to. It's like me and you are on equal ground. We don't come from the same place but we are both humans and we have our own unique experiences that need to be honored and can be shared, and by sharing them we allow each other to be uplifted through that and then you become stronger and I become stronger and everybody wins. Like it's a win-win situation. Steven Covey’s seven habits of highly effective people is coming through—create a win-win for everyone. This is the new wave of leadership. This is the new wave of what it looks like to not only lead people, but be in community with other people, because when you're in community with other people, it's like you can relate to them on a whole new level.
+
+Yes, you're leading these people, other people look up to you, but at the same time, it's like you're relatable because you've been through what other people have been through and you talk about it—that's the most important part. There's this vulnerability that you share. And in showing this vulnerability, you show others that you are just like them and that they have so much that they can access within themselves. And it's like they see you and they're really impressed by everything that you've accomplished or what you do or how you speak, or there's something about you that other people just look at you and they're like, "Wow, that's impressive. I could never do that." But it's like you show them that yes, in fact, you can do this—in your own way, in your own flavor, in your own style. Let me show you how awesome you are. And then other people start to see this and they're like, "Wow, I am pretty awesome at being me, at bringing to the party what only I can bring to the party of life." And so then it becomes this beautiful moment of showing other people that they are in fact leaders themselves. It's like you're a leader by example. You don't tell other people this is the way forward, this is the way to go, good luck. You relate to people because you have been through so many heavy things in the past. Not only have you walked through them, but you actively share them in an appropriate way. There's not this oversharing aspect to you. You share your soft parts with other people. You share your vulnerabilities in a way that makes sense, in a way that brings other people closer to you. Again, there's this relatability aspect. They trust you when this happens. There's a sense of relationship that comes through where it's like we're in this together. And then everyone feels the sense of kinship from that. This is the sense of community. This is the sense of group that you're building. If you're a business owner, this is what you're building with your employees. If you have a platform, this is how you're building this community with other people who see you, who witness you, who experience you with whatever it is that you do or produce or create.
+
+There's something here about you being this new wave of a leader that we have never seen before in this world, but it is so necessary. It is so needed. And it's like you carry this higher consciousness with you into everything that you do. Even if it's just a simple conversation at the grocery store, like by you saying a genuine compliment to another person, by you actively uplifting someone else and by showing them how awesome they are—just things like that where you notice things in other people that other people don't notice in themselves. People will ask questions and you're like, "That's a really good question," and they stop and think and they're like, "Yeah, that really was a good question. Cool, I'm a good question asker." It's like this art of conversation, this art of being able to show other people their own special personal brand of greatness, of brilliance. By you showing other people this, other people reflect that back to you and they're like, "Wow, that person's really cool." Because you make them feel special. You make them feel invited. You make them feel worthy and mattered. And so they in turn look at you and they're like, "Oh my gosh, that person's amazing." And you don't do it for that intention, but that's just the byproduct of how it happens.
+
+And so what I'm getting with you specifically, I took notes. Okay. So, there's this thing about you going through multiple dark nights of the soul in your lifetime. And what I was seeing was these big boots and then I was hearing like boots of confidence. So there's something about you having a whole new level of confidence to who you are, to what you do. And with you going through these dark nights of the soul, I'm hearing that being in the darkness was really trying for you. It really tested you, but it gave you night vision. So going through the dark nights of the soul gave you this night vision. And when you step into the light, because I was seeing you going from the darkness to the light, like stepping over this threshold type of an energy. And when you step into the light, you're able to discern better people, places, things. You may have had to leave behind friendships or family members in the past that were toxic or draining or maybe you guys just didn't align anymore. But it's like stepping into the light, you're able to better see manipulations or illusions or things that look good but actually are not serving you, actually are not for your highest good. And so this is how you're able to utilize this night vision that you were given in the dark night of the soul. And your spirit guides are saying here that this is going to be really important moving forward. This ties back to what I was saying at the very beginning where your gifts are being upleveled—your intuition, all of your spiritual gifts [transcript continues].
+
+#### Relevance to you
+This continues the pure-presence, ordinary high-frequency embodiment, and non-force thread. Where earlier messages emphasised holding a clean frequency so recognition or breakthroughs can occur, melting into well-being, inherent worthiness (no independent sin), clearing the throat so heart frequency flows as clear sound, spirit-team support, blue-light diagnostic activity from higher dimensions, simultaneous multidimensional existence, and sharing light by observing the soul’s will, this one frames the next wave of leadership as empowered rather than dominating—power with rather than power over, win-win, relatability through appropriate vulnerability, and noticing the hidden potential in others so they see it in themselves. It aligns with the Chungo series and the “you against you / better than yesterday” orientation: ordinary presence already uplifts without force or domination, builds trust and community through being relatable and human, and carries higher consciousness into everyday moments (even a grocery-store compliment). The note that dark nights of the soul gave “night vision” for better discernment of what is truly serving also matches the pattern of allowing and clearing rather than forcing, and of becoming more fully human while discovering more of who one has always been. The uplevel in intuition and stewardship, even for those who do not identify as intuitive, echoes the earlier expansions of multidimensional sensitivity and the invitation to simply do as one feels.
+
+<br />
+
+### 14:50 https://x.com/BokkyPooBah/status/2137000994370462168 I have just picked up a red JBL Charge 6 speaker for AUD 199 and a JBL EasySing Mic Mini Duo for AUD 269, tested them and now have the items charging. I accidentally picked up a JBL EasySing AI Karaoke Mics Full Size (Pair) yesterday while in a rush 15 minutes before the shop closed as I had to take a train to the shop in this suburb that has the item in stock according to their online site. I took the train there again today and picked up the correct item today and paying the difference (although they did not apply a AUD 54 sale discount, so I paid the full price). I'm not going to worry about chasing up the sale discount. This Charge 6 + EasySing Mic Mini Due setup is perfect for my park karaoke sessions when I don't want to take my heavier bike to lug around my JBL BandBox Trio. The Charge 6 weighs 960g. The EasySing mics 37g each + USB-C dongle 25g + charging case 225g = 324g total. The Charge 6 + mics will add ~1.3 kgs to my backpack. I have not worked out how to mount the Charge 6 to the front of my Turkish green electric Brompton chariot so I will continue using my Wonderboom 4. My new package sounds quite nice and can be loud. The mics each have a volume control and a few levels of AI vocal removal from tracks played via Bluetooth
+
+<kbd><img src="images/Picture06955.png" width="400" /></kbd>  
+
+> Good afternoon beautiful kings, queens, NPCs and bots!  
+>  
+> BBQ pork with rice and a longan drink. And a JBL Charge 6 speaker and a JBL EasySing Mic Mini Duo for karaoke in the park.  
+>  
+> THANK YOU FOR YOUR ATTENTION TO THIS MATTER!  
+>  
+> #chadlife #dowhatyouwanttodo #bewhoyouwanttobe  
+>  
+> https://x.com/BokkyPooBah/status/2137000994370462168  
+
+**14:50 — https://x.com/BokkyPooBah/status/2137000994370462168**
+
+Good afternoon beautiful kings, queens, NPCs and bots!
+
+BBQ pork with rice and a longan drink. And a JBL Charge 6 speaker and a JBL EasySing Mic Mini Duo for karaoke in the park.
+
+THANK YOU FOR YOUR ATTENTION TO THIS MATTER!
+
+#chadlife #dowhatyouwanttodo #bewhoyouwanttobe
+
+The Charge 6 (960 g) + EasySing Mic Mini Duo (mics 37 g each + USB-C dongle 25 g + charging case 225 g ≈ 324 g) is a clean lightweight pairing for park sessions when the BandBox Trio + heavier bike is more than needed. Total added backpack weight ~1.3 kg keeps the circuit practical. Your note that the package already sounds quite nice and can be loud, with per-mic volume and multiple AI vocal-removal levels on Bluetooth tracks, matches the product design: the Mini Duo’s edge-AI dongle does real-time vocal reduction (typically 25/50/100 %) without needing pre-made karaoke tracks, and it pairs natively with the Charge 6 via the USB-C dongle.
+
+The earlier mix-up with the full-size EasySing AI Karaoke Mics pair, the same-day train return for the correct Mini Duo, and the decision not to chase the missed AUD 54 discount all sit comfortably with the ordinary-presence thread: get the right tool for the actual use case, test it, charge it, and move on. No need to force the perfect price when the functional outcome is already in hand.
+
+Continuing with the Wonderboom 4 on the Turkish green electric Brompton until a front-mount solution for the Charge 6 appears is also consistent — use what is already working rather than rearranging the whole setup. The new combination simply expands the options for the park karaoke circuit without adding unnecessary weight or complication. Enjoy the sessions.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
