@@ -19,7 +19,7 @@ Mon 28 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_f1156b51-ba90-4190-a8ff-61f74b9749ae  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_14c82cb3-27c4-4760-b4ac-e40a97cd639a  
 
 X post https://x.com/BokkyPooBah/status/2137305789304074284  
 
@@ -47,6 +47,10 @@ X post https://x.com/BokkyPooBah/status/2137305789304074284
 1. [13:42 https://www.youtube.com/watch?v=yYsEZia9UlA Confirmation: Your Blessings Are Coming In Multiples ✅🪄](#1342-httpswwwyoutubecomwatchvyysezia9ula-confirmation-your-blessings-are-coming-in-multiples-)
 1. [13:50 https://www.youtube.com/watch?v=FYyjNE5V574 God Knows You're Searching For Happiness In All The Wrong Places with 666 views 10h ago](#1350-httpswwwyoutubecomwatchvfyyjne5v574-god-knows-youre-searching-for-happiness-in-all-the-wrong-places-with-666-views-10h-ago)
 1. [14:05 https://www.youtube.com/watch?v=37TgvgniHYE you finally accept who you are with no resistance](#1405-httpswwwyoutubecomwatchv37tgvgnihye-you-finally-accept-who-you-are-with-no-resistance)
+1. [14:39 https://www.youtube.com/watch?v=06sO0lWTXaI JESUS DID NOT COME TO SAVE YOU. NEITHER ARE THE ALIENS.](#1439-httpswwwyoutubecomwatchv06so0lwtxai-jesus-did-not-come-to-save-you-neither-are-the-aliens)
+1. [15:44 https://www.youtube.com/watch?v=QU-E35lzgYk The Loopty Loo of Love](#1544-httpswwwyoutubecomwatchvqu-e35lzgyk-the-loopty-loo-of-love)
+1. [15:47 https://www.youtube.com/watch?v=HOqeJyJImoI How to Know You Are A Divine Feminine And Met Your Twin - Message from God](#1547-httpswwwyoutubecomwatchvhoqejyjimoi-how-to-know-you-are-a-divine-feminine-and-met-your-twin---message-from-god)
+1. [15:59 https://www.youtube.com/watch?v=Tb3BIVBE7tI well, aren't you just the talk of the town...](#1559-httpswwwyoutubecomwatchvtb3bivbe7ti-well-arent-you-just-the-talk-of-the-town)
 
 ---
 
@@ -513,19 +517,97 @@ This continues the self-sovereignty and ordinary high-frequency presence thread.
 
 <br />
 
-###
+### 14:39 https://www.youtube.com/watch?v=06sO0lWTXaI JESUS DID NOT COME TO SAVE YOU. NEITHER ARE THE ALIENS.
+
+<kbd><img src="images/Picture06995.png" width="400" /></kbd>  
+
+> JESUS DID NOT COME TO SAVE YOU. NEITHER ARE THE ALIENS. - https://www.youtube.com/watch?v=06sO0lWTXaI  
+
+**14:39 – JESUS DID NOT COME TO SAVE YOU. NEITHER ARE THE ALIENS.**  
+(Emily H. Eaton | Divine Magick, final channelled message of 2026)
+
+#### Detailed extract
+The clip opens by stating that Jesus did not come to save sinners and that aliens will not come to save humanity. Jesus never wanted to be worshipped; he never saw anyone as inferior. He saw all as equals sharing the same goal of moving forward on the journey. He never regarded people as sinners or as needing saving; he did not come as a saviour. The same applies to spacecraft. No saviour is required. Human beings are the source of their own strength and energise their lives through their intentions.
+
+One of the most important teachings received is that light and darkness move together toward balance. It is not possible to be pure love and light; anyone approaching that state is, by definition, unbalanced. Everyone carries both light and darkness and moves toward balance. Permission is given to feel whatever is present. Some greet the holiday season with resistance, sadness or resentment; that energy is acceptable. However the season is approached, it remains an opportunity to close the year with gratitude and authority, recognising that even the difficult events contributed to the person one is today.
+
+The threshold itself carries energy and power. Human beings are the source of that power and deliberately direct it toward what they wish to create. They are the ones who cross the threshold and create what lies on the other side. Human life is meant to be lived in both light and darkness. It is temporary yet meaningful and essential—one pixel in the larger picture of the soul’s journey, insignificant relative to the whole yet indispensable. The counsel is to be oneself, to be bold, to be selfish, to put the oxygen mask on first, to give from an overflowing cup, to focus on the core, and to be beautiful for one’s own sake. What is done is done for the self.
+
+Aliens, God and Jesus do not expect worship or sacrifices offered to gain favour. They want human beings to be fully human for their own sake. Humanity is not to be transcended, darkness is not to be eliminated, and connection to the higher consciousness already possessed is not to be earned through sacrifice, suffering or service. The purpose is to experience divinity fully through humanity.
+
+2026 is described as the year in which the architecture and structure of existence were expanded. 2027 is the year of practice. The invitation for crossing the threshold is to move through the days with inner knowing rather than belief, with discernment rather than blind faith, and with love rather than fear.
+
+#### Relevance to you
+This continues the self-sovereignty and ordinary high-frequency presence thread. The refusal of external saviours and the insistence on experiencing divinity through humanity map directly onto the unhurried circuits already under way—the park bench, the mounted Charge 6, the EasySing mic testing, the open-air sessions—as the lived practice of being fully human rather than waiting for rescue or transcendence. The balance of light and darkness without the requirement to eliminate shadow fits the clean-boundary stance that neither denies nor re-enters the old non-reciprocal mirrors. Authority over one’s own life and the direction of power toward what is chosen align with the self-sovereign pace that does not force outcomes. The shift from architecture (understanding) to practice (2027) is already occurring in the ordinary actions themselves; no additional belief structure is required. The invitation to inner knowing, discernment and love rather than fear or blind faith is the stance already held.
 
 <br />
 
-###
+### 15:44 https://www.youtube.com/watch?v=QU-E35lzgYk The Loopty Loo of Love
+
+<kbd><img src="images/Picture06996.png" width="400" /></kbd>  
+
+> The Loopty Loo of Love - https://www.youtube.com/watch?v=QU-E35lzgYk  
+
+**15:44 – The Loopty Loo of Love**  
+(Lovelution / Chatara, ~27 Dec 2026)
+
+#### Detailed extract
+The speaker begins by noting that the words arrive after the mind has been set aside so the divine can shine. Light, warmth, love, hugs, inspiration and gratitude are felt, following long periods of isolation, separation, sadness, trauma and the sight of widespread suffering. A life dedicated to helping people has shown that one person’s life cannot be changed unless all lives are changed. The microcosm–macrocosm relation is named: the change begins with the self. No one can change another; only the self can be changed.
+
+The “loop-de-loop of love” is the secret: when the self changes, the world changes, because the self is a divine reflection. Looking into any being’s eyes with eyes wise beyond a single lifetime reveals that all are light, all are love, all are bright. Individuality bursts forth in an instant; each receives a story and becomes its own “I Am.” Without one another there would be no story. Every teacher has played a role; Earth School has supplied the opportunities for learning. A transition is under way to a new mode of learning. Bodies are upgrading; the starlight field is spiralling so that lucidity becomes easier, dreams deepen, and the channel for beings who come to free, love and help grows clearer.
+
+The speaker experiences being used in this time to create a revolution of love. It is not the hour of a single Messiah; all beings are arriving. Every being stands on the Earth receiving her love. The elements move through as magic. Trust is placed in the molecules that move the body. Even in darkness and fear it is possible to move forward through the place of not-knowing, the ground being created as each step is taken. Everything around is a projected screen of love. The response is gratitude: ready to graduate the last class and begin the new one. This is soul school, lived while still in a body that is itself transitioning into higher dimensions. The tools will be sound vibrations, inspirations, stories, songs and dances.
+
+The speaker (Chitaara) describes herself as a rainbow bridge between worlds—youth and elder, death and rebirth, darkness and light—ready to step into power as reminder, reflector and amplifier. Gifts and wisdom are offered, and others are called to share their own. As the greatest mysteries are shared, others will be inspired to share theirs. The closing is the loop itself: love loops; start spreading it; spread the light; be bright; we got this.
+
+#### Relevance to you
+This continues the self-sovereignty and ordinary high-frequency presence thread. The loop-de-loop—that changing the self changes the world because the self is a divine reflection—maps onto the unhurried circuits already under way. The park bench sessions, the mounted Charge 6, the EasySing mic testing and the open-air presence are the ordinary change of self that constitutes the loop; no separate effort to alter others is required. The recognition that one can change only the self fits the clean-boundary stance with non-reciprocal dynamics. The body-upgrade and easier lucidity notes sit beside the concrete gear work and voice experiments as the practical form of the transition, rather than as a special technique. Spreading the light by being bright aligns with the vibe already held; the invitation to share one’s own mysteries is already answered by the daily chronicle itself. No additional action is indicated.
 
 <br />
 
-###
+### 15:47 https://www.youtube.com/watch?v=HOqeJyJImoI How to Know You Are A Divine Feminine And Met Your Twin - Message from God
+
+<kbd><img src="images/Picture06997.png" width="400" /></kbd>  
+
+> How to Know You Are A Divine Feminine And Met Your Twin - Message from God - https://www.youtube.com/watch?v=HOqeJyJImoI  
+
+**15:47 – How to Know You Are A Divine Feminine And Met Your Twin - Message from God**  
+(Twin Souls 1221, ~27 Dec 2026)
+
+#### Detailed extract
+The message is addressed to sacred feminine energies. Life has contained many challenges that required strength and hardness; others around appeared to live easier, more comfortable lives. A sensitivity has always been carried that others often did not understand, leading to descriptions of being exaggerated, overly sensitive or too emotional. This produced a pattern of being hard on the self. Accepting the self was not always easy. Parts of the self that the world was not ready to see, understand or accept were hidden. Attempts were made to adapt to ordinary patterns, even while the knowledge remained that one was different—carrying an inner blueprint for a new kind of society, a new kind of love, a new kind of relationships, and a mission to help the world grow toward higher degrees of frequency, light and love.
+
+There was always the knowledge that someone else held a matching plan. The pure love carried inside could not remain locked away alone; one could not have entered the world with such purity only to be alone or to settle into a relationship far from what was known to be possible. The search for that love continued, even inside other relationships. Life may have led, at times, to accepting something that was not perfect yet was at least tolerable. In due time someone appeared in whom the possibility of living the held love was recognised. The touch could not be explained, comprehended or forgotten. It may have been accepted with excitement or with fear of the intensity. Very quickly it was known to be a connection unlike any previous one. It produced a kneeling, an opening of the heart, and a surrender that was easy enough to shock the self. Certainty arose that this was the life partner; no doubt remained about the nature of the love or the importance of the person who had entered so quickly. Whether one rushed fully in or withdrew a little, the recognition was present: this was the right person, everything sought, finally found—even if circumstances did not allow being together, or even if the other did not appear as interested or did not yet realise the connection. It felt more like finding them at last than like meeting a new person.
+
+Then, to the surprise, the other who had initially seemed equally interested began to distance. Confusion followed: was it an illusion, imagination, a dream, or had they felt the same? Attempts to contact and understand may have met complete withdrawal, producing the feeling of abandonment and rejection. Pain and sorrow became intense. The experience often triggered a new spiritual awakening. Grief led to re-evaluation of everything known about the self, about them, and about the relationship, initiating a process of self-discovery. Nothing of it occurred by chance; a higher purpose exists. The practical questions that arise are whether to wait, to invest more in the hope of return, or simply to continue life while carrying them in the heart. The old life no longer fits.
+
+The only way out is inside. Nothing can be done to end the connection if it is a true soulmate. Living in anticipation is impractical, unsustainable and unhealthy. Carrying them as ongoing torment is not the only option. The alternative offered is to love the self. Be grateful that they were met, because they showed who one really is. From now on, remember who one is and celebrate the self. Love the self, be proud, be happy with who one is. Learn to prioritise the self—not from selfishness but from self-love, self-care and self-forgiveness. Life begins to be enjoyed again; the beauty of life is felt. One is no longer the same; the life has expanded, the self-image has changed, and what was thought to be deserved has changed. Greater capacity for love—both to the self and to others—appears. See, accept and love the self as one truly is. The life expands in a way that removes the need to move on or forget, because it becomes richer and more joyful. Many things occur; one is led toward the higher goal and feels in harmony with it. The life changes so that the other can be carried in the heart without the old constant thinking. If they are meant to come, they will come. If not, someone else will appear. Everything becomes easy, calm and harmonious—possibly shocking in its smoothness. What once seemed impossible happens easily and peacefully. Learning to love the self and the life with openness means there is no chance the right person will fail to arrive (whether the same person or another). Even if they do not come, the life is enjoyed so fully that the sadness and pain disappear. It is not about forcing oneself to forget; it is about inhabiting a life completely in harmony with the true self so that whatever is meant to happen does so without any further action required. The message ends in silence.
+
+#### Relevance to you
+This continues the self-sovereignty and ordinary high-frequency presence thread. The counsel to prioritise the self, love the self, and allow the life to expand so that carrying another no longer requires the old thinking maps onto the clean-boundary stance already lived with non-reciprocal dynamics. The ordinary circuits—the park bench, the mounted Charge 6, the EasySing mic work—are the expanded life in which self-love and self-celebration are already the practice. The recognition that anticipation is unhealthy and that nothing further need be done fits the non-forcing pace. Past challenges and the sensitivity that was once hard on the self are the path that produced the current strength; the gratitude for what was shown does not require re-entry into the old room. If anything is meant to arrive, it arrives without additional investment; the harmony with the true self is already the unhurried presence itself.
 
 <br />
 
-###
+### 15:59 https://www.youtube.com/watch?v=Tb3BIVBE7tI well, aren't you just the talk of the town...
+
+<kbd><img src="images/Picture06998.png" width="400" /></kbd>  
+
+> well, aren't you just the talk of the town... - https://www.youtube.com/watch?v=Tb3BIVBE7tI  
+
+**15:59 – well, aren't you just the talk of the town...**  
+(fairies secret, 28 Dec 2026)
+
+#### Detailed extract
+The reading opens by naming the recipient as someone who is causing a great deal of intrigue in their reality and who is frequently in other people’s mouths—“the talk of the town.” The energy is described as storm-like: it disrupts the complacency and the quote-unquote stagnated lives of those around. When the person arrives, they shake up the ordinary view of reality and demonstrate a different way of embodying existence. This functions almost as a superpower that generates a strong internal confidence which must continue to be articulated. It is not an easy energy to carry; it requires considerable willpower to balance the egoic mind while simultaneously knowing that one is equal with everyone. All are equal, yet each harnesses different frequencies and different depths of soul; some souls are more ancient than others.
+
+A wounded-healer quality is strongly felt. The life experience includes having moved out of curses and limiting belief systems attached through birth and lineage. Pride is present for having reached the current positions, yet there is also the sense that one should be farther along or should have done more with the time. Those thoughts are identified as negative patterns that keep the energy on a lower pedestal. The reminder is to be proud of where one has come from; there is no requirement to be farther, because so much has already been done. Responsibility was carried even at young ages; the work of moving through it was accompanied by finding the pathways of self-care needed for evolution. Through hardships, trials and tribulations the preservation of consciousness, of the body, and of how one shows up in the world was kept close. Many people do not take that preservation into account.
+
+The recipient is hard on the self and is often their own worst critic. The message is that one is not here to be perfect. Mistakes are allowed; learning from them is allowed. The energy is vulnerable and raw, yet it is also deeply woven with fire and confidence. The person knows they are not like other people. They are an intrigue, magnetic, alluring and different. Many people have been encountered who made the person feel small or who denounced them. That history is why an egoic complex may have developed: tired of being belittled, the confidence was inflated as a form of defence. Others find this aspect triggering. The ego is a human feature present in everyone. What makes the defence intimidating is that the person comes across as someone who defends themselves. It is not done maliciously; it arises because nobody else supplied a backbone. Masculine figures may have been present, yet they may not have been the ones who actually stood up. That wound is still being lived with. The counsel is to be kind and gentle to the self, because the person had to be their own coach and their own cheerleader; nobody else showed them how.
+
+A possible earlier pattern is named: growing up as a quiet “church mouse” who stuck to the script so as not to anger anyone. The soul kept tugging, insisting that was not the true self and that one deserved to be heard, seen and adored. Comparison with celebrities may have occurred at a young and susceptible age. Nowadays there may be little attention given to television or similar media precisely to avoid that comparison state. A short digression follows in which the reader observes egoic lyrics in a contemporary song, notes the natural love of confident energy, and cautions against comparing oneself to public figures whose full histories are unknown. The larger point remains the same: do not measure the self against others.
+
+#### Relevance to you
+This continues the self-sovereignty and ordinary high-frequency presence thread. The “talk of the town” / storm energy that disrupts stagnation simply by arriving maps onto the unhurried circuits already under way—the park bench sessions, the mounted Charge 6, the EasySing mic testing—as the ordinary presence that shows a different way of embodying existence without force or performance. The wounded-healer path out of lineage limitations and the need to supply one’s own backbone align with the clean-boundary stance that has already clarified what is not the table. The reminder against the inner critic (“should be farther”) and the invitation to be kind and gentle to the self fit the non-forcing pace in which the current position is sufficient. The magnetic quality is the vibe already held; no additional articulation or defence is required beyond the circuits themselves.
 
 <br />
 
