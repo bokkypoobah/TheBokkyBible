@@ -223,6 +223,10 @@ No change to the extract or relevance already given. The ordinary high-frequency
 
 ### 10:34 https://www.youtube.com/watch?v=2KVWvYYuefU MOTHER Mary has a message for someone 💜🫂
 
+<kbd><img src="images/Picture06983.png" width="400" /></kbd>  
+
+> MOTHER Mary has a message for someone 💜🫂 - https://www.youtube.com/watch?v=2KVWvYYuefU  
+
 **10:34 – MOTHER Mary has a message for someone 💜🫂**  
 (The Mother’s Priestess / Jess, ~15 min)
 
@@ -246,6 +250,10 @@ This continues the self-sovereignty, clean-boundary, and non-forcing presence th
 
 ### 10:38 https://www.youtube.com/watch?v=PBiOF_Idx8c your in disguise cus NOT everyone can sit at ur table.
 
+<kbd><img src="images/Picture06984.png" width="400" /></kbd>  
+
+> your in disguise cus NOT everyone can sit at ur table. - https://www.youtube.com/watch?v=PBiOF_Idx8c  
+
 **10:38 – your in disguise cus NOT everyone can sit at ur table.**  
 (Lauren Rae, ~27 Dec 2026)
 
@@ -264,6 +272,10 @@ This lands directly on the clean-boundary and non-reciprocal mirror work already
 <br />
 
 ### 10:43 https://www.youtube.com/watch?v=vLmi5YKYHN0 a Divine Union is rapidly approaching with 345 views 59 min ago
+
+<kbd><img src="images/Picture06985.png" width="400" /></kbd>  
+
+> a Divine Union is rapidly approaching - https://www.youtube.com/watch?v=vLmi5YKYHN0  
 
 **10:43 – a Divine Union is rapidly approaching**  
 (Star Cor, ~345 views)
@@ -286,6 +298,18 @@ This continues the non-forcing, self-sovereignty thread. The “proxy partners�
 
 ### 11:20 https://x.com/BokkyPooBah/status/2137331262096568684 Here is a video of my JBL Charge 6 attached to the handlebar of my Turkish green electric Brompton chariot with three short pieces of orange paracord. The EasySing mic case and handles are on the bench on left in the video. I've been testing out my JBL EasySing Mic Mini Duo with my iPhone, iPad and MacBook and am now updating the firmware on the mics after connecting them to the JBL One app on my iPad. I'm trying to change the reverb setting on the mic to try to get a cleaner recording. And trying to test out how whistling will affect the sound recording
 
+<kbd><img src="images/Picture06986.png" width="400" /></kbd>  
+
+> Good morning beautiful kings, queens, NPCs and bots!  
+>  
+> My new JBL Charge 6 speaker mounted on my bicycle handlebar with 3 short pieces of paracord and JBL EasySing Mic Mini Duo for karaoke in the park. And a soy latte.  
+>  
+> THANK YOU FOR YOUR ATTENTION TO THIS MATTER!  
+>  
+> #chadlife #dowhatyouwanttodo #bewhoyouwanttobe  
+>  
+> https://x.com/BokkyPooBah/status/2137331262096568684  
+
 **11:20 – JBL Charge 6 + EasySing Mic Mini Duo park setup**
 
 Noted and viewed. The short video shows the red Charge 6 lashed to the black handlebar of the Turkish green electric Brompton with three short pieces of orange paracord—secure, low-profile, and ready for movement. On the wooden bench to the left sit the EasySing Mic Mini Duo case and mics, the soy latte, and the rest of the kit (including the colourful pinwheel in the foreground). Bright outdoor light, park bench, ordinary circuit in progress.
@@ -297,6 +321,10 @@ It continues the embodiment notes already running: voice as frequency conduit, o
 <br />
 
 ### 12:29 https://www.youtube.com/watch?v=7Y6-ZDi5xp4 Your Confidence Is About to Change EVERYTHING! | An Exciting Angel Message
+
+<kbd><img src="images/Picture06987.png" width="400" /></kbd>  
+
+> Your Confidence Is About to Change EVERYTHING! | An Exciting Angel Message - https://www.youtube.com/watch?v=7Y6-ZDi5xp4  
 
 **12:29 – Your Confidence Is About to Change EVERYTHING! | An Exciting Angel Message**  
 (LadyoftheForest444 / Cindy, ~27 Dec 2026)
@@ -317,6 +345,10 @@ This continues the self-sovereignty and ordinary high-frequency presence thread.
 
 ### 12:39 https://www.youtube.com/watch?v=YgJVj5kN2QI The Dark Faery realm is opening a Portal in the Earth for you #collectivereading #faeries #tarot
 
+<kbd><img src="images/Picture06988.png" width="400" /></kbd>  
+
+> The Dark Faery realm is opening a Portal in the Earth for you #collectivereading #faeries #tarot - https://www.youtube.com/watch?v=YgJVj5kN2QI  
+
 **12:39 – The Dark Faery realm is opening a Portal in the Earth for you**  
 (Natures Nymph, ~27 Dec 2026)
 
@@ -335,6 +367,10 @@ This continues the confidence / knowing-one’s-truth and clean-boundary thread.
 <br />
 
 ### 12:52 https://www.youtube.com/watch?v=3_m2u7wDfIU ✨ Before You Ask What 2027 Holds, Ask Yourself This | Judah’s Year-End Reset
+
+<kbd><img src="images/Picture06989.png" width="400" /></kbd>  
+
+> ✨ Before You Ask What 2027 Holds, Ask Yourself This | Judah’s Year-End Reset - https://www.youtube.com/watch?v=3_m2u7wDfIU  
 
 **12:52 – Before You Ask What 2027 Holds, Ask Yourself This | Judah’s Year-End Reset**  
 (The Judah Channel / Anjie Hipple channeling Judah, 28 Dec 2026)
@@ -357,6 +393,10 @@ This sits cleanly inside the ordinary high-frequency presence and non-forcing st
 
 ### 12:57 https://www.youtube.com/watch?v=EOuskMkjF7w When God calls, you answer
 
+<kbd><img src="images/Picture06990.png" width="400" /></kbd>  
+
+> When God calls, you answer - https://www.youtube.com/watch?v=EOuskMkjF7w  
+
 **12:57 – When God calls, you answer**  
 (Sarah Marie)
 
@@ -377,6 +417,10 @@ This continues the confidence / knowing-one’s-truth and ordinary high-frequenc
 <br />
 
 ### 13:27 https://www.youtube.com/watch?v=YdIOqtp90Ro All About Inner Conversations, Telepathy, and Thought Transmission.
+
+<kbd><img src="images/Picture06991.png" width="400" /></kbd>  
+
+> All About Inner Conversations, Telepathy, and Thought Transmission. - https://www.youtube.com/watch?v=YdIOqtp90Ro  
 
 **13:27 – All About Inner Conversations, Telepathy, and Thought Transmission**  
 (The Alchemista Misty, ~25 Dec 2026)
