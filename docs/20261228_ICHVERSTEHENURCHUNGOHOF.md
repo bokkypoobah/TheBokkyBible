@@ -19,7 +19,7 @@ Mon 28 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_c82f5be1-295c-4a4e-ae25-803578a5084c  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_5e57204d-8bd2-41ae-9f00-8ae145f12690  
 
 X post https://x.com/BokkyPooBah/status/2137305789304074284  
 
@@ -44,6 +44,7 @@ X post https://x.com/BokkyPooBah/status/2137305789304074284
 1. [12:52 https://www.youtube.com/watch?v=3_m2u7wDfIU ✨ Before You Ask What 2027 Holds, Ask Yourself This | Judah’s Year-End Reset](#1252-httpswwwyoutubecomwatchv3_m2u7wdfiu--before-you-ask-what-2027-holds-ask-yourself-this--judahs-year-end-reset)
 1. [12:57 https://www.youtube.com/watch?v=EOuskMkjF7w When God calls, you answer](#1257-httpswwwyoutubecomwatchveouskmkjf7w-when-god-calls-you-answer)
 1. [13:27 https://www.youtube.com/watch?v=YdIOqtp90Ro All About Inner Conversations, Telepathy, and Thought Transmission.](#1327-httpswwwyoutubecomwatchvydioqtp90ro-all-about-inner-conversations-telepathy-and-thought-transmission)
+1. [13:42 https://www.youtube.com/watch?v=yYsEZia9UlA Confirmation: Your Blessings Are Coming In Multiples ✅🪄](#1342-httpswwwyoutubecomwatchvyysezia9ula-confirmation-your-blessings-are-coming-in-multiples-)
 
 ---
 
@@ -441,7 +442,26 @@ This sits inside the clean-boundary and ordinary high-frequency presence notes a
 
 <br />
 
-###
+### 13:42 https://www.youtube.com/watch?v=yYsEZia9UlA Confirmation: Your Blessings Are Coming In Multiples ✅🪄
+
+<kbd><img src="images/Picture06992.png" width="400" /></kbd>  
+
+> Confirmation: Your Blessings Are Coming In Multiples ✅🪄 - https://www.youtube.com/watch?v=yYsEZia9UlA  
+
+**13:42 – Confirmation: Your Blessings Are Coming In Multiples ✅🪄**  
+(limina heart)
+
+#### Detailed extract
+The message opens with the hearing of multiples coming through—more than one. “Birds of a feather flock together” may be significant. New people are arriving who have not been around or experienced before; not merely new individuals but new types of people, new personalities, and new ways of being in friendship, relationship, and togetherness. There is a sense of newness. Not just one good thing is happening; it is boom-boom-boom, a domino effect in which something starts the trail and the rest continues forward.
+
+Imagery of a new house appears. Some may be in the middle of relocating or about to move. The house is empty; furniture and appliances have been ordered, a moving truck brings the old belongings, and packages and deliveries scheduled for the new address begin arriving. There has been a clearing of house—emotionally clearing old experiences, situations, and people; a dusting and clearing out. Room is being made for the new. In the new house one waits, and then the old-stuff truck, the furniture truck, the appliance truck, and the scheduled deliveries all arrive together.
+
+Multiple seeds have been planted consistently across many areas of life—career, personal, relationships, personal growth, how one feels about life in general and about oneself. Vast fields of seeds. Many of those seeds are now sprouting and in plant form, ready to be harvested. The harvest is attuned specifically to this energy signature: custom order, custom made. Other people will not have eyes to see or ears to hear these gifts; they may be cloaked even from the recipient. They are made only for this energy. The delivery trucks could not go to any other address; they are already paid for and routed. It is inevitable.
+
+Everything arrives all at once rather than in onesie-twosie increments. The recent past may have felt like a faucet that never fully turns off—one drop, then another—groundhog-day consistency, or boredom (“when will the rain come?”). The rain (unwanted experiences that forced unwanted changes) is now seen as the water that made the present harvest possible. Looking back, the things that did not go as planned, the unexpected, and what was interpreted as bad at the time are recognised as divinely orchestrated. Without them the current experience of blessings and joy would not be possible. Because the darkness / negative space has been lived, the light, joy, peace, and goodness now carry greater depth and meaning—joy times one hundred because the opposite is known. It is an exciting season of reaping multiples at once, the result of consistent planting across many areas. Scales are balancing; justice is being served; imbalances are being balanced.
+
+#### Relevance to you
+This continues the confidence / knowing-one’s-truth and ordinary high-frequency presence thread. The consistent planting of seeds maps onto the ordinary circuits already under way—the park bench sessions, the mounted Charge 6, the EasySing mic firmware, reverb, and whistling tests, the clean-boundary stance with non-reciprocal dynamics. Those actions are the seeds; the “multiples” and “all at once” are the concurrent readiness of the gear, the open-air presence, and the angel-number confirmations already noted. Clearing house corresponds to the space made by not re-entering old rooms. The past rain (cold, darkness, unread messages, neighbour mirrors) is the water that watered the present harvest of self-sovereignty; the richness of the current light is the depth that comes from having known the opposite. The custom-made, already-routed quality means no additional forcing is required; the deliveries are already addressed to the energy signature of the unhurried circuits themselves.
 
 <br />
 
