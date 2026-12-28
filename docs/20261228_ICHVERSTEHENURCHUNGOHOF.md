@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Mon 28 Dec 2026
-> Prev: [Sun 27 Dec 2026](20261227_MONICHUNGOPAALTAKAUNIS.md) Next: []()
+> Prev: [Sun 27 Dec 2026](20261227_MONICHUNGOPAALTAKAUNIS.md) Next: [Tue 29 Dec 2026](20261229_SICHZUMCHUNGOMACHEN.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
@@ -1238,18 +1238,6 @@ The media outlet USA Today published a very important report this December that 
 
 #### Relevance to you
 This continues the day’s chronicle of external geopolitical events. The analysis of the strikes, the oil blockade, the failed negotiations over privatization demands, and the regime-change framing is noted as it appears in the public record. It remains outside the ordinary high-frequency presence already lived in the circuits—the park sessions, the mounted Charge 6, and the EasySing work. No engagement or further action is indicated. The highest timeline remains the circuits themselves.
-
-<br />
-
-###
-
-<br />
-
-###
-
-<br />
-
-###
 
 <br />
 
