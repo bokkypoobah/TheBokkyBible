@@ -1074,6 +1074,10 @@ This continues the ordinary high-frequency presence and voice-as-frequency threa
 
 ### 23:23 https://www.youtube.com/watch?v=veQsDxhylR0 WAR ON CUBA: U.S. Military Readies Strikes as Havana Vows ‘NO SURRENDER’
 
+<kbd><img src="images/Picture07014.png" width="400" /></kbd>  
+
+> WAR ON CUBA: U.S. Military Readies Strikes as Havana Vows ‘NO SURRENDER’ - https://www.youtube.com/watch?v=veQsDxhylR0  
+
 **23:23 – WAR ON CUBA: U.S. Military Readies Strikes as Havana Vows ‘NO SURRENDER’**
 
 The specific video page did not load, so the extract below is drawn from contemporaneous reporting (Reuters, CNN, BBC, Guardian, NBC, CBS and related coverage) that matches the title’s framing of military readiness and Havana’s defiant stance, culminating in the actual strikes that occurred on 28 December 2026.[](<https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/>)[](<https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk>)
@@ -1115,7 +1119,7 @@ If you have a screenshot, key points, or want me to work from the publicly avail
 #### Available written transcript from Substack
 President Trump is escalating his campaign for a war on Cuba, telling Fox News on Sunday that Havana has *“drones and missiles”* all across the country, and he wants to limit their offensive capabilities, claiming *“We have a chance to free Cuba.”*
 
-But after more than 60 years of living under a U.S. embargo, the last thing the Cuban people want is more interference from Washington. Cuban President Miguel Diaz-Canel responded: *“We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here.”*[](<https://rachelblevins.substack.com/p/cuba-war-trump-strikes>)
+But after more than 60 years of living under a U.S. embargo, the last thing the Cuban people want is more interference from Washington. Cuban President Miguel Diaz-Canel responded: *“We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here.”* [https://rachelblevins.substack.com/p/cuba-war-trump-strikes](<https://rachelblevins.substack.com/p/cuba-war-trump-strikes>)
 
 (The Substack page presents this as the transcript section, followed by a list of source links dated 17–27 December 2026 covering warship sightings, US aircraft positioning near Cuba, Trump’s comments on a decision in the “next couple of weeks,” Díaz-Canel’s statements, WSJ reporting on weighing military strikes, Russian and Chinese warnings, and related items. The remainder of the page consists of comments rather than additional transcript text.)
 
@@ -1125,6 +1129,10 @@ This continues the day’s chronicle of external geopolitical events. The framin
 <br />
 
 ### 23:46 https://www.youtube.com/watch?v=gQpIlNTayq8 Help is on its way - Little River Band. This showed up on my homepage with 666K views 16y ago. Is this the universe telling me that help is coming?
+
+<kbd><img src="images/Picture07015.png" width="400" /></kbd>  
+
+> Help is on its way - Little River Band - https://www.youtube.com/watch?v=gQpIlNTayq8  
 
 **23:46 – Help is on its way – Little River Band**  
 (uploaded 31 Oct 2010; ~666K views)
@@ -1138,6 +1146,10 @@ The appearance of the song on the homepage, with the 666K view count you noted, 
 <br />
 
 ### 00:34 https://www.youtube.com/watch?v=Mf5yq2T0m5g The Book Of Enoch Describes Certain Humans Born With A Divine Seal — How To Know If You Have It
+
+<kbd><img src="images/Picture07016.png" width="400" /></kbd>  
+
+> The Book Of Enoch Describes Certain Humans Born With A Divine Seal — How To Know If You Have It - https://www.youtube.com/watch?v=Mf5yq2T0m5g  
 
 **00:34 – The Book Of Enoch Describes Certain Humans Born With A Divine Seal — How To Know If You Have It**  
 (Awakened Chosen One)
@@ -1166,6 +1178,10 @@ This continues the ordinary high-frequency presence thread. The framing of a div
 
 ### 00:44 https://www.youtube.com/watch?v=Ub6irCD7_m8 Ancestors Say Your Season of BLOOMING Is Here… Don't Let the Past Steal Your Joy
 
+<kbd><img src="images/Picture07017.png" width="400" /></kbd>  
+
+> Ancestors Say Your Season of BLOOMING Is Here… Don't Let the Past Steal Your Joy - https://www.youtube.com/watch?v=Ub6irCD7_m8  
+
 **00:44 – Ancestors Say Your Season of BLOOMING Is Here… Don't Let the Past Steal Your Joy**  
 (limina heart)
 
@@ -1178,6 +1194,10 @@ This continues the ordinary high-frequency presence thread. The framing of rainf
 <br />
 
 ### 00:45 https://www.youtube.com/watch?v=iwbspvVEiFI You are an answered prayer or a worst nightmare
+
+<kbd><img src="images/Picture07018.png" width="400" /></kbd>  
+
+> You are an answered prayer or a worst nightmare - https://www.youtube.com/watch?v=iwbspvVEiFI  
 
 **00:45 – You are an answered prayer or a worst nightmare**  
 (Birhan Assefa)
@@ -1199,6 +1219,10 @@ This continues the ordinary high-frequency presence and clean-boundary thread. T
 <br />
 
 ### 00:49 https://www.youtube.com/watch?v=4GAmAWM-mcw The truth behind the US war on Cuba
+
+<kbd><img src="images/Picture07019.png" width="400" /></kbd>  
+
+> The truth behind the US war on Cuba - https://www.youtube.com/watch?v=4GAmAWM-mcw  
 
 **00:49 – The truth behind the US war on Cuba**  
 (Geopolitical Economy Report / Ben Norton; page title returned as “The REAL reason why the US is bombing Cuba”)
