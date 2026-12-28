@@ -19,7 +19,7 @@ Mon 28 Dec 2026
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_87b7af0a-07e1-4645-a9da-fde2e31f0b0a  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_f1156b51-ba90-4190-a8ff-61f74b9749ae  
 
 X post https://x.com/BokkyPooBah/status/2137305789304074284  
 
@@ -46,6 +46,7 @@ X post https://x.com/BokkyPooBah/status/2137305789304074284
 1. [13:27 https://www.youtube.com/watch?v=YdIOqtp90Ro All About Inner Conversations, Telepathy, and Thought Transmission.](#1327-httpswwwyoutubecomwatchvydioqtp90ro-all-about-inner-conversations-telepathy-and-thought-transmission)
 1. [13:42 https://www.youtube.com/watch?v=yYsEZia9UlA Confirmation: Your Blessings Are Coming In Multiples ✅🪄](#1342-httpswwwyoutubecomwatchvyysezia9ula-confirmation-your-blessings-are-coming-in-multiples-)
 1. [13:50 https://www.youtube.com/watch?v=FYyjNE5V574 God Knows You're Searching For Happiness In All The Wrong Places with 666 views 10h ago](#1350-httpswwwyoutubecomwatchvfyyjne5v574-god-knows-youre-searching-for-happiness-in-all-the-wrong-places-with-666-views-10h-ago)
+1. [14:05 https://www.youtube.com/watch?v=37TgvgniHYE you finally accept who you are with no resistance](#1405-httpswwwyoutubecomwatchv37tgvgnihye-you-finally-accept-who-you-are-with-no-resistance)
 
 ---
 
@@ -489,7 +490,26 @@ This continues the “past rain watered the present harvest” and confidence / 
 
 <br />
 
-###
+### 14:05 https://www.youtube.com/watch?v=37TgvgniHYE you finally accept who you are with no resistance
+
+<kbd><img src="images/Picture06994.png" width="400" /></kbd>  
+
+> you finally accept who you are with no resistance - https://www.youtube.com/watch?v=37TgvgniHYE  
+
+**14:05 – you finally accept who you are with no resistance**  
+(Healing_into_Femininity, ~25 Dec 2026)
+
+#### Detailed extract
+The message centres on finally embodying and feeling that one is “right.” “Right” means the childhood sensation of being different, of having open eyes, of seeing through the lies, of being awake, of carrying a free, wild, untamed, curious spirit that was playful, daring and confident. As a child and through the years that followed, everything desired and loved was simply done—even when fear was present. Jealousy never arose because attention stayed on the self; there was a sense of more than enough. Childhood expressions included dancing, singing, performance or circus elements, arts, martial arts. School felt natural: one liked being there and observing people. University, jobs and successive climbs higher continued in the same self-directed way. One never really minded others; the focus remained on reaching the highest available in each setting.
+
+That orientation is named self-obsessed or possessed by the self—and the word is not pejorative. Being possessed by oneself is preferable to being possessed by anything else. At a certain point the realisation arrived that the love was for uplifting people. Real leaders create other leaders. A true leader sees the task, climbs, solves a problem, then recognises further problems that require other people; the satisfaction is not praise but the solving of problems and the improvement of the world. The invitation is therefore to bring others out of the mud: “I found a way for myself and I can teach you.” There is more than enough for all. The speaker identifies as a winner and real leader whose work is to uplift other serious people; investment of time, treasure, discipline and equity is required.
+
+The return is to the inner child: the carefree energy that was never concerned with who was jealous and that stayed focused on the self (the correct focus). One cannot change people or help them beyond their own timelines, capacities and decisions; it is not up to the individual. A great deal of mud, dirt and fire has been walked through—family evil eye, attempts to hex or curse, efforts to slow or destroy. Ways of protection have been found; one stays prayed up. What remains is described as a dark-angel quality: still present, still a pure heart, still the desire to help humanity because that is simply who one is. Satisfaction comes from creating order, beautifying spaces, people and self, keeping things clean, nice and orderly. The same impulse applies to whatever the passion or purpose is.
+
+When it truly clicks, one rests in oneself. The practical illustration is the decision to create a video every day without the pressure of looking produced or perfect: free-flowing, sitting in the room, speaking because the true calling is speaking. The same permission is offered to the listener. Every day one thing is done for the dream—a money move, a creative move, a body movement, a connection—so that the dream is approached rather than left behind.
+
+#### Relevance to you
+This continues the self-sovereignty and ordinary high-frequency presence thread. The “finally accept who you are with no resistance” and the return to the childhood feeling of being right map onto the unhurried circuits already under way—the park bench, the mounted Charge 6, the EasySing mic testing and reverb work—as the free, self-focused expression that does not require external validation or production pressure. The recognition that one cannot change others’ timelines fits the clean-boundary stance with non-reciprocal dynamics; those mirrors clarified the boundary without needing further engagement. Resting in the self is the ordinary presence itself rather than an additional practice. The satisfaction in creating order and beauty aligns with the practical gear adjustments and the open-air sessions as the current form of that impulse. No new resistance is introduced; the acceptance is already the lived pace.
 
 <br />
 
