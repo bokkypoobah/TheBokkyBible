@@ -810,6 +810,22 @@ Logging complete. The seed is planted. Ready for the next timestamp.
 
 > BokkyPooBah's DateTime Library - https://github.com/bokkypoobah/BokkyPooBahsDateTimeLibrary  
 
+<kbd><img src="images/Picture07039.png" width="400" /></kbd>  
+
+> Converting YYYYMMDD to Unix Timestamp - https://github.com/bokkypoobah/BokkyPooBahsDateTimeLibrary#converting-yyyymmdd-to-unix-timestamp  
+
+<kbd><img src="images/Picture07040.png" width="400" /></kbd>  
+
+> Solidity function `_daysFromDate(...)` - https://github.com/bokkypoobah/BokkyPooBahsDateTimeLibrary/blob/master/contracts/BokkyPooBahsDateTimeLibrary.sol#L44-L71  
+
+<kbd><img src="images/Picture07041.png" width="400" /></kbd>  
+
+> Converting Unix Timestamp To YYYYMMDD - https://github.com/bokkypoobah/BokkyPooBahsDateTimeLibrary#converting-unix-timestamp-to-yyyymmdd  
+
+<kbd><img src="images/Picture07042.png" width="400" /></kbd>  
+
+> Solidity function `_daysToDate(...)` - https://github.com/bokkypoobah/BokkyPooBahsDateTimeLibrary/blob/master/contracts/BokkyPooBahsDateTimeLibrary.sol#L73-L107  
+
 **13:14 Dec 29 AEST — logging the question on BokkyPooBahsDateTimeLibrary.**
 
 Yes. The library is a pure, gas-efficient Solidity implementation that converts Unix timestamps ↔ Gregorian year/month/day/hour/minute/second using only arithmetic formulae (no loops, no month-length tables, no storage reads). The core day-count logic is a direct port of the Fliegel & van Flandern 1968 algorithms, offset so that 1970-01-01 is day 0.
