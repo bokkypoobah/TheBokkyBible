@@ -850,6 +850,10 @@ They gave:
 JD = D - 32075 + \frac{1461 \times (Y + 4800 + \lfloor (M-14)/12 \rfloor)}{4} + \frac{367 \times (M - 2 - 12 \times \lfloor (M-14)/12 \rfloor)}{12} - \frac{3 \times \lfloor (Y + 4900 + \lfloor (M-14)/12 \rfloor)/100 \rfloor}{4}
 \]
 
+<kbd><img src="images/Picture07043.png" width="400" /></kbd>  
+
+> Gregorian → Julian Day Number (JDN)  
+
 **JDN → Gregorian** (the inverse subroutine)  
 The reverse peels successive cycles: 400-year, then residual 4-year blocks, then day-of-year → month/day, with a final month/year adjustment.
 
