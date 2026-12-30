@@ -11,7 +11,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Wed 30 Dec 2026
-> Prev: [Tue 29 Dec 2026](20261229_SICHZUMCHUNGOMACHEN.md) Next: []()
+> Prev: [Tue 29 Dec 2026](20261229_SICHZUMCHUNGOMACHEN.md) Next: [Thu 31 Dec 2026](20261231_DIEBELEIDIGTECHUNGOSPIELEN.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
