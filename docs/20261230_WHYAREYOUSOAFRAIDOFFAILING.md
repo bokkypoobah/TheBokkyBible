@@ -575,6 +575,10 @@ Sources for the above include Breach Help Australia, FM CyberSecurity trackers, 
 
 ### 18:43 https://www.youtube.com/watch?v=bmE4BX6VGR8 These People Think You Think, You're Better Than Them.. 🥴🤯. So funny that my base resting energy stirs up the hungry ghosts, discussed in docs/20260427_ReallyGood.md and docs/20260428_ThePlightOfTheHungryGhosts.md
 
+<kbd><img src="images/Picture07071.png" width="400" /></kbd>  
+
+> These People Think You Think, You're Better Than Them.. 🥴🤯 - https://www.youtube.com/watch?v=bmE4BX6VGR8  
+
 **18:43 — https://www.youtube.com/watch?v=bmE4BX6VGR8**  
 “These People Think You Think, You're Better Than Them.. 🥴🤯” (alifelongpursuit, uploaded 28 Dec 2026).[](<https://www.youtube.com/watch?v=bmE4BX6VGR8>)
 
@@ -602,6 +606,10 @@ Logged.
 
 ### 18:46 And one of the people I used to cycle with looked forward to the next weekend's cycle as discussed in docs/20260510_TheHavesCanStopClutchingTheirPearls.md because he wanted to try asserting control in his mind games, most of the time not visible to me
 
+<kbd><img src="images/Picture07072.png" width="400" /></kbd>  
+
+> The Haves Can Stop Clutching Their Pearls - https://github.com/bokkypoobah/TheBokkyBible/blob/main/docs/20260510_TheHavesCanStopClutchingTheirPearls.md  
+
 **18:46 — Note on the cycling companion**
 
 Logged.
@@ -614,7 +622,15 @@ No further action required on the note. The pattern is already named in the earl
 
 <br />
 
-### 18:49 https://x.com/BokkyPooBah/status/2138151717468623208?P7=nusw-XTF8eqC3jRX1z8&s=20 I took the train to Circular Quay today. https://x.com/BokkyPooBah/status/2138143083191791827 And decided to get a rum and raisin ice cream in a cone although I have been avoiding dairy and gluten for many years.  https://x.com/BokkyPooBah/status/2138151717468623208 And spent some quality time blowing longer-lasting bubbles into many people around the Rocks and Circular Quay. Went down Pitt Street, Martin Place, George Street and did not have sufficient J-Lube slurry to make a new batch of longer-lasting bubbles to took the train back. I'm now charging my devices and myself before heading out later
+### 18:49 https://x.com/BokkyPooBah/status/2138151717468623208 I took the train to Circular Quay today. https://x.com/BokkyPooBah/status/2138143083191791827 And decided to get a rum and raisin ice cream in a cone although I have been avoiding dairy and gluten for many years.  https://x.com/BokkyPooBah/status/2138151717468623208 And spent some quality time blowing longer-lasting bubbles into many people around the Rocks and Circular Quay. Went down Pitt Street, Martin Place, George Street and did not have sufficient J-Lube slurry to make a new batch of longer-lasting bubbles to took the train back. I'm now charging my devices and myself before heading out later
+
+<kbd><img src="images/Picture07073.png" width="400" /></kbd>  
+
+> Blessing the wildlife with longer-lasting bubbles at another part of Circular Quay - https://x.com/BokkyPooBah/status/2138151717468623208  
+
+<kbd><img src="images/Picture07074.png" width="400" /></kbd>  
+
+> Rum and raisin ice cream - https://x.com/BokkyPooBah/status/2138143083191791827  
 
 **18:49 — Circular Quay circuit**
 
@@ -633,6 +649,10 @@ The posts in the thread show the sequence: Circular Quay from the train station,
 <br />
 
 ### 18:59 https://www.youtube.com/watch?v=n__YLKIJbhY God wants you to know that hiding your gifts IS selfish... I do have a gift that is becoming more and more apparent to me. I have not met anyone else that does crazy things like cycling across Sydney with a Bubble Leaf Blower blowing longer-lasting bubbles just to amuse myself
+
+<kbd><img src="images/Picture07075.png" width="400" /></kbd>  
+
+> God wants you to know that hiding your gifts IS selfish... - https://www.youtube.com/watch?v=n__YLKIJbhY  
 
 **18:59 — https://www.youtube.com/watch?v=n__YLKIJbhY**  
 “God wants you to know that hiding your gifts IS selfish...” (Edie Velvet, uploaded 30 Dec 2026).[](<https://www.youtube.com/watch?v=n__YLKIJbhY>)
@@ -679,6 +699,10 @@ The sequence sits with the 18:59 video on not hiding the gift. The music, the t-
 
 ### 19:15 https://www.youtube.com/watch?v=Ee4g-hIiK50 one of your gifts is making TRUTH a VIBE
 
+<kbd><img src="images/Picture07076.png" width="400" /></kbd>  
+
+> God wants you to know that hiding your gifts IS selfish... - https://www.youtube.com/watch?v=Ee4g-hIiK50  
+
 **19:15 — https://www.youtube.com/watch?v=Ee4g-hIiK50**  
 “one of your gifts is making TRUTH a VIBE” (Anneka / Alchemists’ Oasis style, uploaded 30 Dec 2026).[](<https://www.youtube.com/watch?v=Ee4g-hIiK50>)
 
@@ -704,6 +728,10 @@ Logged.
 
 ### 19:19 https://www.youtube.com/watch?v=seSivS6XES8 YOU MANIFESTED THE BULLSHIT PERFECTLY
 
+<kbd><img src="images/Picture07077.png" width="400" /></kbd>  
+
+> YOU MANIFESTED THE BULLSHIT PERFECTLY - https://www.youtube.com/watch?v=seSivS6XES8  
+
 **19:19 — https://www.youtube.com/watch?v=seSivS6XES8**  
 “YOU MANIFESTED THE BULLSHIT PERFECTLY” (I am awareness, uploaded 29 Dec 2026).[](<https://www.youtube.com/watch?v=seSivS6XES8>)
 
@@ -727,6 +755,10 @@ Logged.
 <br />
 
 ### 19:28 https://www.youtube.com/shorts/S1occVE_zpQ Why Your Seat Belt Has an Explosive Charge Inside. Today I learnt that my Toyota RAV4 Cruiser has an explosive charge and balls of steel in the seat belt pyrotechnic pretensioner system
+
+<kbd><img src="images/Picture07078.png" width="400" /></kbd>  
+
+> Why Your Seat Belt Has an Explosive Charge Inside - https://www.youtube.com/shorts/S1occVE_zpQ  
 
 **19:28 — https://www.youtube.com/shorts/S1occVE_zpQ**  
 “Why Your Seat Belt Has an Explosive Charge Inside” (One Mechanism a Day, uploaded 27 Dec 2026).[](<https://www.youtube.com/shorts/S1occVE_zpQ>)
