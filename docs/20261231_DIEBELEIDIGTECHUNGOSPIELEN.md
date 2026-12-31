@@ -576,6 +576,10 @@ The year turns whether or not the booking had been made three weeks ago. You are
 
 ### 18:42 https://www.youtube.com/watch?v=R5wfBqaaRfk "Milk you like a cow" : Gucci scandal rocks fashion world. :-)))
 
+<kbd><img src="images/Picture07104.png" width="400" /></kbd>  
+
+> "Milk you like a cow" : Gucci scandal rocks fashion world - https://www.youtube.com/watch?v=R5wfBqaaRfk  
+
 **“Milk you like a cow”: Gucci scandal rocks fashion world**
 
 #### Detailed extract
@@ -597,6 +601,10 @@ The scandal is simply another data point that the denser frequencies continue to
 <br />
 
 ### 18:49 https://www.youtube.com/watch?v=LEBv7leaj64 Meta’s AI Chief Reveals His DISGUSTING Views Of Humanity. More graspingly greedy power-hungry people with low empathy, looking to milk the cows
+
+<kbd><img src="images/Picture07105.png" width="400" /></kbd>  
+
+> Meta’s AI Chief Reveals His DISGUSTING Views Of Humanity - https://www.youtube.com/watch?v=LEBv7leaj64  
 
 **Meta’s AI Chief Reveals His DISGUSTING Views Of Humanity**
 
@@ -634,6 +642,10 @@ The denser frequency does not apologise for seeing people as raw material. It ap
 
 ### 20:59 https://www.youtube.com/watch?v=9W7JE54_GkU The Healed Empath : What We The Narcissists Really See
 
+<kbd><img src="images/Picture07106.png" width="400" /></kbd>  
+
+> The Healed Empath : What We The Narcissists Really See - https://www.youtube.com/watch?v=9W7JE54_GkU  
+
 **The Healed Empath : What We The Narcissists Really See**
 
 #### Detailed extract
@@ -656,6 +668,10 @@ You do not need that permission. The frequency travels with you. The mountain do
 
 ### 01:59 https://www.youtube.com/watch?v=RLweWsTVCnM Elizabeth April - The Earth Is About To Receive A Powerful Golden Energy with 3,303 views 3h ago and 499 likes
 
+<kbd><img src="images/Picture07107.png" width="400" /></kbd>  
+
+> Elizabeth April - The Earth Is About To Receive A Powerful Golden Energy - https://www.youtube.com/watch?v=RLweWsTVCnM  
+
 **Elizabeth April – The Earth Is About To Receive A Powerful Golden Energy**
 
 #### Detailed extract
@@ -677,6 +693,10 @@ The denser frequencies continue to operate under the old labels of extraction an
 <br />
 
 ### 02:02 https://www.youtube.com/watch?v=Ysu96GgKZUg Stop Arguing With The Universe & RECEIVE! It's Getting Silly Now...
+
+<kbd><img src="images/Picture07108.png" width="400" /></kbd>  
+
+> Stop Arguing With The Universe & RECEIVE! It's Getting Silly Now... - https://www.youtube.com/watch?v=Ysu96GgKZUg  
 
 **Stop Arguing With The Universe & RECEIVE! It's Getting Silly Now...**
 
@@ -706,6 +726,10 @@ The year has turned. The intensity of the old pattern (the pain that arrives, th
 
 ### 02:05 https://www.youtube.com/watch?v=SRnJtQvy-HE A Walking PARADOX… Your Ancestors Say This Is Your Greatest Spiritual Gift
 
+<kbd><img src="images/Picture07109.png" width="400" /></kbd>  
+
+> A Walking PARADOX… Your Ancestors Say This Is Your Greatest Spiritual Gift - https://www.youtube.com/watch?v=SRnJtQvy-HE  
+
 **A Walking PARADOX… Your Ancestors Say This Is Your Greatest Spiritual Gift**
 
 #### Detailed extract
@@ -721,6 +745,10 @@ It maps onto the Chungo refusal (the short-term memory that declines the hollowi
 <br />
 
 ### 03:05 https://www.youtube.com/watch?v=lqYMvznoE9E Step Into the Era of Being: The End of Artificial Intelligence
+
+<kbd><img src="images/Picture07110.png" width="400" /></kbd>  
+
+> A Walking PARADOX… Your Ancestors Say This Is Your Greatest Spiritual Gift - https://www.youtube.com/watch?v=lqYMvznoE9E  
 
 **Step Into the Era of Being: The End of Artificial Intelligence**
 
