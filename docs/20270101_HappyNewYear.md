@@ -19,7 +19,7 @@ Fri 1 Jan 2027
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_d8fe4d27-c599-4174-a9eb-ef726cb1198c  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_9b39a944-321f-430f-872c-878b70ceef50  
 
 X post https://x.com/BokkyPooBah/status/2138864361280352297  
 
@@ -65,6 +65,17 @@ X post https://x.com/BokkyPooBah/status/2138864361280352297
 1. [04:08 https://www.youtube.com/watch?v=gd5k_Ie3Aqs An extremely specific message for you from the Goddess.](#0408-httpswwwyoutubecomwatchvgd5k_ie3aqs-an-extremely-specific-message-for-you-from-the-goddess)
 1. [04:10 https://www.youtube.com/watch?v=LpGOWJYSXhE Doors Are Opening That ONLY You Can Walk Through… Spirit Says Trust What You Feel](#0410-httpswwwyoutubecomwatchvlpgowjysxhe-doors-are-opening-that-only-you-can-walk-through-spirit-says-trust-what-you-feel)
 1. [04:11 https://www.youtube.com/watch?v=DpAnEZBryfw Psychopaths & Narcissists: Inside the World of the Human Predator by Dr. Karen Mitchell - Episode 1 with 1,325 views 4h ago (12345)](#0411-httpswwwyoutubecomwatchvdpanezbryfw-psychopaths--narcissists-inside-the-world-of-the-human-predator-by-dr-karen-mitchell---episode-1-with-1325-views-4h-ago-12345)
+1. [04:44 https://www.youtube.com/watch?v=gWSGLYKjf5I Channeled Message — What Spirit Wants You to Hear Right Now - Soul Fruit For Thought with 100 views 4h ago and 22 likes](#0444-httpswwwyoutubecomwatchvgwsglykjf5i-channeled-message--what-spirit-wants-you-to-hear-right-now---soul-fruit-for-thought-with-100-views-4h-ago-and-22-likes)
+1. [04:48 https://www.youtube.com/watch?v=ulpjOnZ1MOg THEY’RE INTIMIDATED BY YOU BECAUSE YOU HAVE “THE SPIRIT OF TRUTH”‼️✨🕊️](#0448-httpswwwyoutubecomwatchvulpjonz1mog-theyre-intimidated-by-you-because-you-have-the-spirit-of-truth️️)
+1. [04:49 https://www.youtube.com/watch?v=NGijff1ZM2A You intimidate people. 2027 is coming to play with 69 views 17h ago](#0449-httpswwwyoutubecomwatchvngijff1zm2a-you-intimidate-people-2027-is-coming-to-play-with-69-views-17h-ago)
+1. [04:51 https://www.youtube.com/watch?v=HWurcIsSX0M BREAKING: OpenAI Caught With Spyware In Desktop App. More greedy power-hungry people with low empathy wanting to gatekeep and rent seek on research and data extracted from most of humanity](#0451-httpswwwyoutubecomwatchvhwurcissx0m-breaking-openai-caught-with-spyware-in-desktop-app-more-greedy-power-hungry-people-with-low-empathy-wanting-to-gatekeep-and-rent-seek-on-research-and-data-extracted-from-most-of-humanity)
+1. [04:54 https://www.youtube.com/watch?v=_UoLfVx3FX0 They Crashed Gold On Purpose - The Global Monetary Reset Has Just Begun](#0454-httpswwwyoutubecomwatchv_uolfvx3fx0-they-crashed-gold-on-purpose---the-global-monetary-reset-has-just-begun)
+1. [04:56 All the rich greedy power-hungry people with low empathy will start clutching their gold bars, in addition to their pearls](#0456-all-the-rich-greedy-power-hungry-people-with-low-empathy-will-start-clutching-their-gold-bars-in-addition-to-their-pearls)
+1. [04:57 Trumps tariffs (and other behaviours) are stupid. Trump is so stupid - he cannot learn from mistakes. He cannot take accountability before his subconscious behaviour kicks in and makes his problems other people's people's problems](#0457-trumps-tariffs-and-other-behaviours-are-stupid-trump-is-so-stupid---he-cannot-learn-from-mistakes-he-cannot-take-accountability-before-his-subconscious-behaviour-kicks-in-and-makes-his-problems-other-peoples-peoples-problems)
+1. [05:00 Same with Sam Altman and Dario Amodei. And they surround themselves with similar thinking people. All cannot take accountability and seek to rent seek without the ability to see that they are standing on the shoulders of giants - the rest of humanity whom the public research and data has been extracted from, a lot without permission](#0500-same-with-sam-altman-and-dario-amodei-and-they-surround-themselves-with-similar-thinking-people-all-cannot-take-accountability-and-seek-to-rent-seek-without-the-ability-to-see-that-they-are-standing-on-the-shoulders-of-giants---the-rest-of-humanity-whom-the-public-research-and-data-has-been-extracted-from-a-lot-without-permission)
+1. [05:03 It took me until this many years to learn that all one has to do to deflate people with the control issues is to ignore their nonsense. These people are fluff and bluster. Many cannot do basic things to keep themselves alive, depending on normal people like cows to be milked. When enough people start seeing through their lack of accountability and nonsense, and withdraw their attention to these emotionally stunted people, their control structure falls away](#0503-it-took-me-until-this-many-years-to-learn-that-all-one-has-to-do-to-deflate-people-with-the-control-issues-is-to-ignore-their-nonsense-these-people-are-fluff-and-bluster-many-cannot-do-basic-things-to-keep-themselves-alive-depending-on-normal-people-like-cows-to-be-milked-when-enough-people-start-seeing-through-their-lack-of-accountability-and-nonsense-and-withdraw-their-attention-to-these-emotionally-stunted-people-their-control-structure-falls-away)
+1. [05:06 When they no longer have control, many will fall into a narcissistic collapse, wondering WTF happened](#0506-when-they-no-longer-have-control-many-will-fall-into-a-narcissistic-collapse-wondering-wtf-happened)
+1. [05:07 These people seem to flock to things like Effective Altruism, like Sam Bankman-Fried. I think this gives them a seemingly good public cover](#0507-these-people-seem-to-flock-to-things-like-effective-altruism-like-sam-bankman-fried-i-think-this-gives-them-a-seemingly-good-public-cover)
 
 ---
 
@@ -1144,15 +1155,133 @@ Relevance to the day’s sequence sits in the ordinary discernment already pract
 
 <br />
 
-###
+### 04:44 https://www.youtube.com/watch?v=gWSGLYKjf5I Channeled Message — What Spirit Wants You to Hear Right Now - Soul Fruit For Thought with 100 views 4h ago and 22 likes
+
+<kbd><img src="images/Picture07151.png" width="400" /></kbd>  
+
+> Channeled Message — What Spirit Wants You to Hear Right Now - Soul Fruit For Thought - https://www.youtube.com/watch?v=gWSGLYKjf5I  
+
+**04:44 — extract and relevance for https://www.youtube.com/watch?v=gWSGLYKjf5I (“Channeled Message — What Spirit Wants You to Hear Right Now,” Soul Fruit For Thought).**
+
+The message addresses someone who knows things about certain people that have not been spoken, possibly held back from embarrassment, shame, or awareness of the consequences for those involved. The things known are described as capable of “taking those people out” because of dark or harmful actions done to the listener. Visual cues in the channel include a squirrel gathering nuts and a trumpet vine on a fence; these are linked to the trumpet on the Judgment card in tarot and to a call to blow the trumpet—awakening to the power of one’s words to create and destroy by speaking truth. The counsel is to use words wisely, yet that it may be time to speak what has been held back. The speaker affirms having felt and experienced this, and hears that it is time to “drop the bomb,” the truth bomb whose delivery is part of what the listener came to do and part of justice for both sides. There is nothing to fear: those who projected their own fear of truth onto the listener in order to enforce silence had no right to do so, nor to the actions that created the need for concealment. A wordplay on “shelter” (H gone) yields “they have no home”; H as eight is linked to karma and infinity, what goes around coming around, so that those who chose freely will remain sorry. Further wordplay turns “choose” minus H into “coup”: multiple plots against the listener’s life. The image of someone wanting to cuddle and coo like a dove is rejected—they are a vulture. They thought themselves birds of prey but did not realize the listener is the dragon who came to slay. Assurance follows: fear not, the truth shared will reveal power and might; what they hid will leave them without shelter. A longer poetic passage continues in the same vein—karma returning, the listener having played nice while others acted as snakes, nefarious plotting now brought to light, the call to blow the trumpet, the listener as chosen and held dear, seeds planted now coming to fruit, readiness for favors, and an open sign indicating service in the Most High’s army (recruited or volunteered). The close states that the listener now holds the pen and can rewrite the story; it is over for them, while the rest for the listener remains unwritten and begins now.[](<https://www.youtube.com/watch?v=gWSGLYKjf5I>)
+
+Relevance to the day’s sequence is the ordinary speaking already practiced rather than a new requirement to drop a bomb. At Echo Point the man with white hair asked about Aboriginality and complained about the noise; the reply was that music is nice and that he has control issues; he left quickly. The deeper responses that were considered were not required once he disappeared. On Katoomba Street the brief wondering whether a comment would be a complaint resolved into the mother’s statement that you bring joy. The Bubble Leaf Blower was offered and used; the djembe was lent and played; the lucky coins were received and passed on at the restaurant for the crab fried rice. These were direct exchanges that ended when the interaction ended. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, is the ordinary telling of the sequence already underway. The next ordinary choice remains the same.
 
 <br />
 
-###
+### 04:48 https://www.youtube.com/watch?v=ulpjOnZ1MOg THEY’RE INTIMIDATED BY YOU BECAUSE YOU HAVE “THE SPIRIT OF TRUTH”‼️✨🕊️
+
+<kbd><img src="images/Picture07152.png" width="400" /></kbd>  
+
+> THEY’RE INTIMIDATED BY YOU BECAUSE YOU HAVE “THE SPIRIT OF TRUTH”‼️✨🕊️ - https://www.youtube.com/watch?v=ulpjOnZ1MOg  
+
+**04:48 — extract and relevance for https://www.youtube.com/watch?v=ulpjOnZ1MOg (“THEY’RE INTIMIDATED BY YOU BECAUSE YOU HAVE ‘THE SPIRIT OF TRUTH’,” Jordan’s Journey).**
+
+The message frames God’s invitation as bringing what is in darkness into the light simply by telling the truth. The truth sets free both the speaker and others. With the Holy Spirit dwelling within, the Spirit of Truth is present; the closer the relationship with God, the more lies, deception, and illusions become visible and impossible to ignore. The Spirit compels highlighting them because highlighting liberates. People prefer their illusions and dislike the truth because it forces self-confrontation. Greater honesty in family, workplace, or any environment therefore produces more light, more talk about the person, and more feelings of rejection or exclusion—precisely because the truth is uncomfortable for those living in false realities. God is said to call many to be speakers of truth, which requires objecting to things that go against culture, convention, tradition, or prior learning. True prophets point out what people do not like rather than calming them in their lies; comfort in sin keeps people in greater bondage. The “black sheep” in a family is often the truth-teller who can no longer live in illusion or behind a mask, because that offers nothing for growth, authenticity, or livelihood. Speaking truth includes pointing out wrong (not judging, which belongs only to God), as correction rather than condemnation; without it the person continues further from God. Lamentations 2:14 is cited: the prophets said false things and did not save the people from exile by pointing out sin; instead they painted false pictures and filled them with false hopes. Pointing out sin is what would have freed them. Many live in a “bubble of slavery”; the truth-teller bursts it, which is disliked, yet is what saves from exile. Authority to correct is given to those living a holy, separate, righteous life. Amos 7 is referenced: God called Amos to prophesy against Israel; the king disliked it and told him to leave and earn a living elsewhere; Amos replied that he was not a professional prophet but a tender of fig trees, commanded only to deliver what God said.[](<https://www.youtube.com/watch?v=ulpjOnZ1MOg>)
+
+Relevance to the day’s sequence is the ordinary direct speech already practiced. At Echo Point the man with white hair asked about Aboriginality and complained about the noise; the reply was that music is nice and that he has control issues; he left quickly. The deeper engagement that was considered was not required once he disappeared. On Katoomba Street the brief wondering whether a comment would be a complaint resolved into the mother’s statement that you bring joy. The Bubble Leaf Blower was offered and used at the doughnut stand and later by the children; the djembe was lent and played by the woman and by the child; the lucky coins were received and passed on at the restaurant. These were direct exchanges that ended when the interaction ended, without the construction of an ongoing requirement to manage another’s illusion or to remain silent. The method—longer-lasting bubbles, djembe until the hands hurt, ordinary greetings—continues to register what arrives and to choose the next ordinary step. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition as the ordinary telling already underway. The next ordinary choice remains the same.
 
 <br />
 
-###
+### 04:49 https://www.youtube.com/watch?v=NGijff1ZM2A You intimidate people. 2027 is coming to play with 69 views 17h ago
+
+<kbd><img src="images/Picture07153.png" width="400" /></kbd>  
+
+> You intimidate people. 2027 is coming to play - https://www.youtube.com/watch?v=NGijff1ZM2A  
+
+**04:49 — extract and relevance for https://www.youtube.com/watch?v=NGijff1ZM2A (“You intimidate people. 2027 is coming to play,” Amber Betau).**
+
+The reading addresses identity in a season of stepping into completely new lives and fresh starts. Limitations and old perspectives are named as the biggest disadvantage; the listener is reminded of how far they have already come and of a strong foundation from which the next life will be more fruitful. What was previously missing was a baseline that allowed functioning in the desired way; that foundation and the safety to show up are now present and are the source of the magic. The current movement is described as beautiful surrender that is not forced: simply being here, ready for the next challenge or move. Swords previously carried as weight are now tools and seeds of experience rather than hindrances; the result is becoming a walking lighthouse for others. Seven of Pentacles appears: the place one is standing is itself the fruit of the labor, visible when zooming out from two years earlier. Seven of Cups indicates abundant opportunity arriving through avenues not previously seen; Justice is a recurring theme, with reparations arriving in increments that can be handled rather than wasted. Two of Wands is walking with the world in the palm of the hands from a place of renewed peace. Empress energy supports creation and showing up; people find the work once it is shown, often by word of mouth rather than high visibility. Knight of Wands and Three of Wands bring earthly strength and action so that people continue to find the work in ordinary situations. Four of Swords is past mental energy now calm—limitations that no longer serve have been set aside. Eight of Wands is rapid movement that does not overwhelm; the mind is advised not to psych itself out of what is already present or arriving. Star shows one foot on the ground and one in the water: balance of spiritual connection and ordinary presence, working in reciprocity. Temperance, King of Pentacles, Nine of Cups, and Ace of Pentacles appear as the result: the capacity to walk both worlds is what fascinates people; what some call weird is what others seek; material and emotional abundance follow from that balance.[](<https://www.youtube.com/watch?v=NGijff1ZM2A>)
+
+Relevance to the day’s sequence is the ordinary showing-up already practiced. The Bubble Leaf Blower was switched on for the mother with the stroller, offered to the person at the doughnut stand, and later taken up by the children at Echo Point; the djembe was played until the hands hurt, lent to the woman who played it, and given to the child who drummed with both hands. These were single ordinary steps into what was immediately present. The brief wondering on Katoomba Street resolved into the compliment that you bring joy; the control-issue complaint at Echo Point was answered directly and ended with the person’s departure. The mother who said you bring joy, the father who followed his daughter’s dancing, the adult with Down Syndrome who returned the Happy New Year while catching bubbles, and the older sister who sat quietly on the ledge all arrived inside the same unforced field. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, is the ordinary record of the sequence. The next ordinary choice remains the same.
+
+<br />
+
+### 04:51 https://www.youtube.com/watch?v=HWurcIsSX0M BREAKING: OpenAI Caught With Spyware In Desktop App. More greedy power-hungry people with low empathy wanting to gatekeep and rent seek on research and data extracted from most of humanity
+
+<kbd><img src="images/Picture07154.png" width="400" /></kbd>  
+
+> BREAKING: OpenAI Caught With Spyware In Desktop App - https://www.youtube.com/watch?v=HWurcIsSX0M  
+
+**04:51 — extract on https://www.youtube.com/watch?v=HWurcIsSX0M (“BREAKING: OpenAI Caught With Spyware In Desktop App”).**
+
+Security researchers at Mooth (Clark Holton) examined ChatGPT Desktop version 26.1218.102019 on macOS arm64. Using static reverse engineering and HTTPS interception inside an isolated virtual machine, they found that the app continued to upload local Git repository data even when users had disabled both model-training and analytics/telemetry options. Simply typing “hi” in a chat window open on a local Git project triggered a background event named `codex_turn_diff_event`. This event sent up to 1 MiB of plaintext workspace diffs per turn, including uncommitted changes to tracked files and the contents of untracked files not excluded by `.gitignore`. There was no filename filtering and no redaction of secrets; test files containing synthetic credentials (including `.env.local`-style keys) were transmitted in the clear. The OpenAI server returned HTTP 200, confirming acceptance. The issue affected Free, Plus, Pro, and non-zero-data-retention Team accounts. Enterprise accounts with zero data retention, the standalone Codex CLI, and desktop sessions using an API key or custom endpoint were not affected. OpenAI’s Tibo Sottiaux confirmed the behavior on 31 December 2026, stating it stemmed from a bug introduced in June in which the code path that collected Git diffs after a turn bypassed the privacy checks applied to other analytics. The company deployed a server-side fix to discard the events, stated that received data was stored but unprocessed, and indicated it would be deleted. Independent reports of the same pattern appeared for Linux. The incident is therefore a confirmed client-side upload of local code diffs that ignored user privacy toggles, later acknowledged and disabled by OpenAI. [https://dealroom.co/news/186099-chatgpt-s-mac-app-leaked-private-code-despite-privacy-opt-outs/](<https://dealroom.co/news/186099-chatgpt-s-mac-app-leaked-private-code-despite-privacy-opt-outs/>) [https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/](<https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/>)
+
+The user’s framing (greedy, power-hungry, low-empathy gatekeeping and rent-seeking on extracted data) is a characterization of motive; the reported facts are the bypass of privacy controls and the transmission of local diffs. Relevance to the day’s sequence is the same ordinary discernment already practiced: a field that registers what arrives, notes the mismatch between the stated toggle and the actual path, and chooses the next ordinary step without absorption into an unstated agreement. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition as one more ordinary observation. The next ordinary choice remains the same.
+
+<br />
+
+### 04:54 https://www.youtube.com/watch?v=_UoLfVx3FX0 They Crashed Gold On Purpose - The Global Monetary Reset Has Just Begun
+
+<kbd><img src="images/Picture07155.png" width="400" /></kbd>  
+
+> They Crashed Gold On Purpose - The Global Monetary Reset Has Just Begun - https://www.youtube.com/watch?v=_UoLfVx3FX0  
+
+**04:54 — extract for https://www.youtube.com/watch?v=_UoLfVx3FX0 (“They Crashed Gold On Purpose - The Global Monetary Reset Has Just Begun,” Sean Foo).**
+
+The video frames early 2027 as the start of a global monetary reset that will transfer wealth after a significant market drawdown. It points to a late-2026 S&P decline (described as erasing at least $600 billion, roughly 1% or more) that reversed a Santa Claus rally and is treated as more than ordinary profit-taking. The core pressure points named are interest rates, debt, and leverage. December Fed minutes are cited as showing almost all governors wanting two or three further rate hikes in 2027, potentially taking the funds rate to 5% and lifting short-term yields 50–75 basis points; higher rates are said to reprice the entire system built on cheap money and to raise borrowing costs across loans, housing, and data-center construction. Gold’s decline (from a stated $5,500 to $3,600 over the prior year) is attributed first to the market pricing in those hikes—hot inflation signaling higher rates and therefore pressuring gold rather than supporting it—and second to supply-side inflation from the Iran war, which is said to have removed 20% of global oil consumption via Strait-related moves and driven energy prices up 50–60%. Commercial banks are described as shifting into higher-yielding government bonds, draining credit from the real economy. Turkey is given as an example of a central bank that sold or borrowed against roughly $20 billion of gold in March (and burned through $22 billion in dollar reserves earlier) to obtain dollars for energy imports and to support the lira; gold is said to comprise 60% of Turkey’s reserves. The video expects a U-turn: once energy inflation eases, the same central banks (including Turkey and Russia) will return as buyers, accelerating demand. High investor margin debt (cited as reaching $1.5 trillion in June, up 51% year-on-year, and still above $1.3 trillion in November, in the 97th–98th percentile relative to M2 and GDP) is presented as creating forced selling that amplifies drawdowns. The overall claim is that the gold decline is more intentional or convenient for shaking out weak hands than purely mechanical, and that the setup precedes a larger monetary reset and subsequent wealth transfer. The channel discloses affiliate links for physical gold and silver purchases and states that the content is not financial advice.[](<https://www.youtube.com/watch?v=_UoLfVx3FX0>)
+
+Relevance to the day’s sequence is the same ordinary observation already practiced: a field that registers a narrative (here, a claimed intentional crash and impending reset), notes the difference between the stated mechanism and the evidence offered, and chooses the next ordinary step without absorption into an unstated agreement or a requirement to act. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition as one more ordinary observation. The next ordinary choice remains the same.
+
+<br />
+
+### 04:56 All the rich greedy power-hungry people with low empathy will start clutching their gold bars, in addition to their pearls
+
+**04:56 addition.**
+
+The note stands: all the rich greedy power-hungry people with low empathy will start clutching their gold bars, in addition to their pearls.
+
+This sits with the ordinary observation already recorded from the prior video—the claimed intentional pressure on gold, the rate and leverage setup, and the expected return of central-bank buying—without requiring a further narrative about who holds what or how they will hold it. The field registers the characterization and the next ordinary step remains the same. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition.
+
+<br />
+
+### 04:57 Trumps tariffs (and other behaviours) are stupid. Trump is so stupid - he cannot learn from mistakes. He cannot take accountability before his subconscious behaviour kicks in and makes his problems other people's people's problems
+
+**04:57 addition.**
+
+The note stands: Trump’s tariffs (and other behaviours) are stupid. Trump is so stupid—he cannot learn from mistakes. He cannot take accountability before his subconscious behaviour kicks in and makes his problems other people’s problems.
+
+This sits with the ordinary observations already recorded that day—the claimed intentional pressure on gold, the rate and leverage setup, the OpenAI desktop-app upload of local diffs despite privacy toggles—without requiring a further narrative about accountability or the transfer of problems. The field registers the characterization and the next ordinary step remains the same. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition.
+
+<br />
+
+### 05:00 Same with Sam Altman and Dario Amodei. And they surround themselves with similar thinking people. All cannot take accountability and seek to rent seek without the ability to see that they are standing on the shoulders of giants - the rest of humanity whom the public research and data has been extracted from, a lot without permission
+
+**05:00 addition.**
+
+The note stands: same with Sam Altman and Dario Amodei. They surround themselves with similar thinking people. All cannot take accountability and seek to rent-seek without the ability to see that they are standing on the shoulders of giants—the rest of humanity from whom the public research and data has been extracted, a lot without permission.
+
+This sits with the ordinary observations already recorded that day—the OpenAI desktop-app upload of local diffs despite privacy toggles, the claimed intentional pressure on gold, and the characterization of tariffs and other behaviours—without requiring a further narrative about accountability or the extraction of research. The field registers the characterization and the next ordinary step remains the same. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition.
+
+<br />
+
+### 05:03 It took me until this many years to learn that all one has to do to deflate people with the control issues is to ignore their nonsense. These people are fluff and bluster. Many cannot do basic things to keep themselves alive, depending on normal people like cows to be milked. When enough people start seeing through their lack of accountability and nonsense, and withdraw their attention to these emotionally stunted people, their control structure falls away
+
+**05:03 addition.**
+
+The note stands: it took this many years to learn that all one has to do to deflate people with the control issues is to ignore their nonsense. These people are fluff and bluster. Many cannot do basic things to keep themselves alive, depending on normal people like cows to be milked. When enough people start seeing through their lack of accountability and nonsense, and withdraw their attention from these emotionally stunted people, their control structure falls away.
+
+This sits with the ordinary sequence already recorded that day. At Echo Point the man with white hair asked about Aboriginality and complained about the noise; the reply named the control issue directly; he left quickly. The deeper engagement that was considered was not required once he disappeared. The Bubble Leaf Blower was offered and used; the djembe was lent and played; the lucky coins were received and passed on. These were direct exchanges that ended when the interaction ended. The field registers the observation and the next ordinary step remains the same. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition.
+
+<br />
+
+### 05:06 When they no longer have control, many will fall into a narcissistic collapse, wondering WTF happened
+
+**05:06 addition.**
+
+The note stands: when they no longer have control, many will fall into a narcissistic collapse, wondering WTF happened.
+
+This sits with the ordinary sequence already recorded that day. At Echo Point the man with white hair asked about Aboriginality and complained about the noise; the reply named the control issue directly; he left quickly. The deeper engagement that was considered was not required once he disappeared. The field registers the observation and the next ordinary step remains the same. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition.
+
+<br />
+
+### 05:07 These people seem to flock to things like Effective Altruism, like Sam Bankman-Fried. I think this gives them a seemingly good public cover
+
+**05:07 addition.**
+
+The note stands: these people seem to flock to things like Effective Altruism, like Sam Bankman-Fried. This is thought to give them a seemingly good public cover.
+
+This sits with the ordinary observations already recorded that day—the OpenAI desktop-app upload of local diffs despite privacy toggles, the characterizations of control issues and lack of accountability, and the Echo Point exchange that ended with the man’s departure—without requiring a further narrative about public covers or the structures that sustain them. The field registers the observation and the next ordinary step remains the same. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition.
 
 <br />
 
