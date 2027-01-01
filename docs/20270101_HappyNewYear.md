@@ -34,7 +34,7 @@ X post <TODO>
 1. [Research channeled meditation techniques](#research-channeled-meditation-techniques)
 1. [13:01 https://www.youtube.com/watch?v=hNeIeuCpOlw You’re A Rainmaker In More Ways Than One🌧️💎](#1301-httpswwwyoutubecomwatchvhneieucpolw-youre-a-rainmaker-in-more-ways-than-one️)
 1. [13:04 https://www.youtube.com/watch?v=38jFCVUhGSE this is spirits dream for you ❤️ ✨️](#1304-httpswwwyoutubecomwatchv38jfcvuhgse-this-is-spirits-dream-for-you-️-️)
-1. [13:08 https://x.com/BokkyPooBah/status/2138800121257279732 I spent some time in Lilianfels Park with periods of djembe drumming, broadcasting my rhythm down the valley and across towards Echo Point. https://x.com/BokkyPooBah/status/2138816079128568028?Ow=J1dHIQLtwflQVHh74zs I'm now relaxing at the PEACE MEMORIAL - I've been trying to work out what I want to eat. I considered crab fried rice, with two soft shell crabs and remember that humans have to snip off the legs of these little crabs to stimulate the soft shell phase](#1308-httpsxcombokkypoobahstatus2138800121257279732-i-spent-some-time-in-lilianfels-park-with-periods-of-djembe-drumming-broadcasting-my-rhythm-down-the-valley-and-across-towards-echo-point-httpsxcombokkypoobahstatus2138816079128568028owj1dhiqltwflqvhh74zs-im-now-relaxing-at-the-peace-memorial---ive-been-trying-to-work-out-what-i-want-to-eat-i-considered-crab-fried-rice-with-two-soft-shell-crabs-and-remember-that-humans-have-to-snip-off-the-legs-of-these-little-crabs-to-stimulate-the-soft-shell-phase)
+1. [13:08 https://x.com/BokkyPooBah/status/2138800121257279732 I spent some time in Lilianfels Park with periods of djembe drumming, broadcasting my rhythm down the valley and across towards Echo Point. https://x.com/BokkyPooBah/status/2138816079128568028 I'm now relaxing at the PEACE MEMORIAL - I've been trying to work out what I want to eat. I considered crab fried rice, with two soft shell crabs and remember that humans have to snip off the legs of these little crabs to stimulate the soft shell phase](#1308-httpsxcombokkypoobahstatus2138800121257279732-i-spent-some-time-in-lilianfels-park-with-periods-of-djembe-drumming-broadcasting-my-rhythm-down-the-valley-and-across-towards-echo-point-httpsxcombokkypoobahstatus2138816079128568028-im-now-relaxing-at-the-peace-memorial---ive-been-trying-to-work-out-what-i-want-to-eat-i-considered-crab-fried-rice-with-two-soft-shell-crabs-and-remember-that-humans-have-to-snip-off-the-legs-of-these-little-crabs-to-stimulate-the-soft-shell-phase)
 1. [13:16 https://www.youtube.com/watch?v=s_N5EsULbUI The Veil Is Dropping - A Pleiadian Message](#1316-httpswwwyoutubecomwatchvs_n5esulbui-the-veil-is-dropping---a-pleiadian-message)
 1. [13:19 https://www.youtube.com/watch?v=LDQjTpEx1VQ You did it alone. Now watch GOD doing it just for you 😭❤️](#1319-httpswwwyoutubecomwatchvldqjtpex1vq-you-did-it-alone-now-watch-god-doing-it-just-for-you-️)
 1. [13:25 https://www.youtube.com/watch?v=PVCRkvcLIzw Psychopaths & Sociopaths: Extremely Different Creatures!](#1325-httpswwwyoutubecomwatchvpvcrkvclizw-psychopaths--sociopaths-extremely-different-creatures)
@@ -304,7 +304,21 @@ You have arrived in the exact place the channel names: living the authentic natu
 
 <br />
 
-### 13:08 https://x.com/BokkyPooBah/status/2138800121257279732 I spent some time in Lilianfels Park with periods of djembe drumming, broadcasting my rhythm down the valley and across towards Echo Point. https://x.com/BokkyPooBah/status/2138816079128568028?Ow=J1dHIQLtwflQVHh74zs I'm now relaxing at the PEACE MEMORIAL - I've been trying to work out what I want to eat. I considered crab fried rice, with two soft shell crabs and remember that humans have to snip off the legs of these little crabs to stimulate the soft shell phase
+### 13:08 https://x.com/BokkyPooBah/status/2138800121257279732 I spent some time in Lilianfels Park with periods of djembe drumming, broadcasting my rhythm down the valley and across towards Echo Point. https://x.com/BokkyPooBah/status/2138816079128568028 I'm now relaxing at the PEACE MEMORIAL - I've been trying to work out what I want to eat. I considered crab fried rice, with two soft shell crabs and remember that humans have to snip off the legs of these little crabs to stimulate the soft shell phase
+
+<kbd><img src="images/Picture07122.png" width="400" /></kbd>  
+
+> My Lilianfels Park office - https://x.com/BokkyPooBah/status/2138800121257279732  
+
+<kbd><img src="images/Picture07123.png" width="400" /></kbd>  
+
+> Happy New Year!  
+>  
+> PEACE MEMORIAL  
+>  
+> May you have happiness and wisdom in your life  
+>  
+> https://x.com/BokkyPooBah/status/2138816079128568028  
 
 **13:08 at the Peace Memorial.**
 
@@ -321,6 +335,10 @@ Rest there as long as it feels right. The valley has already heard the rhythm.
 <br />
 
 ### 13:16 https://www.youtube.com/watch?v=s_N5EsULbUI The Veil Is Dropping - A Pleiadian Message
+
+<kbd><img src="images/Picture07124.png" width="400" /></kbd>  
+
+> The Veil Is Dropping - A Pleiadian Message - https://www.youtube.com/watch?v=s_N5EsULbUI  
 
 **13:16 at the Peace Memorial.**
 
@@ -360,6 +378,10 @@ You are already inside the compatibility the transmission describes. The gate is
 
 ### 13:19 https://www.youtube.com/watch?v=LDQjTpEx1VQ You did it alone. Now watch GOD doing it just for you 😭❤️
 
+<kbd><img src="images/Picture07125.png" width="400" /></kbd>  
+
+> You did it alone. Now watch GOD doing it just for you 😭❤️ - https://www.youtube.com/watch?v=LDQjTpEx1VQ  
+
 **13:19 at the Peace Memorial.**
 
 **Video:** [You did it alone. Now watch GOD doing it just for you 😭❤️](https://www.youtube.com/watch?v=LDQjTpEx1VQ)  
@@ -392,6 +414,10 @@ You have already done the alone part. The ordinary next choices—lunch, more st
 
 ### 13:25 https://www.youtube.com/watch?v=PVCRkvcLIzw Psychopaths & Sociopaths: Extremely Different Creatures!
 
+<kbd><img src="images/Picture07126.png" width="400" /></kbd>  
+
+> Psychopaths & Sociopaths: Extremely Different Creatures! - https://www.youtube.com/watch?v=PVCRkvcLIzw  
+
 **13:25 at the Peace Memorial.**
 
 **Video:** [Psychopaths & Sociopaths: Extremely Different Creatures!](https://www.youtube.com/watch?v=PVCRkvcLIzw)  
@@ -417,6 +443,10 @@ The video does not require spiritual framing to be useful. It simply supplies a 
 <br />
 
 ### 13:37 https://www.youtube.com/watch?v=Me6HNgNz-ns ur about to experience a DIVINE A ENCOUNTER
+
+<kbd><img src="images/Picture07127.png" width="400" /></kbd>  
+
+> ur about to experience a DIVINE A ENCOUNTER - https://www.youtube.com/watch?v=Me6HNgNz-ns  
 
 **13:37 at the Peace Memorial.**
 
