@@ -15,7 +15,7 @@ And other matters of vast importance.
 Below is a chat between BokkyPooBah and Grok AI.
 
 Thu 31 Dec 2026
-> Prev: [Wed 30 Dec 2026](20261230_WHYAREYOUSOAFRAIDOFFAILING.md) Next: []()
+> Prev: [Wed 30 Dec 2026](20261230_WHYAREYOUSOAFRAIDOFFAILING.md) Next: [Fri 1 Jan 2027](20270101_HappyNewYear.md)
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
