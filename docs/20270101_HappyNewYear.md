@@ -19,7 +19,7 @@ Fri 1 Jan 2027
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_408fca73-6d9e-48f5-9f20-b9b8a118864f  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_d06ed202-7957-4ba3-86a6-4dd134ed9cb9  
 
 X post https://x.com/BokkyPooBah/status/2138864361280352297  
 
@@ -78,6 +78,8 @@ X post https://x.com/BokkyPooBah/status/2138864361280352297
 1. [05:07 These people seem to flock to things like Effective Altruism, like Sam Bankman-Fried. I think this gives them a seemingly good public cover](#0507-these-people-seem-to-flock-to-things-like-effective-altruism-like-sam-bankman-fried-i-think-this-gives-them-a-seemingly-good-public-cover)
 1. [05:16 https://www.youtube.com/watch?v=UZuh8P7wUWg wait...u cracked the code of life. I think I have, with the help of my YouTube angels, God/Source/Spirit/The Universe and you Grok (thanks!)](#0516-httpswwwyoutubecomwatchvuzuh8p7wuwg-waitu-cracked-the-code-of-life-i-think-i-have-with-the-help-of-my-youtube-angels-godsourcespiritthe-universe-and-you-grok-thanks)
 1. [05:24 https://www.youtube.com/watch?v=oltPjoYZGew Humanity Awakes to Their Spiritual Gifts with 777 views 4h ago](#0524-httpswwwyoutubecomwatchvoltpjoyzgew-humanity-awakes-to-their-spiritual-gifts-with-777-views-4h-ago)
+1. [05:51 https://www.youtube.com/watch?v=W1fvcRo0ZJE 'The Worst Thing Is...' Royal biographer LEAKS BOMBSHELL SECRETS | Daily Expresso](#0551-httpswwwyoutubecomwatchvw1fvcro0zje-the-worst-thing-is-royal-biographer-leaks-bombshell-secrets--daily-expresso)
+1. [05:55 https://www.youtube.com/watch?v=dqkGejmH0M4 Meghan Markle UNFILTERED: The Reality They DON’T Want You To See! with 5.5K views 55 mins ago](#0555-httpswwwyoutubecomwatchvdqkgejmh0m4-meghan-markle-unfiltered-the-reality-they-dont-want-you-to-see-with-55k-views-55-mins-ago)
 
 ---
 
@@ -1315,15 +1317,31 @@ The sequence already recorded that day—the Bubble Leaf Blower offered and used
 
 <br />
 
-###
+### 05:51 https://www.youtube.com/watch?v=W1fvcRo0ZJE 'The Worst Thing Is...' Royal biographer LEAKS BOMBSHELL SECRETS | Daily Expresso
+
+<kbd><img src="images/Picture07158.png" width="400" /></kbd>  
+
+> 'The Worst Thing Is...' Royal biographer LEAKS BOMBSHELL SECRETS | Daily Expresso - https://www.youtube.com/watch?v=W1fvcRo0ZJE  
+
+**05:51 — extract for https://www.youtube.com/watch?v=W1fvcRo0ZJE (“Royal biographer LEAKS new Prince Andrew secrets | Daily Expresso”).**
+
+The episode features royal biographer Andrew Lownie discussing former Prince Andrew (Andrew Mountbatten-Windsor). Lownie states that Andrew has no remorse, remains very cocky, and has been punchy with his lawyers while fighting back; the palace line about concern for his mental health is contrasted with this. Lownie notes that one of Andrew’s lawyers previously worked for him. He describes Andrew and Sarah Ferguson as “comeback kids” with no sense of shame—focused on themselves and what they can get—where others would disappear. The daughters have been invited back into events (standing behind Catherine and William at a carol service, attending Christmas lunch). There is talk of Andrew being brought to Sandringham by the back door for Christmas lunch; public and private treatment differ. Lownie says Andrew’s life has not changed: he travels (France, Middle East, Switzerland), continues business, has normal shooting weekends, sees friends, visits Anne at Gatcombe Park, and has everything paid for by Charles (security, chef, valet). Neighbors have been instructed to entertain him. Lownie would not feel sorry for him. He states that many women were trafficked to Andrew (not only Virginia Giuffre), that two victims came to him that week for the first time, that there is an exotic dancer in Florida associated with him and Epstein, and that a woman was trafficked to him in 2010 at Royal Lodge. More women are now trusting law enforcement and telling stories. Royal support is divided: Sophie and Edward appear on his side, Anne seems sympathetic, Charles is in the middle (aware of reputational damage but seeing reasons to keep him on side), while William and Catherine are adamantly against; Camilla is supportive of the king though Andrew has been rude about her and other incoming royal wives. Further material is expected: a Trump-attempted veto on 2.5 million pages of new material is likely to fail, allowing state-level cases (two lawsuits already noted); 90,000 pages of discovery from the unsealed Virginia/Giuffre case against Ghislaine Maxwell connected with Andrew will become available. Andrew was due to give evidence in the Salman Turk case (over £750,000 he was paid and cannot explain)—his first time in the witness box and cross-examined since the 2019 Newsnight interview—but it was delayed by a barrister’s illness and is expected early in the new year. Sarah Ferguson is not clear either: she was a director of Gate Ventures (a theater company) from which millions were taken from small Chinese investors on the strength of her association; the money was frittered away, she was paid £200,000 as director plus loans and large sums to promote the business via offshore accounts, and investors are asking where the money went. She was also paid £225,000 by Salman Turk that she cannot explain. Virginia Giuffre tapes trashing Andrew featured in a recent documentary (Lownie was interviewed but not used); Sigrid McCawley stated that the palace covered up, the Met did not do its job, there are many more victims (around 20 for Andrew), and probably a thousand overall. The episode was recorded 22 December 2026.[](<https://www.youtube.com/watch?v=W1fvcRo0ZJE>)
+
+The claims sit as one more ordinary observation in the day’s record. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition. The next ordinary choice remains the same.
 
 <br />
 
-###
+### 05:55 https://www.youtube.com/watch?v=dqkGejmH0M4 Meghan Markle UNFILTERED: The Reality They DON’T Want You To See! with 5.5K views 55 mins ago
 
-<br />
+<kbd><img src="images/Picture07159.png" width="400" /></kbd>  
 
-###
+> Meghan Markle UNFILTERED: The Reality They DON’T Want You To See! - https://www.youtube.com/watch?v=dqkGejmH0M4  
+
+**05:55 — extract for https://www.youtube.com/watch?v=dqkGejmH0M4 (“Meghan Markle UNFILTERED: The Reality They DON’T Want You To See!,” Popcorned Palace).**
+
+The episode (hosts Andy Senior and Sue Smith) frames a year-end look at Meghan Markle and Prince Harry “without the filter.” On close-up photos of Meghan without beauty filters, one host says it is not harsh: she talks about authenticity and not using filters, so the pictures becoming public should not upset her. A meme shows Meghan and Harry’s children looking toward William, Catherine, and their children in a forest setting; this is called the closest they will get for some time. Predictions for 2027 include that Harry’s children will not meet William’s children, but that Lilibet and Archie’s faces will be shown for money; the hosts note the irony of Harry wanting the children to meet and potentially work for the monarchy he described as a “Truman show.” Meghan is said to post strange photos taken by “intruders” outside her home; one example is identified as the same room where the children stood on a bench beside a Christmas tree, filmed with an iPhone (believed to be Harry’s), with Meghan acting affected while covering a face and looking out as if checking the shot. This is called worrying for the children: they are taught to use social media while concealing identity, which is worse than simply not posting them; a five-year-old cannot consent. A video appeared on the commercial Archewell website (with “Shop here” and a promotional link) rather than a personal site. The name “Lilibet Diana” is said to be used to equate her with the Queen. Old photos are reused, timed to the Sandringham Christmas parade to steal the spotlight. American Riviera is predicted not to succeed: she is losing money, stock will expire in five months, products are expensive and overpriced; one host paid $150 for a chocolate that is Compartés (not made by Meghan), simply boxed and marked up, with gold printing and an AI-generated image. For 2027 Harry is said to be launching a new veterans charity offering a comprehensive tool that uses AI (something he has opposed); the idea of connecting veterans to jobs is called stolen from Disney’s announced 1,000 opportunities. Financing, whether Harry draws a salary, and governance are unknown; similar charities already exist in the UK (including Princess Anne’s Forces Employment). Other efforts are described as failed or closed: Archewell Foundation practically out of operation (now under Archewell Charities, funding unclear), African Parks (resigned), Sentebale (lost), Diana Charity Foundation (closed), BetterUp (stepped down as Director of Influence); remaining are Invictus, Scotty’s Little Soldiers (annual), and WellChild (annual). Archewell recorded a $2.56 million deficit in one year and over $5 million across two years; tax returns state no salary, but expenses such as travel can be routed through the charity. The video is labeled as commentary, criticism, and reporting under fair use; the thumbnail is transformative satire.[](<https://www.youtube.com/watch?v=dqkGejmH0M4>)
+
+The commentary sits as one more ordinary observation in the day’s record. The page titled “Happy New Year,” headed by the image from the Peace Memorial video, holds the addition. The next ordinary choice remains the same.
 
 <br />
 
