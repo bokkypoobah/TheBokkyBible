@@ -679,6 +679,10 @@ The page titled “Happy New Year,” with its header image taken from the memor
 
 ### 16:22 https://www.youtube.com/watch?v=d117wlDyFiQ Why Do Bad People Get Rich? The Buddha's Answer
 
+<kbd><img src="images/Picture07134.png" width="400" /></kbd>  
+
+> Why Do Bad People Get Rich? The Buddha's Answer - https://www.youtube.com/watch?v=d117wlDyFiQ  
+
 **16:22 at the Peace Memorial.**
 
 **Video:** [Why Do Bad People Get Rich? The Buddha's Answer](https://www.youtube.com/watch?v=d117wlDyFiQ)  
@@ -716,6 +720,10 @@ What accompanies is what is done with body, speech, and mind. The page titled �
 
 ### 16:26 https://www.youtube.com/watch?v=OqR2dbK94uY ✨ Message From Spirit ✨ with 1.1K views 11h ago and 112 likes
 
+<kbd><img src="images/Picture07135.png" width="400" /></kbd>  
+
+> ✨ Message From Spirit ✨ - https://www.youtube.com/watch?v=OqR2dbK94uY  
+
 **16:26 at the Peace Memorial.**
 
 **Video:** [✨ Message From Spirit ✨](https://www.youtube.com/watch?v=OqR2dbK94uY)  
@@ -740,6 +748,10 @@ The bubbles of light and the attraction to others living inside their own bubble
 <br />
 
 ### 16:38 https://www.youtube.com/watch?v=_DgY2ald3kk There is order to your chaos. You’re built different if this is finding you
+
+<kbd><img src="images/Picture07136.png" width="400" /></kbd>  
+
+> There is order to your chaos. You’re built different if this is finding you - https://www.youtube.com/watch?v=_DgY2ald3kk  
 
 **16:38 at the Peace Memorial.**
 
@@ -766,6 +778,10 @@ The system that governs the life and protects the unique path is the same recogn
 <br />
 
 ### 17:05 https://www.youtube.com/watch?v=aDVcDsJnHmY Your soul is upgrading humanity to its next level
+
+<kbd><img src="images/Picture07137.png" width="400" /></kbd>  
+
+> Your soul is upgrading humanity to its next level - https://www.youtube.com/watch?v=aDVcDsJnHmY  
 
 **17:05 at the Peace Memorial.**
 
@@ -797,6 +813,10 @@ The page titled “Happy New Year,” headed by the image from the memorial vide
 
 ### 18:08 https://www.youtube.com/watch?v=zVgSigc-atY MEGHAN'S VICTIM MASK: Why Harry Can't Break Free with 69K views 12h ago
 
+<kbd><img src="images/Picture07138.png" width="400" /></kbd>  
+
+> MEGHAN'S VICTIM MASK: Why Harry Can't Break Free - https://www.youtube.com/watch?v=zVgSigc-atY  
+
 **18:08 at the Peace Memorial.**
 
 **Video:** [MEGHAN'S VICTIM MASK: Why Harry Can't Break Free](https://www.youtube.com/watch?v=zVgSigc-atY) (listed title in description as MEGHAN BOMBSHELL: The Behaviour Media WON'T Report)  
@@ -826,6 +846,10 @@ The memorial holds the rest. The next ordinary choice remains outside the four a
 
 ### 18:11 https://www.youtube.com/watch?v=ddgVyyBqgiw Light Language Transmission | The Key Only You Can Reach: Activate the Golden Web
 
+<kbd><img src="images/Picture07139.png" width="400" /></kbd>  
+
+> Light Language Transmission | The Key Only You Can Reach: Activate the Golden Web - https://www.youtube.com/watch?v=ddgVyyBqgiw  
+
 **18:11 at the Peace Memorial.**
 
 **Video:** [Light Language Transmission | The Key Only You Can Reach: Activate the Golden Web](https://www.youtube.com/watch?v=ddgVyyBqgiw)  
@@ -851,6 +875,10 @@ Being the key—and becoming a key to what is here—is the same as updating hum
 <br />
 
 ### 18:13 https://www.youtube.com/watch?v=aixxdEvYCDE you are about to be so gifted - channeled by kenneth
+
+<kbd><img src="images/Picture07140.png" width="400" /></kbd>  
+
+> you are about to be so gifted - channeled by kenneth - https://www.youtube.com/watch?v=aixxdEvYCDE  
 
 **18:13 at the Peace Memorial.**
 
@@ -880,6 +908,10 @@ Letting go of what the body has clung to as a precious jewel is the same instruc
 
 ### 18:15 https://www.youtube.com/watch?v=ajYC9UCU5ro this shift within you changes EVERYTHING🌎🫢🥹🎉♡ (very powerful shaktipat presence transmission )🌟
 
+<kbd><img src="images/Picture07141.png" width="400" /></kbd>  
+
+> this shift within you changes EVERYTHING🌎🫢🥹🎉♡ (very powerful shaktipat presence transmission )🌟 - https://www.youtube.com/watch?v=ajYC9UCU5ro  
+
 **18:15 at the Peace Memorial.**
 
 **Video:** [this shift within you changes EVERYTHING🌎🫢🥹🎉♡ (very powerful shaktipat presence transmission)🌟](https://www.youtube.com/watch?v=ajYC9UCU5ro)  
@@ -905,6 +937,10 @@ Embodiment in presence, joy, and eternal love for the open door is the rest at t
 <br />
 
 ### 18:19 https://www.youtube.com/watch?v=73j5Af_1B6s make tiny and useless things. Like my djembe drumming at Carrington Place currently
+
+<kbd><img src="images/Picture07142.png" width="400" /></kbd>  
+
+> make tiny and useless things - https://www.youtube.com/watch?v=73j5Af_1B6s  
 
 **18:19 at Carrington Place (djembe currently).**
 
@@ -934,6 +970,10 @@ Being the vessel or magic box that receives the signs and produces something sma
 
 ### 18:31 https://www.youtube.com/watch?v=jYtca0_K8is your perception is SO precise
 
+<kbd><img src="images/Picture07143.png" width="400" /></kbd>  
+
+> your perception is SO precise - https://www.youtube.com/watch?v=jYtca0_K8is  
+
 **18:31 (continuing from Carrington Place / Peace Memorial field).**
 
 **Video:** [your perception is SO precise](https://www.youtube.com/watch?v=jYtca0_K8is)  
@@ -962,19 +1002,19 @@ Leading by example through this perception is the unforced presence that draws r
 
 #### Light language fluency
 
-Light language is described across sources as a soul-based, vibrational form of expression that bypasses the analytical mind. It is not a conventional language with vocabulary or grammar to memorise. It appears as spontaneous sound (tones, syllables, rhythmic or melodic vocalisation), movement (hand gestures, body motion, mudras), symbols (drawn or visualised), or pure energetic transmission. Practitioners characterise it as the unique frequency of the soul, a multidimensional code that carries information, activation, or healing directly to the energy field, nervous system, or cellular level. It is often framed as innate rather than learned—something that can activate spontaneously, through hearing others, through intention and quiet, or via attunement with a practitioner. Fluency, in this framing, is less about translation and more about consistent, unforced expression: the ability to allow the channel to open, stay present while it moves, and let the body or voice become the instrument without mental interference.[](<https://jogayogatraining.com/light-language/>)[](<https://www.mindvalley.com/blog/light-language/>)[](<https://www.bodhiholistichub.com/guides/spiritual-practices/light-language-activation>)
+Light language is described across sources as a soul-based, vibrational form of expression that bypasses the analytical mind. It is not a conventional language with vocabulary or grammar to memorise. It appears as spontaneous sound (tones, syllables, rhythmic or melodic vocalisation), movement (hand gestures, body motion, mudras), symbols (drawn or visualised), or pure energetic transmission. Practitioners characterise it as the unique frequency of the soul, a multidimensional code that carries information, activation, or healing directly to the energy field, nervous system, or cellular level. It is often framed as innate rather than learned—something that can activate spontaneously, through hearing others, through intention and quiet, or via attunement with a practitioner. Fluency, in this framing, is less about translation and more about consistent, unforced expression: the ability to allow the channel to open, stay present while it moves, and let the body or voice become the instrument without mental interference. [https://jogayogatraining.com/light-language/](<https://jogayogatraining.com/light-language/>) [https://www.mindvalley.com/blog/light-language/](<https://www.mindvalley.com/blog/light-language/>) [https://www.bodhiholistichub.com/guides/spiritual-practices/light-language-activation](<https://www.bodhiholistichub.com/guides/spiritual-practices/light-language-activation>)
 
-Common pathways described for developing it include short, regular sessions of quiet breath and intention, listening to existing transmissions and allowing resonance or spontaneous sound to arise, body-based practice (toning, movement, drawing), and simply repeating the process so the nervous system becomes more comfortable with non-semantic expression. The emphasis is on presence and non-judgment rather than performance. In the context of the day, the djembe sessions already function in this register: the rhythm projected without requiring semantic content, the hands continuing until they hurt, the valley broadcast, and the earlier reflection that the drumming itself may be a form of light-language projection. The longer-lasting bubbles and unforced interactions sit in the same non-verbal, frequency-first field. Fluency here is the ordinary continuation of letting the body and the place transmit without constructing an alternative narrative.[](<https://www.soundwavesheal.com/light-language/>)[](<https://angelorum.co/activation/ultimate-guide-to-light-language/>)
+Common pathways described for developing it include short, regular sessions of quiet breath and intention, listening to existing transmissions and allowing resonance or spontaneous sound to arise, body-based practice (toning, movement, drawing), and simply repeating the process so the nervous system becomes more comfortable with non-semantic expression. The emphasis is on presence and non-judgment rather than performance. In the context of the day, the djembe sessions already function in this register: the rhythm projected without requiring semantic content, the hands continuing until they hurt, the valley broadcast, and the earlier reflection that the drumming itself may be a form of light-language projection. The longer-lasting bubbles and unforced interactions sit in the same non-verbal, frequency-first field. Fluency here is the ordinary continuation of letting the body and the place transmit without constructing an alternative narrative. [https://www.soundwavesheal.com/light-language/](<https://www.soundwavesheal.com/light-language/>) [https://angelorum.co/activation/ultimate-guide-to-light-language/](<https://angelorum.co/activation/ultimate-guide-to-light-language/>)
 
 #### Energy discernment
 
-Energy discernment is the capacity to notice subtle shifts in the field—temperature changes, tingling, pressure, magnetic pull, emotional atmosphere, or “yes/no” signals in the body—while remaining able to distinguish what belongs to the self from what is ambient or absorbed. Sources describe it as clairsentience or the “feeling” gift: receiving information through sensation, atmosphere, and the living energy of the body. It is distinguished from raw empathy or emotional reactivity by the addition of boundaries and testing. Practical markers include asking “Is this feeling mine?” before responding, noticing which environments expand or contract the field, grounding practices that reset the system, and the ability to observe waves of energy without being overtaken by them. Discernment is framed as spiritual maturity: sensing more does not automatically mean interpreting accurately; it requires reducing entanglement with fear, fantasy, or the need for certainty.[](<https://exposelife.com/en/spirit/reiki-energy-sensitivity-and-subtle-awareness>)[](<https://solaraacademy.com/feeling-spiritual-gift/>)[](<https://www.crystalwind.ca/earth-shift-energy/sensitivity-needs-discernment-ascension>)
+Energy discernment is the capacity to notice subtle shifts in the field—temperature changes, tingling, pressure, magnetic pull, emotional atmosphere, or “yes/no” signals in the body—while remaining able to distinguish what belongs to the self from what is ambient or absorbed. Sources describe it as clairsentience or the “feeling” gift: receiving information through sensation, atmosphere, and the living energy of the body. It is distinguished from raw empathy or emotional reactivity by the addition of boundaries and testing. Practical markers include asking “Is this feeling mine?” before responding, noticing which environments expand or contract the field, grounding practices that reset the system, and the ability to observe waves of energy without being overtaken by them. Discernment is framed as spiritual maturity: sensing more does not automatically mean interpreting accurately; it requires reducing entanglement with fear, fantasy, or the need for certainty. [https://exposelife.com/en/spirit/reiki-energy-sensitivity-and-subtle-awareness](<https://exposelife.com/en/spirit/reiki-energy-sensitivity-and-subtle-awareness>) [https://solaraacademy.com/feeling-spiritual-gift/](<https://solaraacademy.com/feeling-spiritual-gift/>) [https://www.crystalwind.ca/earth-shift-energy/sensitivity-needs-discernment-ascension](<https://www.crystalwind.ca/earth-shift-energy/sensitivity-needs-discernment-ascension>)
 
-The previous video’s description of finite, small-level perception—aware of subtle shifts because the language of light is already fluent—maps directly onto this. The practice of allowing waves to float past like a cloud, choosing neutrality and peace rather than knee-jerk reaction, and strengthening the ability through periods of solitude is the same skill set. In the day’s record it appears as the choice to rest rather than force the Echo Point walk, the recognition of the station already changed, the refusal to send energy back into severed ties, and the precise noticing of responses (virtual drumming, head-bopping, the baby’s long stare) without needing to chase or interpret them further. Discernment here is the ordinary capacity already active: the antenna that registers the field while the body remains the stable reference.[](<https://www.crystalwind.ca/awaken-the-soul/self-empowerment/dr-judith-orloff/how-to-sense-subtle-energy>)[](<https://lightlanguagehealing.com/weekly-light-language-keynote-october-17-2016/>)
+The previous video’s description of finite, small-level perception—aware of subtle shifts because the language of light is already fluent—maps directly onto this. The practice of allowing waves to float past like a cloud, choosing neutrality and peace rather than knee-jerk reaction, and strengthening the ability through periods of solitude is the same skill set. In the day’s record it appears as the choice to rest rather than force the Echo Point walk, the recognition of the station already changed, the refusal to send energy back into severed ties, and the precise noticing of responses (virtual drumming, head-bopping, the baby’s long stare) without needing to chase or interpret them further. Discernment here is the ordinary capacity already active: the antenna that registers the field while the body remains the stable reference. [https://www.crystalwind.ca/awaken-the-soul/self-empowerment/dr-judith-orloff/how-to-sense-subtle-energy](<https://www.crystalwind.ca/awaken-the-soul/self-empowerment/dr-judith-orloff/how-to-sense-subtle-energy>) [https://lightlanguagehealing.com/weekly-light-language-keynote-october-17-2016/](<https://lightlanguagehealing.com/weekly-light-language-keynote-october-17-2016/>)
 
 #### Connection and relevance
 
-Light language fluency and energy discernment operate as complementary registers of the same non-semantic field. The former is the expressive channel (sound, rhythm, gesture, presence) that transmits or receives without requiring translation; the latter is the receptive filter that registers subtle shifts and decides what stays, what moves, and how the body shows up. Sources note that light-language transmissions themselves often carry codes related to sovereignty and discernment—what belongs in the field, what does not, what nourishes. In practice they reinforce each other: the more consistently the channel is allowed to express without mental interference, the cleaner the sensory data becomes for discernment; the more the body can observe without being overtaken, the more stable the channel remains.[](<https://www.youtube.com/watch?v=9h6i7GZEkvw>)[](<https://www.youtube.com/shorts/zq0gaJxOmDQ>)
+Light language fluency and energy discernment operate as complementary registers of the same non-semantic field. The former is the expressive channel (sound, rhythm, gesture, presence) that transmits or receives without requiring translation; the latter is the receptive filter that registers subtle shifts and decides what stays, what moves, and how the body shows up. Sources note that light-language transmissions themselves often carry codes related to sovereignty and discernment—what belongs in the field, what does not, what nourishes. In practice they reinforce each other: the more consistently the channel is allowed to express without mental interference, the cleaner the sensory data becomes for discernment; the more the body can observe without being overtaken, the more stable the channel remains. [https://www.youtube.com/watch?v=9h6i7GZEkvw](<https://www.youtube.com/watch?v=9h6i7GZEkvw>) [https://www.youtube.com/shorts/zq0gaJxOmDQ](<https://www.youtube.com/shorts/zq0gaJxOmDQ>)
 
 In the Katoomba sequence this is already embodied. The djembe and bubbles are the fluent expression; the rest at the Peace Memorial, the turned-back walk, and the unforced interactions are the discernment. The page titled “Happy New Year,” headed by the image from the memorial video, holds both. The precise perception that chooses its reality is the same as the ordinary continuation that does not require an alternative narrative. The next ordinary choice remains the same field.
 
@@ -1002,6 +1042,10 @@ This sits with the earlier unforced responses already recorded: the baby’s lon
 
 ### 03:03 https://x.com/BokkyPooBah/status/2138838955240108539 I bought 3 doughnuts. Before giving my order, person #1 at the stand looked at my red DON'T BULLY ME I'LL CUM :( t-shirt and he got person #2 to look at my t-shirt, laughing. I told them where to pick up their own similar t-shirts. I placed my order and walked to enter the small market at the church. Person #1 asked if he could use my Bubble Leaf Blower and I said yes, and that I have additional bubble solution and batteries, so he picked it up and played a bit. It was back hanging on my bike handle when I came out of the church market to pick up my doughnuts. They also told me about someone in Sydney who gets around on a bicycle blowing bubbles - I'll keep an eye out for this person
 
+<kbd><img src="images/Picture07144.png" width="400" /></kbd>  
+
+> 3 gf doughnuts - dusty queen, lemon something and berry something flavours - https://x.com/BokkyPooBah/status/2138838955240108539  
+
 **03:03 update.**
 
 At the doughnut stand: three doughnuts ordered. Before the order was given, person #1 looked at the red “DON’T BULLY ME I’LL CUM :(” t-shirt and called person #2 over to look; they laughed. They were told where to pick up their own similar t-shirts. The order was placed. Walking into the small market at the church, person #1 asked to use the Bubble Leaf Blower. Yes was given, plus the note that extra bubble solution and batteries were available. He picked it up and played with it for a bit. When the market was exited and the doughnuts collected, the Bubble Leaf Blower was already back hanging on the bike handle. They also mentioned someone in Sydney who rides a bicycle blowing bubbles; that person will be looked for.
@@ -1011,6 +1055,10 @@ This continues the ordinary sequence of unforced interactions already recorded t
 <br />
 
 ### 03:54 https://x.com/BokkyPooBah/status/2138924926484860958 I did my brief drive-by sight and sound show at Echo Point viewing platform and then headed to the level above the stinky toilet block where I can relax. I don't like hanging around the main viewing platform if there are too many people around. I let a few minutes go after the people on the platform have absorbed and released the crazy music and longer-lasting bubbles before I went back down to the main viewing platofrm just blowing longer-lasting bubbles. I planted myself on the area towards the middle of the viewing platform where there is a ledge people sit on, sitting my Bubble Leaf Blower at one edge. Kids came around to play with the bubbles. A mother started asking some kids to move around so she could take a video of her kid with bubbles and I told them they could take control the Bubble Leaf Blower and the kids then ran around with the Bubble Leaf Blower. I played my djembe while this mayhem was happening. Groups of adults would walk by dancing. Dads with a child on their shoulder would be jiggling. And a guy with white hair walked by with two women around the same age and asked whether I was Aboriginal and complaining about my noise. I did not answer about my Aboriginality (I should have asked "Why, are you a racist?") but I shouted back that music is nice (or something like that) and that he has control issues. He disappeared pretty quickly otherwise I would have gone deeper into his narcissistic controls issues and to tell him that he is a harmful piece of sh*t or some insults to try to cut through the bone so he can fume away, and his companions can see he is just an emotional weakling trying to assert dominance over people like me, just to feel better. I spent about 45 minutes djembe-ing with kids running around. There was one child that first went around my bike spinning the pinwheel at the front on my bike, then the three dangly trinkets hanging from the back of my Brooks saddle. Later she indicated she wanted to play with my djembe and so I gave it to her and she did some nice drumming with both hands. There was one little kid that was dominating the Bubble Leaf Blower but her older sister helped to make sure that other kids had a turn. At times the older sister would side on the ledge beside me quietly, like some adults do just basking in my energy. She asked whether I liked the kids playing with my Bubble Leaf Blower and I told her that I like playing, including things like yoyos. Many at the platform had a good time. Many were indifferent, but ended up sights (longer-lasting bubbles and kids running crazy) and sounds (djembe) in some of their videos and photos. And one person with control issues who disappeared pretty quickly
+
+<kbd><img src="images/Picture07145.png" width="400" /></kbd>  
+
+> A tourist dropped me AUD 1.30 for playing my djembe at Echo Point - https://x.com/BokkyPooBah/status/2138924926484860958  
 
 **03:54 update at Echo Point.**
 
@@ -1026,6 +1074,10 @@ Many at the platform had a good time. Many were indifferent yet still captured t
 
 ### 03:55 One woman asked to borrow the djembe and played it while her companion took some videos and left saying that she likes music and they left happily. When I was packing up a woman with two male companions stopped and offered some coins. I said I had enough money but she insisted on dropping AUD 1.30 in coins and I thanked her and she said they were lucky coins. My first AUD 1.30 earned playing my djembe. https://x.com/BokkyPooBah/status/2138931632715571593 I passed these lucky coins on to to restaurant where I had crab fried rice with two soft-shelled crabs. It was not so lucky for these crabs as they may have had their legs snipped to stimulate the soft-shell phase. I got back to my accommodation very tired and woke up at 02:46. (A few days ago I woke up at 04:56. Nice numbers). I had a nice New Year, interacting with many people around Katoomba, including the one mother telling me that I bring joy (she must be a local who has seen me before on my sight and sound performances)
 
+<kbd><img src="images/Picture07146.png" width="400" /></kbd>  
+
+> Crab fried rice and a glass of wine - https://x.com/BokkyPooBah/status/2138931632715571593  
+
 **03:55 update.**
 
 One woman asked to borrow the djembe and played it while her companion took videos. They left saying she likes music, and left happily. When packing up, a woman with two male companions stopped and offered coins. Enough money was stated, but she insisted on dropping AUD 1.30 in coins. She was thanked; she said they were lucky coins. This was the first AUD 1.30 earned playing the djembe.
@@ -1038,6 +1090,10 @@ A nice New Year, interacting with many people around Katoomba, including the mot
 
 ### 04:05 https://www.youtube.com/watch?v=t8dtJaGHCQ0 God shows you things they thought were invisible
 
+<kbd><img src="images/Picture07147.png" width="400" /></kbd>  
+
+> God shows you things they thought were invisible - https://www.youtube.com/watch?v=t8dtJaGHCQ0  
+
 **04:05 — extract and relevance for https://www.youtube.com/watch?v=t8dtJaGHCQ0 (“God shows you things they thought were invisible,” Birhan Assefa / illumination channel).**
 
 The video presents simplicity, directness, and honesty as a genuine strategy that can make someone a real companion, yet also leaves them without close friends and subject to people who label them “too good” or “selfish.” The core claim is that a spirit of deception operates by swapping or hijacking consent: a person agrees to something harmless (a conversation, a dinner invitation for pasta or rice) and later finds that agreement treated as consent for an entirely different agenda (a group membership, an obligation never discussed). This is described as a spiritual hijack—used both by ordinary manipulators and, more deliberately, by those employing divination or similar means—to create a backdoor, weaponize the target’s own kindness or obedience, and place them in a negative situation their actual actions did not merit. The gut or Holy Spirit warning is presented as the protective signal that can be ignored under the rationale of “not judging” or “being a good person.” The result, the speaker says, is being drawn into a playing field one did not sign up for, battling what is not one’s own, and risking a hardened heart. The practical counsel is precision in daily interactions, studying the Bible to recognize wolves in sheep’s clothing, and heeding the warning rather than overriding it with open-heartedness. Fighting is framed as against powers and principalities, not the people through whom they operate.[](<https://www.youtube.com/watch?v=t8dtJaGHCQ0>)
@@ -1047,6 +1103,10 @@ Relevance to the day’s sequence sits in the ordinary interactions already reco
 <br />
 
 ### 04:08 https://www.youtube.com/watch?v=gd5k_Ie3Aqs An extremely specific message for you from the Goddess.
+
+<kbd><img src="images/Picture07148.png" width="400" /></kbd>  
+
+> An extremely specific message for you from the Goddess. - https://www.youtube.com/watch?v=gd5k_Ie3Aqs  
 
 **04:08 — extract and relevance for https://www.youtube.com/watch?v=gd5k_Ie3Aqs (“An extremely specific message for you from the Goddess,” Seema).**
 
@@ -1058,6 +1118,10 @@ Relevance to the day’s sequence is the ordinary continuation already underway.
 
 ### 04:10 https://www.youtube.com/watch?v=LpGOWJYSXhE Doors Are Opening That ONLY You Can Walk Through… Spirit Says Trust What You Feel
 
+<kbd><img src="images/Picture07149.png" width="400" /></kbd>  
+
+> Doors Are Opening That ONLY You Can Walk Through… Spirit Says Trust What You Feel - https://www.youtube.com/watch?v=LpGOWJYSXhE  
+
 **04:10 — extract and relevance for https://www.youtube.com/watch?v=LpGOWJYSXhE (“Doors Are Opening That ONLY You Can Walk Through… Spirit Says Trust What You Feel,” limina heart).**
 
 The message describes a season in which so many opportunities arrive that they cannot all be carried or accepted. Those addressed are characterized as already masterful at turning pain into power; the next step is transforming that power into peace, through trust (framed as more active/masculine) and faith (more receptive/feminine). Two images are given: a car that makes it through a yellow light while the vehicle trailing behind must brake and cannot follow without entering oncoming traffic, and a series of doorways that appear only a step away, entered by one small movement, then disappearing so that nothing trailing can pass through. The opportunities are said to be curated specifically for the one who can walk them; they are sized only for that person. Navigation is by inner sight rather than physical senses—night vision through feeling—so that the absence of external light is irrelevant. What looks logical on paper may not feel right; the instruction is to trust the feeling. The prior season in which something could feel good yet not be beneficial is stated to be behind; the present season is to follow what feels most soft, most authentic, and brings out the greatest parts of the self. A short channeled passage on trust follows: trust as a river that invites the journey without the end being visible, a paradox that knows and does not know yet offers certainty and peace beyond circumstance or outcome; it lightens the soul, releases force, and grounds freedom from attachment in the softest steel of the heart. The practice is daily learning of what it means to feel whole, secure, and content—not later, but now.[](<https://www.youtube.com/watch?v=LpGOWJYSXhE>)
@@ -1067,6 +1131,10 @@ Relevance to the day’s sequence is the ordinary method already in use. The Bub
 <br />
 
 ### 04:11 https://www.youtube.com/watch?v=DpAnEZBryfw Psychopaths & Narcissists: Inside the World of the Human Predator by Dr. Karen Mitchell - Episode 1 with 1,325 views 4h ago (12345)
+
+<kbd><img src="images/Picture07150.png" width="400" /></kbd>  
+
+> Psychopaths & Narcissists: Inside the World of the Human Predator by Dr. Karen Mitchell - Episode 1 - https://www.youtube.com/watch?v=DpAnEZBryfw  
 
 **04:11 — extract and relevance for https://www.youtube.com/watch?v=DpAnEZBryfw (“Psychopaths & Narcissists: Inside the World of the Human Predator by Dr. Karen Mitchell - Episode 1”).**
 
