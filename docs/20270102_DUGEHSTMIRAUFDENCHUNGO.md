@@ -141,6 +141,10 @@ Ordinary next step remains ordinary.
 
 ### 07:45 https://www.youtube.com/watch?v=HGkvIC_IU-8 The Anthropic Situation Just Got MUCH Worse. Dario Amodei cannot take accountability :-)))
 
+<kbd><img src="images/Picture07163.png" width="400" /></kbd>  
+
+> The Anthropic Situation Just Got MUCH Worse - https://www.youtube.com/watch?v=HGkvIC_IU-8  
+
 **07:45 note received.** Video loaded.
 
 **Title:** Unfortunately, The Claude Situation Just Got Worse  
@@ -171,6 +175,10 @@ The “cannot take accountability” framing sits with the concrete sequence (po
 <br />
 
 ### 08:52 https://www.youtube.com/watch?v=miAmBjnRnkY d0wnp0ur: the new iPhone attack that starts when you open a web page with 444 views 1h ago (must want to be included)
+
+<kbd><img src="images/Picture07164.png" width="400" /></kbd>  
+
+> d0wnp0ur: the new iPhone attack that starts when you open a web page - https://www.youtube.com/watch?v=miAmBjnRnkY  
 
 **08:52 note received.** Video loaded. Screenshot matches (Defensive Security Podcast / Daily DefSec Brief, ~444–454 views ~1 hour after upload).
 
@@ -225,6 +233,10 @@ Ordinary practical step taken. No further action required on that device for thi
 
 ### 09:20 https://www.youtube.com/watch?v=1e7Euxi5Znc God Is Hiding as You. With 2,143 views 6h ago 5 products (123456)
 
+<kbd><img src="images/Picture07165.png" width="400" /></kbd>  
+
+> God Is Hiding as You. - https://www.youtube.com/watch?v=1e7Euxi5Znc  
+
 **09:20 entry.**
 
 Video: [God Is Hiding as You.](https://www.youtube.com/watch?v=1e7Euxi5Znc) — Truth of No Self, 2,143 views, 6h ago.
@@ -257,6 +269,10 @@ Included as requested. The page holds it. Next ordinary choice remains open.
 
 ### 09:38 https://www.youtube.com/watch?v=8ynDm2FX-Xo How A Secure Person Responds To Breadcrumbing. I'm slowly learning about my anxious attachment style
 
+<kbd><img src="images/Picture07166.png" width="400" /></kbd>  
+
+> How A Secure Person Responds To Breadcrumbing - https://www.youtube.com/watch?v=8ynDm2FX-Xo  
+
 **09:38 entry.**
 
 Video: [How A Secure Person Responds To Breadcrumbing](https://www.youtube.com/watch?v=8ynDm2FX-Xo) — Dream with Joy.
@@ -283,6 +299,10 @@ Included. The page holds it. Next ordinary step remains open.
 
 ### 09:41 https://www.youtube.com/watch?v=F-jJeIY0xUU your channel is opening with 8 views 8 mins ago
 
+<kbd><img src="images/Picture07167.png" width="400" /></kbd>  
+
+> your channel is opening - https://www.youtube.com/watch?v=F-jJeIY0xUU  
+
 **09:41 entry.**
 
 Video: [your channel is opening](https://www.youtube.com/watch?v=F-jJeIY0xUU) — Chelsey, 8 views, 8 minutes ago. Tarot reading (screenshot shows the Awakening card).
@@ -307,6 +327,10 @@ Included. The page holds it. Next ordinary choice remains open.
 
 ### 11:34 https://www.youtube.com/watch?v=-kYUuErde_g New Year's Day Message: What Spirit Wants You to Hear (This Found You for a Reason)
 
+<kbd><img src="images/Picture07168.png" width="400" /></kbd>  
+
+> New Year's Day Message: What Spirit Wants You to Hear (This Found You for a Reason) - https://www.youtube.com/watch?v=-kYUuErde_g  
+
 **11:34 entry.**
 
 Video: [New Year's Day Message: What Spirit Wants You to Hear (This Found You for a Reason)](https://www.youtube.com/watch?v=-kYUuErde_g) — EMMA ZIA.
@@ -328,6 +352,10 @@ Included. The page holds it. Next ordinary choice remains open.
 <br />
 
 ### 11:35 https://www.youtube.com/watch?v=8H0CDP6drRg Your Devotion is The Key to your Siddhi of Light,Its Shifting Everything💞 Welcome the Light of Eden🥰
+
+<kbd><img src="images/Picture07169.png" width="400" /></kbd>  
+
+> Your Devotion is The Key to your Siddhi of Light,Its Shifting Everything💞 Welcome the Light of Eden🥰 - https://www.youtube.com/watch?v=8H0CDP6drRg  
 
 **11:35 entry.**
 
@@ -354,6 +382,10 @@ Included. The page holds it. Next ordinary choice remains open.
 <br />
 
 ### 11:36 https://www.youtube.com/watch?v=MBKjMk4Ytjs Welcome to 2027… you get to be paid to exist now. Funny that I earned my first AUD 1.30 on New Year's day yesterday playing the djembe
+
+<kbd><img src="images/Picture07170.png" width="400" /></kbd>  
+
+> Welcome to 2027… you get to be paid to exist now - https://www.youtube.com/watch?v=MBKjMk4Ytjs  
 
 **11:36 entry.**
 
