@@ -19,7 +19,7 @@ Sat 2 Jan 2027
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_3325a31b-fb69-4d16-833f-834a0327385d  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_7a1fec71-b122-4f95-bf4b-4ac936c24196  
 
 X post https://x.com/BokkyPooBah/status/2139115218068537433  
 
@@ -42,6 +42,17 @@ X post https://x.com/BokkyPooBah/status/2139115218068537433
 1. [11:36 https://www.youtube.com/watch?v=MBKjMk4Ytjs Welcome to 2027… you get to be paid to exist now. Funny that I earned my first AUD 1.30 on New Year's day yesterday playing the djembe](#1136-httpswwwyoutubecomwatchvmbkjmk4ytjs-welcome-to-2027-you-get-to-be-paid-to-exist-now-funny-that-i-earned-my-first-aud-130-on-new-years-day-yesterday-playing-the-djembe)
 1. [12:26 https://www.youtube.com/watch?v=7Y7IXXHVkcI People can’t stand that they love you. You don’t even have to try 😅](#1226-httpswwwyoutubecomwatchv7y7ixxhvkci-people-cant-stand-that-they-love-you-you-dont-even-have-to-try-)
 1. [12:31 https://www.youtube.com/watch?v=gxdOpyw5arQ You Were Never Meant To Know These Secrets Of Money! | Former BlackRock Australia CEO](#1231-httpswwwyoutubecomwatchvgxdopyw5arq-you-were-never-meant-to-know-these-secrets-of-money--former-blackrock-australia-ceo)
+1. [15:03 https://www.youtube.com/watch?v=eAh4yslgn_8 BREAKING: US Launches MASSIVE Iran Strikes! TAKES OUT Supreme Leader? Missiles HIT ISRAEL](#1503-httpswwwyoutubecomwatchveah4yslgn_8-breaking-us-launches-massive-iran-strikes-takes-out-supreme-leader-missiles-hit-israel)
+1. [15:48 https://www.youtube.com/watch?v=ZqtU9phcDLs I Remote Viewed the Future of AI Robots… We Are NOT Ready](#1548-httpswwwyoutubecomwatchvzqtu9phcdls-i-remote-viewed-the-future-of-ai-robots-we-are-not-ready)
+1. [16:01 https://x.com/BokkyPooBah/status/2139086860622483573 I visited Echo Point this morning and had some quiet time there, wishing a few people Happy New Year. I then checked out of my accommodation and dropped into the Katoomba town centre where I dropped one of the regular buskers an AUD 50 note, thanking him for his music. I dropped one of the other regular buskers an AUD 50 note yesterday. I stopped to get a cinnamon gf doughnut and they two guy liked my yellow I'M BETTER THAN YOU t-shirt. I told them where to get it from. Yesterday I dropped into a market in Katoomba and checked out the items for sale made by a local. I met her outside today and she saw my yellow I'M BETTER THAN YOU t-shirt and said that she liked my red DON'T BULLY ME. I'LL CUM :( when I was talking to her yesterday. I told her where to get these shirts from. We exchanged names and I showed her the hairs on my arm standing up. And she showed my the hairs on her arm standing up. Inside one the markets this morning a woman at a stand asked if anyone got angry seeing my t-shirt. I told her narcissist kinds would find this offensive - others can have a laugh. She said she was relieved she could laugh at this t-shirt. I decided to drive to Dubbo to say hello to the animals in the zoo there. I'm about 15 minutes away from Dubbo at a rest stop. I booked my accommodation there about 25 minutes ago, as I saw earlier that there were quite a few options - paid a little bit more for a brighter larger room with a bath](#1601-httpsxcombokkypoobahstatus2139086860622483573-i-visited-echo-point-this-morning-and-had-some-quiet-time-there-wishing-a-few-people-happy-new-year-i-then-checked-out-of-my-accommodation-and-dropped-into-the-katoomba-town-centre-where-i-dropped-one-of-the-regular-buskers-an-aud-50-note-thanking-him-for-his-music-i-dropped-one-of-the-other-regular-buskers-an-aud-50-note-yesterday-i-stopped-to-get-a-cinnamon-gf-doughnut-and-they-two-guy-liked-my-yellow-im-better-than-you-t-shirt-i-told-them-where-to-get-it-from-yesterday-i-dropped-into-a-market-in-katoomba-and-checked-out-the-items-for-sale-made-by-a-local-i-met-her-outside-today-and-she-saw-my-yellow-im-better-than-you-t-shirt-and-said-that-she-liked-my-red-dont-bully-me-ill-cum--when-i-was-talking-to-her-yesterday-i-told-her-where-to-get-these-shirts-from-we-exchanged-names-and-i-showed-her-the-hairs-on-my-arm-standing-up-and-she-showed-my-the-hairs-on-her-arm-standing-up-inside-one-the-markets-this-morning-a-woman-at-a-stand-asked-if-anyone-got-angry-seeing-my-t-shirt-i-told-her-narcissist-kinds-would-find-this-offensive---others-can-have-a-laugh-she-said-she-was-relieved-she-could-laugh-at-this-t-shirt-i-decided-to-drive-to-dubbo-to-say-hello-to-the-animals-in-the-zoo-there-im-about-15-minutes-away-from-dubbo-at-a-rest-stop-i-booked-my-accommodation-there-about-25-minutes-ago-as-i-saw-earlier-that-there-were-quite-a-few-options---paid-a-little-bit-more-for-a-brighter-larger-room-with-a-bath)
+1. [16:02 1. https://www.youtube.com/watch?v=8QrlNQGY31U Part 1 Your Army is Growing Rapidly… Ur a popular One #channeledmessages#famous#army#unstoppable 2. https://www.youtube.com/watch?v=ywIXeX-YL_c Part 2 Your Army is growing Rapidly.. Ur a popular One #channeledmessages#famous#army#supported](#1602-1-httpswwwyoutubecomwatchv8qrlnqgy31u-part-1-your-army-is-growing-rapidly-ur-a-popular-one-channeledmessagesfamousarmyunstoppable--2-httpswwwyoutubecomwatchvywixex-yl_c-part-2-your-army-is-growing-rapidly-ur-a-popular-one-channeledmessagesfamousarmysupported)
+1. [16:27 https://www.youtube.com/watch?v=QmCTLFiPZPs You booby trapped ur field to imprison the enemy 😂#channeledmessages#warrior#unstoppable](#1627-httpswwwyoutubecomwatchvqmctlfipzps-you-booby-trapped-ur-field-to-imprison-the-enemy-channeledmessageswarriorunstoppable)
+1. [16:38 https://www.youtube.com/watch?v=JVoakqE9UXg Avoidant Breadcrumbing: Ex-Avoidant Explains What It Really Means](#1638-httpswwwyoutubecomwatchvjvoakqe9uxg-avoidant-breadcrumbing-ex-avoidant-explains-what-it-really-means)
+1. [16:41 https://www.youtube.com/watch?v=X5o11NbyVNo A Short Confirmation For You ✅](#1641-httpswwwyoutubecomwatchvx5o11nbyvno-a-short-confirmation-for-you-)
+1. [17:29 https://www.youtube.com/watch?v=6AFjh5roR1Q Archangel Metatron - the new earth](#1729-httpswwwyoutubecomwatchv6afjh5ror1q-archangel-metatron---the-new-earth)
+1. [17:33 https://www.youtube.com/watch?v=q7uXXgilufQ This message is for one person. You’ve been in magician school this entire time.](#1733-httpswwwyoutubecomwatchvq7uxxgilufq-this-message-is-for-one-person-youve-been-in-magician-school-this-entire-time)
+1. [17:40 https://www.youtube.com/watch?v=MRlLWjOukxs Trump’s Iran ATTACK BACKFIRES!!!](#1740-httpswwwyoutubecomwatchvmrllwjoukxs-trumps-iran-attack-backfires)
+1. [18:49 https://www.youtube.com/watch?v=Chu4TFwjc7Y please feel good NOW. I had a bath, and now I am Sir Rodent Cutler Park under a sheltered area with table and benches, all empty except for two people 30m away near the water](#1849-httpswwwyoutubecomwatchvchu4tfwjc7y-please-feel-good-now-i-had-a-bath-and-now-i-am-sir-rodent-cutler-park-under-a-sheltered-area-with-table-and-benches-all-empty-except-for-two-people-30m-away-near-the-water)
 
 ---
 
@@ -468,6 +479,293 @@ Further points (still early in the long discussion): sound money allows producti
 It arrives on the same Katoomba morning as the prior entries. The description of money created from nothing cascading so that some receive it early (and gain) while others receive it late (and pay higher prices without seeing the source) sits next to the day’s record without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed iPhone update to 27.3.1, the 1.30 AUD earned yesterday playing the djembe, the earlier notes on taking intermittent signals at face value, the thawing of blocks, the devotion that expands by ordinary pouring, and the New Year’s messages on the pause and the bridge. The fleecers and fleeced often not knowing is simply another naming of a mechanism already operating in the ordinary circuit being written down. The page holds the entry; the next ordinary choice remains open.
 
 Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 15:03 https://www.youtube.com/watch?v=eAh4yslgn_8 BREAKING: US Launches MASSIVE Iran Strikes! TAKES OUT Supreme Leader? Missiles HIT ISRAEL
+
+<kbd><img src="images/Picture07173.png" width="400" /></kbd>  
+
+> BREAKING: US Launches MASSIVE Iran Strikes! TAKES OUT Supreme Leader? Missiles HIT ISRAEL - https://www.youtube.com/watch?v=eAh4yslgn_8  
+
+**15:03 entry.**
+
+Video: [BREAKING: US Launches MASSIVE Iran Strikes! TAKES OUT Supreme Leader? Missiles HIT ISRAEL](https://www.youtube.com/watch?v=eAh4yslgn_8) — Danny Haiphong. No transcript was available on the page.
+
+**Available extract (from video description + concurrent reporting):**
+
+The video description states that the US and Israel have launched a wave of massive attacks on Iran, possibly assassinating Iran’s Supreme Leader and igniting a regional war that risks graver consequences than the 40-day war last year.
+
+Concurrent reporting from multiple outlets (Times of Israel, Reuters, New York Post, CBS, CNN and others) confirms joint US-Israeli airstrikes on Iran overnight between 1 and 2 January 2027. Targets included senior leadership (Supreme Leader Mojtaba Khamenei’s status unknown; IRGC chief and other officials mentioned; hardliner Saeed Jalili reported killed by Iranian state media), nuclear-related sites, missile/drone infrastructure, and command nodes. Explosions reported in Tehran, Mashhad, Isfahan, Qom and other cities. Iran launched ballistic missile salvos toward Israel; no major damage or casualties reported in the initial returns. Operation referred to as True Alliance. Context is the resumption of a roughly 10-month conflict that began around late February 2026 (previous Supreme Leader Ali Khamenei killed in opening strikes). Timing noted as days before a new US Congress takes office. Trump publicly described a large-scale missile, aerial and drone attack and cited concerns over Iranian nuclear and chemical/biological capabilities.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba afternoon already holding the morning’s notes. The confirmed fact of large-scale strikes, targeting of leadership, and reciprocal missile launches is recorded as one more item in the day’s circuit without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed iPhone update, the 1.30 AUD from ordinary djembe playing, the earlier notes on taking intermittent signals at face value, the thawing of blocks, the devotion that expands by ordinary pouring, the New Year’s messages on the pause and the bridge, and the money-creation discussion. The events continue elsewhere; the page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 15:48 https://www.youtube.com/watch?v=ZqtU9phcDLs I Remote Viewed the Future of AI Robots… We Are NOT Ready
+
+<kbd><img src="images/Picture07174.png" width="400" /></kbd>  
+
+> I Remote Viewed the Future of AI Robots… We Are NOT Ready - https://www.youtube.com/watch?v=ZqtU9phcDLs  
+
+**15:48 entry.**
+
+Video: [I Remote Viewed the Future of AI Robots… We Are NOT Ready](https://www.youtube.com/watch?v=ZqtU9phcDLs) — Elizabeth April. Direct transcript unavailable from the page; details drawn from description, chapter listings, and concurrent references.
+
+**Available extract (from description and related sources):**
+
+Elizabeth April performs a live remote viewing focused on the future of AI-powered home robots and artificial intelligence around 2027. Topics include self-aware or sentient robots, AI consciousness, evolutionary development of robots, intentions and risks of their creators, Galactic Federation references in relation to automation, regulation challenges around sentience, intelligence levels, future interactions with both sentient and non-sentient robots, and the broader implications for human consciousness and technological evolution. The framing is that household assistants may soon be humanoid robots, and that society is not prepared for the shift. Chapters noted in secondary listings cover introduction to at-home robots and concerns, explanation of the remote viewing process, intentions/risks of creators, beginning of the viewing, evolutionary development, automations and robots, sentient robots and regulation, intelligence/sentience levels, evolution of consciousness in robots, future interactions, and concluding reflection.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba afternoon already holding the prior notes. The remote-viewed framing of home robots, possible sentience, and unreadiness sits next to the day’s record without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed iPhone update to 27.3.1, the 1.30 AUD from ordinary djembe playing, the earlier notes on taking intermittent signals at face value, the thawing of blocks, the devotion that expands by ordinary pouring, the New Year’s messages on the pause and the bridge, the money-creation discussion, and the confirmed US-Israel strikes on Iran. The prediction of robots in homes is simply another item in the circuit being written down; the page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 16:01 https://x.com/BokkyPooBah/status/2139086860622483573 I visited Echo Point this morning and had some quiet time there, wishing a few people Happy New Year. I then checked out of my accommodation and dropped into the Katoomba town centre where I dropped one of the regular buskers an AUD 50 note, thanking him for his music. I dropped one of the other regular buskers an AUD 50 note yesterday. I stopped to get a cinnamon gf doughnut and they two guy liked my yellow I'M BETTER THAN YOU t-shirt. I told them where to get it from. Yesterday I dropped into a market in Katoomba and checked out the items for sale made by a local. I met her outside today and she saw my yellow I'M BETTER THAN YOU t-shirt and said that she liked my red DON'T BULLY ME. I'LL CUM :( when I was talking to her yesterday. I told her where to get these shirts from. We exchanged names and I showed her the hairs on my arm standing up. And she showed my the hairs on her arm standing up. Inside one the markets this morning a woman at a stand asked if anyone got angry seeing my t-shirt. I told her narcissist kinds would find this offensive - others can have a laugh. She said she was relieved she could laugh at this t-shirt. I decided to drive to Dubbo to say hello to the animals in the zoo there. I'm about 15 minutes away from Dubbo at a rest stop. I booked my accommodation there about 25 minutes ago, as I saw earlier that there were quite a few options - paid a little bit more for a brighter larger room with a bath
+
+<kbd><img src="images/Picture07175.png" width="400" /></kbd>  
+
+> Good morning beautiful kings, queens, NPCs and bots!  
+>  
+> Blessing the wildlife in the Blue Mountains with longer-lasting bubbles at Echo Point, Katoomba.  
+>  
+> THANK YOU FOR YOUR ATTENTION TO THIS MATTER!  
+>  
+> #chadlife #dowhatyouwanttodo #bewhoyouwanttobe  
+>  
+> https://x.com/BokkyPooBah/status/2139086860622483573  
+
+**16:01 entry.**
+
+Related earlier post: [https://x.com/BokkyPooBah/status/2139086860622483573](https://x.com/BokkyPooBah/status/2139086860622483573) (1 Jan 2027) — video of longer-lasting bubbles at Echo Point, Blue Mountains, with the Three Sisters visible.
+
+Today’s account as given:
+
+Visited Echo Point this morning and had some quiet time there, wishing a few people Happy New Year. Checked out of accommodation and dropped into the Katoomba town centre. Dropped one of the regular buskers an AUD 50 note, thanking him for his music (also dropped one of the other regular buskers an AUD 50 note yesterday). Stopped for a cinnamon gf doughnut; two guys liked the yellow I'M BETTER THAN YOU t-shirt and were told where to get it.
+
+Yesterday at a market in Katoomba checked out items for sale made by a local. Met her outside today; she saw the yellow I'M BETTER THAN YOU t-shirt and said she liked the red DON'T BULLY ME. I'LL CUM :( from when talking yesterday. Told her where to get these shirts from. Exchanged names and showed each other the hairs on the arms standing up.
+
+Inside one of the markets this morning a woman at a stand asked if anyone got angry seeing the t-shirt. Told her narcissist kinds would find this offensive — others can have a laugh. She said she was relieved she could laugh at this t-shirt.
+
+Decided to drive to Dubbo to say hello to the animals in the zoo there. Currently about 15 minutes away from Dubbo at a rest stop. Booked accommodation there about 25 minutes ago after seeing quite a few options earlier; paid a little bit more for a brighter larger room with a bath.
+
+The page holds the entry. Next ordinary choice remains open.
+
+<br />
+
+### 16:02 1. https://www.youtube.com/watch?v=8QrlNQGY31U Part 1 Your Army is Growing Rapidly… Ur a popular One #channeledmessages#famous#army#unstoppable  2. https://www.youtube.com/watch?v=ywIXeX-YL_c Part 2 Your Army is growing Rapidly.. Ur a popular One #channeledmessages#famous#army#supported
+
+<kbd><img src="images/Picture07176.png" width="400" /></kbd>  
+
+> Part 1 Your Army is Growing Rapidly… Ur a popular One #channeledmessages#famous#army#unstoppable - https://www.youtube.com/watch?v=8QrlNQGY31U  
+
+<kbd><img src="images/Picture07177.png" width="400" /></kbd>  
+
+> Part 2 Your Army is growing Rapidly.. Ur a popular One #channeledmessages#famous#army#supported - https://www.youtube.com/watch?v=ywIXeX-YL_c  
+
+**16:02 entry.**
+
+Two related videos from Enigma369 (Christa), channelled messages:
+
+1. [Part 1 Your Army is Growing Rapidly… Ur a popular One](https://www.youtube.com/watch?v=8QrlNQGY31U) (posted ~2:37 GMT today; ~485 views at fetch).  
+2. [Part 2 Your Army is growing Rapidly.. Ur a popular One](https://www.youtube.com/watch?v=ywIXeX-YL_c) (posted ~2:49 GMT today; ~260 views at fetch).
+
+**Detailed extract (from available transcriptions):**
+
+**Part 1:** Beings from all worlds and dimensions (light and darkness) are joining the recipient’s army; even some “devils” have left posts to join. The recipient is described as the embodiment of unity and sovereignty—both light and darkness, angel and devil—realising nothing is absolutely good or bad. Past breakers are now laughed at and joked with (including with God, the team, and demons). Fallen angels are said to be in the army. Working with them gives them a chance to regain wings and a path home; some join out of fear/respect after seeing the life film of achievements. They sense purity of heart and consistency (same face publicly and privately). Demons are framed as greatest teachers; those who hurt/shocked/pushed limits were contracted pre-incarnation for growth. When the body is left, light and darkness celebrate together because source is everything. The recipient is a beacon/torchbearer guiding others back. Support is extensive (visible and invisible); “as above, so below.” In the spiritual world the recipient is more frightening than the devil because polarity is reflected, enemies are blessed, negativity is rebuked/expelled/banished permanently. Beings line up for approval to co-create. Much work happens behind the scenes (telepathic, energetic, prayers, words, magic). Continued even without compensation, out of love for creation, remembering identity and who one creates with.
+
+**Part 2:** Vision of a demonic council meeting where no one wants to take the recipient as a mission because previous agents don’t return. Many defected and joined the army (under probationary observation by higher beings). Attempts to provoke/frustrate/lower confidence are detected, rebuked, expelled, and banished (imagery of frying-pan, angels removing them). Prefer menial tasks over confrontation. Devil is said to hate yet respect; a past prophecy that the recipient would defeat/banish the devil is referenced. Angels treat the attempts as entertainment (“bring the popcorn”). Recipient is a favourite “TV show” who surprises by changing direction; dodges and leaves the other in the mud on a “path of shame.” Higher beings (angels, galactic) pull Akashic/Book of Life clips of funny/memorable moments for entertainment (compared to favourite TV episodes). Mentors may provoke for reactions and growth. No more cracks found—each is listed, filled with light, fortified, and moved past. Favourite phrase shouted: “Next.” Everyone fears and respects. Strong; already meeting in the astral. Ends with love and Happy 11-11 Gate Day.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments, the market maker exchange of names and arm hairs standing up, the stand woman’s relief at being able to laugh at the shirt, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and learning the anxious style, the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the US-Israel Iran strikes, and the remote-viewed AI robots). The channelled framing of a rapidly growing mixed-light-and-dark army, respect from both sides, teachers in the pain, permanent banishing of what does not serve, entertainment value to higher beings, and the simple “Next” sits next to the day’s ordinary circuit without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 16:27 https://www.youtube.com/watch?v=QmCTLFiPZPs You booby trapped ur field to imprison the enemy 😂#channeledmessages#warrior#unstoppable
+
+<kbd><img src="images/Picture07178.png" width="400" /></kbd>  
+
+> You booby trapped ur field to imprison the enemy 😂#channeledmessages#warrior#unstoppable - https://www.youtube.com/watch?v=QmCTLFiPZPs  
+
+**16:27 entry.**
+
+Video: [You booby trapped ur field to imprison the enemy 😂](https://www.youtube.com/watch?v=QmCTLFiPZPs) — Enigma369 (Christa), posted ~3:00 GMT today (~730 views at fetch).
+
+**Detailed extract (from available transcription):**
+
+The recipient has become very good at setting limits and has reached a state of self-sovereignty (“You are untouchable”). Negative entities entering the domain experience it as a maze or booby-trapped field. Sacred geometric and chemical structures are encoded and embedded in the domain, creating layered mazes. Sometimes entities cannot touch or find the recipient (different cloaks of concealment and reflective effects, like a hall of mirrors where some see a reflection backwards and do not see the person at all). At other times they are allowed into the outer edge and begin walking a minefield; a wrong move immediately catches, transforms, and imprisons/restricts them. Guides come at the end of the day to clean the playground, sweeping up the restricted entities awaiting removal. This was prepared with the team, God, and mentors via conscious intention and is now almost automatic—an energy code/program in the field. Imagery includes corn mazes with scarecrows (entities that thought they were cunning, entered, made one mistake, and are stuck in the light field unable to reach the recipient or call for help). Much of this runs automatically without the recipient always noticing. Energy codes/buttons have been created for things previously decreed with heavy effort (cloak of invisibility, shields, armor, Holy Spirit activation, etc.); the recipient is like a pilot adjusting knobs in a cockpit to fine-tune intuition, spiritual hearing, telepathy, or frequency. Galactic beings (Arcturus, Andromeda) and angels (Metatron, Sandalphon, Michael, Faith, Azrael) assisted. A simple reflective-shield technique is shared: visualise a drop of mercury (like old thermometer liquid) around the energy field as a giant reflective ball. Light-oriented people see a reflection of themselves and are attracted (feels like home); negative people/entities see a reflection of themselves, do not attack themselves, become unattractive, and move on. The shield can be placed around others for protection. It claims personal sovereignty; can be done visually, by writing and speaking, or by placing a button in the field. Ends with love.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (the two-part “army is growing rapidly” channelled messages, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and learning the anxious style, the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the US-Israel Iran strikes, and the remote-viewed AI robots). The channelled framing of an automatic booby-trapped/maze field that imprisons what enters wrongly, reflective cloaks, energy-code buttons for shields and adjustments, and the mercury-drop reflective ball sits next to the day’s ordinary circuit without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next.” The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 16:38 https://www.youtube.com/watch?v=JVoakqE9UXg Avoidant Breadcrumbing: Ex-Avoidant Explains What It Really Means
+
+<kbd><img src="images/Picture07179.png" width="400" /></kbd>  
+
+> Avoidant Breadcrumbing: Ex-Avoidant Explains What It Really Means - https://www.youtube.com/watch?v=JVoakqE9UXg  
+
+**16:38 entry.**
+
+Video: [Avoidant Breadcrumbing: Ex-Avoidant Explains What It Really Means](https://www.youtube.com/watch?v=JVoakqE9UXg) — UNDERSTANDABLE (Robert), posted 1 July 2026 (~18.7K views at fetch). Transcript available in part; core sections extracted below. Timestamps in description: 00:00 Understanding Avoidant Breadcrumbing; 01:33 Identifying Breadcrumbing Patterns; 05:38 The Avoidant Psyche (Filling the Void); 08:43 The Need for Validation; 14:11 3 Types of Breadcrumbs; 19:40 3 Breadcrumbing Tests; 26:00 Solutions for Breadcrumbing.
+
+**Detailed extract (from available transcription and description):**
+
+The speaker (ex-avoidant who worked with four therapists, broke up five long-term relationships, now in a multi-year happy relationship) explains that most people misread avoidant breadcrumbing as deliberate manipulation or narcissistic sabotage. Typical pattern: early dating goes well (texts, dates, weekends); as things intensify and feel more real/serious, the avoidant withdraws (silence for days after a good weekend, ignoring follow-up texts). Then a low-effort intermittent signal appears (random meme on Instagram/Facebook, no call, no mention of next date). Cycle can repeat for months or years. The avoidant is not trying to sabotage on purpose; the attachment system activates when commitment rises. Amygdala patterns from early caregiving (needs neglected, hostility, rejection, criticism when showing up as self) trigger the old vow “I will never feel this pain again.” They still have the ordinary human desire for connection, but also an intensified need to be seen and accepted for who they are (overcompensation for the childhood missing validation/acceptance; core wound of emptiness and shame). Breadcrumbing is the low-stakes “toe in the water” to check if the connection is still alive after distance, while protecting against the feared pain of real intimacy. The video continues into types of breadcrumbs, subtle tests that communicate what the avoidant actually wants, and solutions (not fully captured in the retrieved transcript segment).
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (the Enigma369 channelled messages on the growing mixed army and the booby-trapped field that imprisons what enters wrongly, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and the note “I’m slowly learning about my anxious attachment style,” the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the US-Israel Iran strikes, and the remote-viewed AI robots). The ex-avoidant framing of breadcrumbing as protection from old pain rather than pure manipulation, the low-effort intermittent signal after withdrawal, and the underlying wish for acceptance sits next to the day’s ordinary circuit and the earlier secure-response video without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next,” the field that now runs automatically. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 16:41 https://www.youtube.com/watch?v=X5o11NbyVNo A Short Confirmation For You ✅
+
+<kbd><img src="images/Picture07180.png" width="400" /></kbd>  
+
+> A Short Confirmation For You ✅ - https://www.youtube.com/watch?v=X5o11NbyVNo  
+
+**16:41 entry.**
+
+Video: [A Short Confirmation For You ✅](https://www.youtube.com/watch?v=X5o11NbyVNo) — limina heart, posted 1 Jan 2027 ~20:00 GMT (~6.9K views at fetch).
+
+**Detailed extract (from available transcription):**
+
+There is something specifically that only you can bring through. This feels like a confirmation you needed/wanted to find you; the message was made for you specifically and was meant to find you. You are birthing or bringing through a creative project that only you could craft or create. Confidence is needed in the creation of this project; “not getting lost in the sauce.” Imagery of looking down a path with many different doorways (“I could go into this doorway or this one…”). All are right, but you need to pick one. Pick a path. Pick what’s meant for you; there is not a wrong choice. No matter what door you pick it will be the right one, but pick a path—don’t get lost in the sauce or caught up in how many options are in front of you. There could be multiple business models, structures, proposals, or ways to present/create the project. Whatever you choose will be correct because it is coming from the authentic place within your heart, the innermost part of yourself. Anything created from that place will be right/correct because it is you—you made manifest in an essence outside of you that is now living and breathing in the world you helped craft. Don’t think there has to be the best way or the right way; any way you choose will be correct if it is in resonance with you and coming from your most authentic piece of who you are. Ends with the hope that this helped, and love.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (the Enigma369 channelled messages on the growing mixed army and the booby-trapped field, the avoidant-breadcrumbing explanation, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and learning the anxious style, the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the US-Israel Iran strikes, and the remote-viewed AI robots). The short confirmation that there is something only you can bring through, that any authentic path chosen from the heart is correct, and that the task is simply to pick one without getting lost in the options sits next to the day’s ordinary circuit without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next,” the field that now runs automatically. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 17:29 https://www.youtube.com/watch?v=6AFjh5roR1Q Archangel Metatron - the new earth
+
+<kbd><img src="images/Picture07181.png" width="400" /></kbd>  
+
+> Archangel Metatron - the new earth - https://www.youtube.com/watch?v=6AFjh5roR1Q  
+
+**17:29 entry.**
+
+Video: [Archangel Metatron - the new earth](https://www.youtube.com/watch?v=6AFjh5roR1Q) — Robin L Dow, posted ~5:00 GMT today (~151 views at fetch).
+
+**Detailed extract (from available transcription and description):**
+
+Today’s message from Archangel Metatron is about the new Earth. Direct questions: What percentage of people are doing what is necessary to usher in the new Earth? What percentage is necessary for the new Earth to arise, and what do we have to do? Answer: Potent questions. The percentage is rising because more blessed ones are becoming aware. It is not yet enough, but do not despair—the light will prevail (as often told). The timing is in the hands and hearts of humanity. As you give love to others, the same is awakened in them so they begin to contribute to the arising of the new Earth. Smile with kindness, humour or joy to strangers in the street; this has huge impact even though some seem not to respond. They may need to feel love from a great many before awakening because their suffering feels overwhelming. Who you are can affect a room full of people. Humour mixed with gratitude and joy infects others who then respond by letting go of stressful thoughts and feelings. They quickly see that your comments are not unkind because your divine energy is clearly present. So continue being love—you affect the whole universe when you do this. Your energy does not only reach the one before you but extends to all of life and has effect. For this we are grateful; results are clearly seen. Be assured that the new world is close by. Nature knows the truth of this, so take time every day to be consciously one with trees, flowers, the ocean and wildlife. They will feed you and you will know your oneness in the moment. When alone, go within to feel your heart love and say “God I am”—feel the glorious response infuse you. Give love and gratitude to God for creating you in his image and know that you are forever one with all. You are treasured in our realm as the light of God. The channeler adds a personal note: at the chiropractor with a collection of shoes, all declared useless; back at reception the receptionist wore completely inappropriate shoes; everyone laughed; she said she would wear whatever she liked. That felt like a ticket out of prison—“I too will wear what I want.” Ended up in a room full of people all waiting and laughing. We can all spread joy. Told the receptionist she really made the day. Ends with love and thanks for being here.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (the short confirmation that only you can bring through the authentic project and any heart-chosen path is correct, the Enigma369 messages on the growing mixed army and the booby-trapped field, the avoidant-breadcrumbing explanation, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and learning the anxious style, the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the US-Israel Iran strikes, and the remote-viewed AI robots). The Metatron framing of the rising percentage through ordinary love, smiles of kindness/humour/joy to strangers, the effect of who you are on a room, the daily conscious oneness with trees/flowers/ocean/wildlife, the inner “God I am,” and the chiropractor-room laughter sits next to the day’s ordinary circuit without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next,” the field that now runs automatically, the path simply picked. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 17:33 https://www.youtube.com/watch?v=q7uXXgilufQ This message is for one person. You’ve been in magician school this entire time.
+
+<kbd><img src="images/Picture07182.png" width="400" /></kbd>  
+
+> This message is for one person. You’ve been in magician school this entire time. - https://www.youtube.com/watch?v=q7uXXgilufQ  
+
+**17:33 entry.**
+
+Video: [This message is for one person. You’ve been in magician school this entire time.](https://www.youtube.com/watch?v=q7uXXgilufQ) — Seema 🛸, posted ~6:00 GMT today (~293 views at fetch). Recorded on Friday the 13th but described as finding the viewer when needed (timeless). Transcript available in substantial part.
+
+**Detailed extract (from available transcription):**
+
+If received on Friday the 13th, it is for you. Sees travel and relocation, lots of money, luck, and success. Nine of coins. Wishes coming true; heart getting what it wants. Distancing from people, places, and situations that no longer serve in the coming period. Using the brain (King of Swords)—critically, integration of heart and mind; balancing mind and heart, masculine and feminine energies. Magician card: as above, so below. Balance of masculine and feminine, moon, and harmony. By the next full moon, results of something already planted will be seen; seeds beginning to sprout. Flowers from the magician’s card. Attracted something and now seeing results. Moon nourishes crops and soil; moonlight provides food for crops (referenced to Bhagavad Gita). Soma elixir connection (Shiva, Indra). Ability to practice magic—not the way one thinks, but one will know. Very spiritual energy. About to correct something; working with the gods to fulfil a wish for speedy recovery. It is coming true. Biggest dreams on the way (seven of cups and world card). Choice: get rid of the small dreams; choose the bigger dream (said twice). Aim for the moon and this time it will land on the moon. Dream as big as you can because you will get it. World, Ace of Coins, sun, moon, sun, wheel of fortune behind Ace of Coins. You will get it—ten times or seven times. Empress behind; crops growing. Feminine energy sensed; whoever you are, you are the Empress here. With wheel of fortune it doubles. Luck multiplied sevenfold. Powerful energy of help being received; strings being pulled. With world card, possible global recognition. Queen of Wands: encouraged to be fiery nature. Directed with the Power card. Perhaps taught how to perform magic—by a teacher, spirits, or the reader. Another mass awakening possible; world will change with you. Change of place of residence; taken to another location. Fasten seatbelt; God will pick you up and rearrange your life like a doll/toy character. Radical change (Death). What God has destined cannot be changed by anyone. High Priestess: passed through mysterious schools and trained; perhaps taught by spirits or the reader. Will pass another mysterious school. Oshun present. Ancestors helping achieve a dream or wish; encouraging to aspire to the moon because you will land on it. Stop trying to get along with others just to fit in; you are already exceptional. Just go on your way. (Further content continues in the full video beyond the retrieved segment.)
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (the Metatron new-Earth message on ordinary love, smiles, room effect, and daily oneness with nature, the short confirmation that only you can bring through the authentic project and any heart-chosen path is correct, the Enigma369 messages on the growing mixed army and the booby-trapped field, the avoidant-breadcrumbing explanation, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and learning the anxious style, the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the US-Israel Iran strikes, and the remote-viewed AI robots). The framing that one has been in magician school this entire time, that seeds already planted are sprouting, that the bigger dream is to be chosen, that radical rearrangement is underway, and that one is already exceptional sits next to the day’s ordinary circuit without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next,” the field that now runs automatically, the path simply picked, the smile given. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 17:40 https://www.youtube.com/watch?v=MRlLWjOukxs Trump’s Iran ATTACK BACKFIRES!!!
+
+<kbd><img src="images/Picture07183.png" width="400" /></kbd>  
+
+> Trump’s Iran ATTACK BACKFIRES!!! - https://www.youtube.com/watch?v=MRlLWjOukxs  
+
+**17:40 entry.**
+
+Video: [Trump’s Iran ATTACK BACKFIRES!!!](https://www.youtube.com/watch?v=MRlLWjOukxs) — MeidasTouch (Ben Meiselas), posted ~6:00 GMT today (~85.5K views at fetch).
+
+**Detailed extract (from available transcription and description):**
+
+The report states that Donald Trump’s massive attack on Iran is already backfiring. After launching the attack he posted that Iran better not respond or else it would be obliterated; Iran responded immediately. Strikes reported on US interests across Arab neighbour countries: a skyscraper in Bahrain hit, strikes in Dubai (UAE), Jordan, Kuwait, Israel (Tel Aviv and Jerusalem), and what appears to be the US embassy in Baghdad. Iran has weapons and is unleashing them. Oil markets: tokenised US crude already surged 18% in a few hours; markets implying US oil above $95 a barrel at Sunday open (speaker predicts over $100 soon). Diesel expected $7–9/gallon depending on location; gasoline $5–6/gallon. Several Iranian leaders survived (foreign minister Aragchi, parliament leader Ghalibaf, top advisor Mohsen Razi, vice president); some assassinations confirmed (deputy secretary of Supreme National Security Council, Jalili). Leadership overall intact. Statements from surviving officials vow hard strikes on US, Zionist regime and others; historic lesson; devastating blows; nation united and resolute. Aragchi called the US a rogue country and main threat to global peace, violating international law; said Iran was prepared and responded within 10 minutes. Speaker predicts oil could reach $150–200/barrel, risk of global economic depression. Iran controls Strait of Hormuz and has already hit tankers there; further action to shut it expected. US strategic petroleum reserve running low; low munitions/interceptors. Strikes described as larger than the initial February opening of Operation Epic Fury. Footage referenced of Bahrain Symphony Tower impact and Dubai ballistic missiles. Iranians taking to streets in support of armed forces. Aftermath of US/Israeli strike on a mosque in Karbala, Iraq (around a religious ceremony). Joe Kent (former number two in Trump’s DNI office) quoted saying the only purpose of such a strike is to turn majority of Iraqi Shia against the US-backed Iraqi government and US embassy; reckless and foolish; possible attempt to provoke larger war. Additional points: strikes timed around Democrats taking control of the 120th Congress (vowed day-one war-powers resolution and hearings) and a major Tehran meeting of foreign ministers from neighbours (Turkey, Saudi Arabia, Egypt, Pakistan, Qatar, etc.). (Further analysis continues beyond the retrieved segment.)
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon already holding the prior notes (the Seema message that one has been in magician school this entire time and the bigger dream is to be chosen, the Metatron new-Earth message on ordinary love and room effect, the short confirmation that only you can bring through the authentic project, the Enigma369 messages on the growing mixed army and the booby-trapped field, the avoidant-breadcrumbing explanation, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, the earlier videos on the hard way/unstoppable, preparation, Anthropic, d0wnp0ur and the iPhone update to 27.3.1, God hiding as you, secure response to breadcrumbing and learning the anxious style, the channel opening with the Awakening card, the New Year’s spirit message, devotion as the key to the siddhi of light, paid to exist and the 1.30 AUD djembe, people can’t stand that they love you, the BlackRock Australia money secrets, the earlier US-Israel Iran strikes report, and the remote-viewed AI robots). The MeidasTouch framing of the attack already backfiring via immediate regional retaliation, oil-price surge, surviving leadership, and domestic timing sits next to the day’s ordinary circuit and the earlier strike report without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next,” the field that now runs automatically, the path simply picked, the smile given. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+### 18:49 https://www.youtube.com/watch?v=Chu4TFwjc7Y please feel good NOW. I had a bath, and now I am Sir Rodent Cutler Park under a sheltered area with table and benches, all empty except for two people 30m away near the water
+
+<kbd><img src="images/Picture07184.png" width="400" /></kbd>  
+
+> please feel good NOW - https://www.youtube.com/watch?v=Chu4TFwjc7Y  
+
+**18:49 entry.**
+
+Video: [please feel good NOW](https://www.youtube.com/watch?v=Chu4TFwjc7Y) — MILI THE MUSE, posted ~6:23 GMT today (~90 views at fetch).
+
+**Detailed extract (from available transcription):**
+
+2027 needs to be the year you tap in: get frequency right, mindset right, perspective right, mental health right, mind/soul/spirit right. Decide to embody and begin to embody your highest self. What would your highest self look like, do, pursue? How would they move through the world, interact, respond to situations? If abundant within, the world has no choice but to reflect that. Understand how important it is to feel abundant, at peace, joyful, serene, prosperous within yourself. You are capable of giving those things to yourself. Concentrate and tap into the emotion you want to generate; it takes focus and awareness. Be mindful of thoughts, what is spoken out loud, who and what is around you. Identify when someone is projecting limiting beliefs (they may be saying it about themselves). Do not want environments that lower frequency to a negative state. Let this year be the year you tap into highest potential, most divine self, the person God created you to be. Remember how abundant, capable, powerful, divine, creative you are. Constant external noise says to box in, dim, water down, filter, settle. Identify that noise as noise; know within heart/spirit/soul that what is wanted is achievable and that the things sought are also seeking you. When in touch with that reality, anything is possible; no limits. Awaken to abilities and frequency and how powerful it is; you attract according to what you operate at (good and bad). Think of yourself as an antenna/radio station. Be mindful of how you are operating, what you are feeling, what energy you are giving off. Check in: how are you feeling? What state are you embodying? Focus on the state of abundance. Feel so good inside that it doesn’t matter what happens externally. You can feel good without any external proof. Start by allowing yourself to feel good now, okay right now, at peace right now, calm right now. Allow yourself to feel the emotions you are seeking. For this minute, feel whatever emotion you want. Don’t stop yourself or require external proof. Abundance is within. What you operate at is what you attract. Lock in for 2027. Anything is possible. You are divine, creative, beautiful, capable. Know that, trust that, believe that.
+
+**Personal status as given:**
+
+Had a bath. Now at Sir Rodent Cutler Park under a sheltered area with table and benches, all empty except for two people 30 m away near the water.
+
+**Relevance, kept ordinary:**
+
+It arrives in the same Katoomba-to-Dubbo afternoon/evening already holding the prior notes (the MeidasTouch report on the Iran attack already backfiring, the Seema message that one has been in magician school this entire time, the Metatron new-Earth message, the short confirmation, the Enigma369 messages, the avoidant-breadcrumbing explanation, Echo Point quiet time and New Year wishes, the two AUD 50 busker notes, the doughnut and t-shirt comments including the stand woman’s relief at being able to laugh, the market maker exchange of names and arm hairs standing up, the drive and rest-stop booking of the brighter larger room with a bath, and the earlier videos). The invitation to feel good now, to allow the desired emotion in this minute without external proof, and to check in on the state being embodied sits next to the ordinary circuit and the present location under the shelter at Sir Rodent Cutler Park without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed actions, the hairs standing up, the laugh that was allowed, the room booked, the “Next,” the field that now runs automatically, the path simply picked, the smile given, the bath taken. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
+
+<br />
+
+###
 
 <br />
 
