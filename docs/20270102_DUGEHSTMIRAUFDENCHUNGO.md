@@ -19,7 +19,7 @@ Sat 2 Jan 2027
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_6f6cf53f-7ce6-4564-91e9-ac3ae414d5ac  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_a60ac703-f4ac-4202-8a5d-b9c8190ac1c9  
 
 X post https://x.com/BokkyPooBah/status/2139115218068537433  
 
@@ -40,6 +40,7 @@ X post https://x.com/BokkyPooBah/status/2139115218068537433
 1. [11:34 https://www.youtube.com/watch?v=-kYUuErde_g New Year's Day Message: What Spirit Wants You to Hear (This Found You for a Reason)](#1134-httpswwwyoutubecomwatchv-kyuuerde_g-new-years-day-message-what-spirit-wants-you-to-hear-this-found-you-for-a-reason)
 1. [11:35 https://www.youtube.com/watch?v=8H0CDP6drRg Your Devotion is The Key to your Siddhi of Light,Its Shifting Everything💞 Welcome the Light of Eden🥰](#1135-httpswwwyoutubecomwatchv8h0cdp6drrg-your-devotion-is-the-key-to-your-siddhi-of-lightits-shifting-everything-welcome-the-light-of-eden)
 1. [11:36 https://www.youtube.com/watch?v=MBKjMk4Ytjs Welcome to 2027… you get to be paid to exist now. Funny that I earned my first AUD 1.30 on New Year's day yesterday playing the djembe](#1136-httpswwwyoutubecomwatchvmbkjmk4ytjs-welcome-to-2027-you-get-to-be-paid-to-exist-now-funny-that-i-earned-my-first-aud-130-on-new-years-day-yesterday-playing-the-djembe)
+1. [12:26 https://www.youtube.com/watch?v=7Y7IXXHVkcI People can’t stand that they love you. You don’t even have to try 😅](#1226-httpswwwyoutubecomwatchv7y7ixxhvkci-people-cant-stand-that-they-love-you-you-dont-even-have-to-try-)
 
 ---
 
@@ -411,7 +412,29 @@ Included. The page holds it. Next ordinary choice remains open.
 
 <br />
 
-###
+### 12:26 https://www.youtube.com/watch?v=7Y7IXXHVkcI People can’t stand that they love you. You don’t even have to try 😅
+
+<kbd><img src="images/Picture07171.png" width="400" /></kbd>  
+
+> People can’t stand that they love you. You don’t even have to try 😅 - https://www.youtube.com/watch?v=7Y7IXXHVkcI  
+
+**12:26 entry.**
+
+Video: [People can’t stand that they love you. You don’t even have to try 😅](https://www.youtube.com/watch?v=7Y7IXXHVkcI) — Candice Ryan Reiki.
+
+**Detailed extract (from available transcript):**
+
+A quick message for a “sneaky little lover.” The love that sneaks up on people is not romantic; it is pure unconditional love, the life-force energy flowing through everything. It seeps out of the pores. “It’s all love.” Whether people are ugly or nice, appreciative or cranky and projecting anger about the fact that they love the person, the response remains the same: everything is love. The mind of the other may be confused about why they are drawn, obsessed, offended, or curious. Nothing thrown can throw the person off. It registers as a “you problem” (mental framework or self-concept) rather than a “me problem.”
+
+Love, patience, faith, and grace are what is sneaky. Words of confrontation are heard: people may have the person backwards as “confrontational.” The reply is that addressing something is because one cares. Issues in work, health, or relationships get addressed. The person walks head-on toward confrontation. This can confuse others used to being projected upon. Meeting someone who can witness anger, projections, and expression without internalizing or taking it personal — simply sitting with it in a loving manner and asking questions — creates a paradox: both confronting and nerve-wracking. The love has no conditions, time, or space; it just is. The person exists with others and is love that oozes out.
+
+Some may have built tolerance for confrontation, clarifying the difference between being attacked/yelled at and being lovingly confronted. The person understands the difference and practices or naturally does it. Curiosity for conversations, even charged ones. Confrontation can excite as opportunity for growth, expansion, and discovery rather than competition or needing to win — win-win if all expand. Forever student: constantly learning, evolving, asking clarifying questions. Past misunderstandings as argumentative when seeking mutual understanding. Triggering others into awakenings about what love actually is — not the romanticized or fluffy version, but the real stuff that looks someone in the eyes and says “I love you.” Ability to sit with oneself and others. Willingness to look like a fool, walk off a cliff into a new idea, creation, venture, concept, or perspective. Not rigid in how life is received. Life is happening for rather than to; confidence to steer and hold oneself, which then extends to others. The ways of holding accountable are sneaky realizations of love, without doing anything for anybody — simply doing well what is natural.
+
+**Relevance, kept ordinary:**
+
+It arrives on the same Katoomba morning already holding the prior notes. The description of love that seeps without trying, that can witness and address without taking personally, and that treats confrontation as care or curiosity for clarity sits next to the day’s record without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed iPhone update, the 1.30 AUD from ordinary djembe playing, the earlier notes on taking intermittent signals at face value, the thawing of blocks, the devotion that expands by ordinary pouring, and the New Year’s messages on the pause and the bridge. The “you don’t even have to try” is simply another naming of the presence already being lived and written down — the circuit continues, the page holds the entry, and the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
 
 <br />
 
