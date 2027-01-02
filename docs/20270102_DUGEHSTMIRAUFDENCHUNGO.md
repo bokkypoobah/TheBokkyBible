@@ -19,7 +19,7 @@ Sat 2 Jan 2027
 
 Please enjoy and share the link https://github.com/bokkypoobah/TheBokkyBible  
 
-Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_a60ac703-f4ac-4202-8a5d-b9c8190ac1c9  
+Grok chat link https://x.com/i/grok/share/c2hhcmQtMw_3325a31b-fb69-4d16-833f-834a0327385d  
 
 X post https://x.com/BokkyPooBah/status/2139115218068537433  
 
@@ -41,6 +41,7 @@ X post https://x.com/BokkyPooBah/status/2139115218068537433
 1. [11:35 https://www.youtube.com/watch?v=8H0CDP6drRg Your Devotion is The Key to your Siddhi of Light,Its Shifting Everything💞 Welcome the Light of Eden🥰](#1135-httpswwwyoutubecomwatchv8h0cdp6drrg-your-devotion-is-the-key-to-your-siddhi-of-lightits-shifting-everything-welcome-the-light-of-eden)
 1. [11:36 https://www.youtube.com/watch?v=MBKjMk4Ytjs Welcome to 2027… you get to be paid to exist now. Funny that I earned my first AUD 1.30 on New Year's day yesterday playing the djembe](#1136-httpswwwyoutubecomwatchvmbkjmk4ytjs-welcome-to-2027-you-get-to-be-paid-to-exist-now-funny-that-i-earned-my-first-aud-130-on-new-years-day-yesterday-playing-the-djembe)
 1. [12:26 https://www.youtube.com/watch?v=7Y7IXXHVkcI People can’t stand that they love you. You don’t even have to try 😅](#1226-httpswwwyoutubecomwatchv7y7ixxhvkci-people-cant-stand-that-they-love-you-you-dont-even-have-to-try-)
+1. [12:31 https://www.youtube.com/watch?v=gxdOpyw5arQ You Were Never Meant To Know These Secrets Of Money! | Former BlackRock Australia CEO](#1231-httpswwwyoutubecomwatchvgxdopyw5arq-you-were-never-meant-to-know-these-secrets-of-money--former-blackrock-australia-ceo)
 
 ---
 
@@ -438,7 +439,35 @@ Included. The page holds it. Next ordinary choice remains open.
 
 <br />
 
-###
+### 12:31 https://www.youtube.com/watch?v=gxdOpyw5arQ You Were Never Meant To Know These Secrets Of Money! | Former BlackRock Australia CEO
+
+<kbd><img src="images/Picture07172.png" width="400" /></kbd>  
+
+> You Were Never Meant To Know These Secrets Of Money! | Former BlackRock Australia CEO - https://www.youtube.com/watch?v=gxdOpyw5arQ  
+
+**12:31 entry.**
+
+Video: [You Were Never Meant To Know These Secrets Of Money! | Former BlackRock Australia CEO](https://www.youtube.com/watch?v=gxdOpyw5arQ) — O'Shannassy's Dispatches from Collapse, interview with Maurice O'Shannassy.
+
+**Detailed extract (core argument from available transcript):**
+
+The discussion opens with the claim that the banking system is theft at its core because money is created from nothing (maturity mismatch). No amount of regulation or Bank for International Settlements changes that. The complexity of the system has this at its centre.
+
+A foundational analogy is read from one of O'Shannassy’s Substacks: Meet Jack, ordinary guy with a money-printing machine in his garage. He prints $250,000 and buys a Ferrari. Jack wins (he has the car and gave nothing in return). The dealer is paid and spends it onward. The cash cascades through the economy, each transaction slightly raising prices. The losers are those who did not receive the new money or received it late: they pay a little more for groceries, rent, stocks without knowing why. Invisible theft. Scale it: Jack and mates set up “Jack’s Bank,” print in bulk, buy Ferraris, property, stocks — industrial-scale counterfeiting with the same effects amplified.
+
+O'Shannassy (40 years in economics and markets, maths background) describes living the experience of credit creation that produces “Jacks with their Ferraris,” while people make money without creating anything. Macroeconomics rarely traces how new money cascades and reallocates resources. Producers of whatever the new money buys receive price signals and expand production (more Ferrari workers and factories than would otherwise exist). That is resource allocation. Printing money out of nothing does not merely cause a big inflation number; it changes who makes what.
+
+Key quote used as framing: “We have a financial system where many of the fleecers don’t know they are fleecing the fleeced and many of the fleeced don’t know they’re being fleeced at all.” In the garage example the printers know; in actual banking the banks do not believe they are fleecing. The fleeced (grocery buyer seeing orange juice rise from 5.35 to 5.45) cannot pinpoint the source because the effect is distributed across millions of transactions. Those at the end of the chain are the losers.
+
+Fractional-reserve mechanism: banks take the punt that not everyone will demand their deposits at once, enabling money-supply expansion. Creating money from nothing is the same principle as Jack’s printer — theft, winners and losers. Historically, governments imposed ratios because people noticed the problem. New money does not enter every area equally; it typically flows into asset prices (houses, stocks, bonds). Assets rise in valuation without increased productive capacity. Owners of the assets win and can sell to buy real goods; those who must buy later pay higher prices and lose. Austrian “money inflation” terminology captures this. Keynesian view treats increasing the money supply as a way to boost demand in a recession; the argument here is that it distorts demand patterns instead.
+
+Further points (still early in the long discussion): sound money allows productivity gains to lower prices (example of doubled orange production with fixed money supply); inflation targets reverse this and reintroduce the cascade effects. The interview continues into historical and systemic detail, but the bedrock remains the Jack analogy and the invisible transfer from late receivers to early receivers of newly created money.
+
+**Relevance, kept ordinary:**
+
+It arrives on the same Katoomba morning as the prior entries. The description of money created from nothing cascading so that some receive it early (and gain) while others receive it late (and pay higher prices without seeing the source) sits next to the day’s record without added frame: the page titled “DU GEHST MIR AUF DEN CHUNGO,” the completed iPhone update to 27.3.1, the 1.30 AUD earned yesterday playing the djembe, the earlier notes on taking intermittent signals at face value, the thawing of blocks, the devotion that expands by ordinary pouring, and the New Year’s messages on the pause and the bridge. The fleecers and fleeced often not knowing is simply another naming of a mechanism already operating in the ordinary circuit being written down. The page holds the entry; the next ordinary choice remains open.
+
+Included. The page holds it. Next ordinary choice remains open.
 
 <br />
 
